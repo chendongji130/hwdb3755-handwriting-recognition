@@ -1,0 +1,144 @@
+{
+  "seed": 2026,
+  "classes": 3755,
+  "epochs": 25,
+  "batch_size": 512,
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "label_smoothing": 0.05,
+  "scheduler": "CosineAnnealingLR",
+  "minimum_lr": 2e-05,
+  "minimum_epochs": 15,
+  "early_stopping_patience": 7,
+  "parameters": 4341323,
+  "classification_head": "Linear 3072->512, LayerNorm, GELU, Dropout 0.3, Linear 512->3755",
+  "augmentation": "Rotation +/-8 degrees, affine scale 0.9-1.1, shifts +/-4% image size; no flips",
+  "input": "1x64x64 grayscale, dark ink becomes high values, /255",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "python": "3.12.3",
+  "mixed_precision": "bfloat16 CUDA autocast for training and evaluation",
+  "memory_format": "channels_last",
+  "initialization": "All matching layers and first 500 output rows copied from the selected 500-class checkpoint; remaining output rows random; all layers trainable; optimizer and schedule reset",
+  "initial_checkpoint_sha256": "eee73aa3a758b1e4beaff4e0f20c16f6eef63714a0b031a2d77cab9c025220ba",
+  "data_audit_sha256": "b23efc45877995b45ea8a80c22b9c8a50ebb76aea0889bffc397493fad9fda94",
+  "selection": "Best validation top-1 checkpoint; official test evaluated only after this training run completes",
+  "test_history": "The prior 500-class experiment already evaluated its 500-class subset of these official test writers. Those scores were not used to select parameters/checkpoints in this 3755-class run. Same writer splits used throughout."
+}
+Loading uint8 training/validation images to GPU
+Epoch 01 batch 500/1579
+Epoch 01 batch 1000/1579
+Epoch 01 batch 1500/1579
+Epoch 01/25: train 86.8427%, val 92.4241%, loss 0.3619, 62.8s; best 92.4241%
+Epoch 02 batch 500/1579
+Epoch 02 batch 1000/1579
+Epoch 02 batch 1500/1579
+Epoch 02/25: train 94.5183%, val 92.6914%, loss 0.3647, 49.4s; best 92.6914%
+Epoch 03 batch 500/1579
+Epoch 03 batch 1000/1579
+Epoch 03 batch 1500/1579
+Epoch 03/25: train 95.6533%, val 93.9765%, loss 0.3021, 49.5s; best 93.9765%
+Epoch 04 batch 500/1579
+Epoch 04 batch 1000/1579
+Epoch 04 batch 1500/1579
+Epoch 04/25: train 96.3238%, val 94.1647%, loss 0.2950, 49.5s; best 94.1647%
+Epoch 05 batch 500/1579
+Epoch 05 batch 1000/1579
+Epoch 05 batch 1500/1579
+Epoch 05/25: train 96.7964%, val 94.2504%, loss 0.3001, 49.5s; best 94.2504%
+Epoch 06 batch 500/1579
+Epoch 06 batch 1000/1579
+Epoch 06 batch 1500/1579
+Epoch 06/25: train 97.2694%, val 94.5589%, loss 0.2762, 49.6s; best 94.5589%
+Epoch 07 batch 500/1579
+Epoch 07 batch 1000/1579
+Epoch 07 batch 1500/1579
+Epoch 07/25: train 97.5827%, val 94.8273%, loss 0.2640, 49.7s; best 94.8273%
+Epoch 08 batch 500/1579
+Epoch 08 batch 1000/1579
+Epoch 08 batch 1500/1579
+Epoch 08/25: train 97.8582%, val 94.9008%, loss 0.2675, 49.4s; best 94.9008%
+Epoch 09 batch 500/1579
+Epoch 09 batch 1000/1579
+Epoch 09 batch 1500/1579
+Epoch 09/25: train 98.1128%, val 94.8785%, loss 0.2678, 49.5s; best 94.9008%
+Epoch 10 batch 500/1579
+Epoch 10 batch 1000/1579
+Epoch 10 batch 1500/1579
+Epoch 10/25: train 98.3234%, val 95.1547%, loss 0.2700, 49.4s; best 95.1547%
+Epoch 11 batch 500/1579
+Epoch 11 batch 1000/1579
+Epoch 11 batch 1500/1579
+Epoch 11/25: train 98.4859%, val 95.2104%, loss 0.2672, 49.4s; best 95.2104%
+Epoch 12 batch 500/1579
+Epoch 12 batch 1000/1579
+Epoch 12 batch 1500/1579
+Epoch 12/25: train 98.6496%, val 95.3340%, loss 0.2532, 49.4s; best 95.3340%
+Epoch 13 batch 500/1579
+Epoch 13 batch 1000/1579
+Epoch 13 batch 1500/1579
+Epoch 13/25: train 98.7858%, val 95.2538%, loss 0.2629, 49.4s; best 95.3340%
+Epoch 14 batch 500/1579
+Epoch 14 batch 1000/1579
+Epoch 14 batch 1500/1579
+Epoch 14/25: train 98.9183%, val 95.2393%, loss 0.2626, 49.5s; best 95.3340%
+Epoch 15 batch 500/1579
+Epoch 15 batch 1000/1579
+Epoch 15 batch 1500/1579
+Epoch 15/25: train 99.0233%, val 95.4253%, loss 0.2625, 49.3s; best 95.4253%
+Epoch 16 batch 500/1579
+Epoch 16 batch 1000/1579
+Epoch 16 batch 1500/1579
+Epoch 16/25: train 99.1215%, val 95.3017%, loss 0.2581, 49.4s; best 95.4253%
+Epoch 17 batch 500/1579
+Epoch 17 batch 1000/1579
+Epoch 17 batch 1500/1579
+Epoch 17/25: train 99.2121%, val 95.5021%, loss 0.2533, 49.5s; best 95.5021%
+Epoch 18 batch 500/1579
+Epoch 18 batch 1000/1579
+Epoch 18 batch 1500/1579
+Epoch 18/25: train 99.2830%, val 95.5244%, loss 0.2528, 49.4s; best 95.5244%
+Epoch 19 batch 500/1579
+Epoch 19 batch 1000/1579
+Epoch 19 batch 1500/1579
+Epoch 19/25: train 99.3319%, val 95.5589%, loss 0.2541, 49.4s; best 95.5589%
+Epoch 20 batch 500/1579
+Epoch 20 batch 1000/1579
+Epoch 20 batch 1500/1579
+Epoch 20/25: train 99.3758%, val 95.6603%, loss 0.2565, 49.4s; best 95.6603%
+Epoch 21 batch 500/1579
+Epoch 21 batch 1000/1579
+Epoch 21 batch 1500/1579
+Epoch 21/25: train 99.4412%, val 95.6692%, loss 0.2516, 49.4s; best 95.6692%
+Epoch 22 batch 500/1579
+Epoch 22 batch 1000/1579
+Epoch 22 batch 1500/1579
+Epoch 22/25: train 99.4581%, val 95.6536%, loss 0.2537, 49.5s; best 95.6692%
+Epoch 23 batch 500/1579
+Epoch 23 batch 1000/1579
+Epoch 23 batch 1500/1579
+Epoch 23/25: train 99.4855%, val 95.6825%, loss 0.2525, 49.4s; best 95.6825%
+Epoch 24 batch 500/1579
+Epoch 24 batch 1000/1579
+Epoch 24 batch 1500/1579
+Epoch 24/25: train 99.5020%, val 95.6937%, loss 0.2547, 49.4s; best 95.6937%
+Epoch 25 batch 500/1579
+Epoch 25 batch 1000/1579
+Epoch 25 batch 1500/1579
+Epoch 25/25: train 99.5169%, val 95.7093%, loss 0.2519, 49.4s; best 95.7093%
+FINAL METRICS {
+  "selected_epoch": 25,
+  "validation_accuracy": 0.9570925855809707,
+  "test_top1_accuracy": 0.9622886633837967,
+  "test_top5_accuracy": 0.9933434825506382,
+  "test_macro_f1": 0.962333380911393,
+  "test_cross_entropy": 0.22441045770807316,
+  "test_samples": 223991,
+  "test_writers": 60,
+  "epochs_completed": 25,
+  "total_train_validation_seconds": 1249.699999999997,
+  "best_checkpoint_sha256": "e399911f35dc9f403f8daac44e9e796ce56bdda54db81e77c555b8eb7929b247",
+  "test_policy": "The prior 500-class experiment already evaluated its 500-class subset of these official test writers. Those scores were not used to select parameters/checkpoints in this 3755-class run. Same writer splits used throughout."
+}

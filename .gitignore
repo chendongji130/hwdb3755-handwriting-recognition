@@ -1,0 +1,32 @@
+# Raw and prepared datasets (never publish)
+data/
+raw_data/
+hwdb_gnt/
+examples/
+*.zip
+*.7z
+*.rar
+*.gnt
+*.bin
+# Large regenerated outputs and optimizer checkpoint
+models/last.pt
+models/*.tmp
+results/test_predictions.csv
+results/test_details.npz
+results/confusion_matrix.npy
+run_status.json
+manifest.json
+README_使用说明.txt
+logs/*
+!logs/train.log
+# Local environments, caches and credentials
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db

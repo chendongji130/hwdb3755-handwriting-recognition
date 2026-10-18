@@ -1,0 +1,14 @@
+{
+  "selected_epoch": 25,
+  "validation_accuracy": 0.9570925855809707,
+  "test_top1_accuracy": 0.9622886633837967,
+  "test_top5_accuracy": 0.9933434825506382,
+  "test_macro_f1": 0.962333380911393,
+  "test_cross_entropy": 0.22441045770807316,
+  "test_samples": 223991,
+  "test_writers": 60,
+  "epochs_completed": 25,
+  "total_train_validation_seconds": 1249.699999999997,
+  "best_checkpoint_sha256": "e399911f35dc9f403f8daac44e9e796ce56bdda54db81e77c555b8eb7929b247",
+  "test_policy": "The prior 500-class experiment already evaluated its 500-class subset of these official test writers. Those scores were not used to select parameters/checkpoints in this 3755-class run. Same writer splits used throughout."
+}
