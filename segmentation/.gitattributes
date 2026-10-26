@@ -1,0 +1,5 @@
+# Keep audited files byte-identical across Windows/Linux checkouts.
+# Text remains readable/diffable; disable automatic line-ending conversion.
+* -text
+*.pt binary
+*.png binary
