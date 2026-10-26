@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+training/generated/
+training/project/baseline_cnn/models/
+*.zip
+*.dgrl
+*.gnt
