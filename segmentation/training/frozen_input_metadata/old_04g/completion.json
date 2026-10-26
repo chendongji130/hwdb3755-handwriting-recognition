@@ -1,0 +1,13 @@
+{
+  "scope": "OFFICIAL_TEST_FROZEN_SINGLE_PROTOCOL",
+  "signature": "e95739f4557dda71c28454d7d23ee1f100b74e75dff72fe003ccad8496aaf529",
+  "complete_for_selected_manifest": true,
+  "official_final_test_complete": true,
+  "selected_lines": 3524,
+  "completed_lines": 3524,
+  "scored_lines": 3432,
+  "new_lines_this_session": 3524,
+  "resumed_lines_this_session": 0,
+  "test_page_reads_before_previews_this_session": 300,
+  "test_page_files_represented_in_results": 300
+}

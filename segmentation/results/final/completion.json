@@ -1,0 +1,12 @@
+{
+  "signature": "6e6097e91fa5b0488c1990404b6252cf650c621f0209218ef8b07f52bad9cca7",
+  "complete_for_frozen_manifest": true,
+  "official_inventory_retest_complete": true,
+  "selected_lines": 3524,
+  "scored_lines": 3432,
+  "new_lines_this_session": 3524,
+  "resumed_lines_this_session": 0,
+  "page_files_read_this_session": 300,
+  "model_selection_performed": false,
+  "fresh_blind_test": false
+}

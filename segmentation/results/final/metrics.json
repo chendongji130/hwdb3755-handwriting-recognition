@@ -1,0 +1,36 @@
+{
+  "primary": {
+    "lines": 3432,
+    "reference_characters": 83761,
+    "substitutions": 2552,
+    "deletions": 3024,
+    "insertions": 445,
+    "edits": 6021,
+    "cer": 0.0718830959515765,
+    "exact_lines": 1137,
+    "exact_line_accuracy": 0.3312937062937063
+  },
+  "excluded_invalid_or_empty_lines": 92,
+  "no_exact_training_text_overlap": {
+    "lines": 2769,
+    "reference_characters": 68711,
+    "substitutions": 2094,
+    "deletions": 2422,
+    "insertions": 392,
+    "edits": 4908,
+    "cer": 0.07142961097931917,
+    "exact_lines": 914,
+    "exact_line_accuracy": 0.3300830624774287
+  },
+  "fully_in_current_vocabulary_diagnostic": {
+    "lines": 2872,
+    "reference_characters": 69653,
+    "substitutions": 1524,
+    "deletions": 2352,
+    "insertions": 299,
+    "edits": 4175,
+    "cer": 0.059939988227355606,
+    "exact_lines": 1137,
+    "exact_line_accuracy": 0.395891364902507
+  }
+}

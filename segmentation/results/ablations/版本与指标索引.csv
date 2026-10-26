@@ -1,0 +1,7 @@
+﻿version,purpose,scope,CER_pct,decision
+04h SCUT B,expanded CNN with old candidates,diagnostic 61 valid lines,7.6224,supported unified output; later fraction study
+04i 25% mean,training fraction selection,"tuning 32 valid lines, mean of 3 seeds",8.3133,fraction selected by predeclared rule
+04i p025_seed2026,predeclared primary model,diagnostic 61 valid lines,7.4126,fixed B baseline for last trial
+04j,bounded new scoring ablation,tuning 32 valid lines; no new setting beat B,8.5542 (B),stop; fall back to fixed B
+04g,historical original alphabet test,"same official inventory, 3432 valid lines",16.2582,fixed historical comparator
+04i(test),frozen final retest,"3432 valid lines, 83761 chars, 60 writers",7.1883,final handoff; no test-based reselection

@@ -1,0 +1,21 @@
+{
+  "setting": {
+    "name": "B_frozen",
+    "graph": "old",
+    "temperature": 1.0,
+    "geometry": 0.0,
+    "validity": 0.0
+  },
+  "fixed_decode": {
+    "lm_weight": 0.6,
+    "length_bonus": 2.0,
+    "beam_width": 32,
+    "top_k": 5
+  },
+  "run_signature": "c06bc169f3ab3b84a668ecf41b869e34c23250a3eeab5dd3c07d2e25e398e9ce",
+  "status": "FALL_BACK_TO_FROZEN_04I_B",
+  "CNN_origin": "04i p025_seed2026",
+  "input": "known text-line image",
+  "normalization": "none",
+  "official_test_read": false
+}

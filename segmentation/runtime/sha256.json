@@ -1,0 +1,12 @@
+{
+  "requirements.txt": "f0a91bd6288b005aa998c2e08b9f6394b7fce36615fbaa3a3569dc0f2541f772",
+  "model.py": "616582a3bc9e2ac8712c2208b328c9cf390f0959c0cd1e818030c466f564347a",
+  "best.pt": "080ca40a97487feade10fce62ccd73770ab5a9223a097250f0a5e7594e7b9c03",
+  "preprocessing.py": "bfdc6fd6c3f44e2ef6d9f88cf4025e6acbb2517712bb2feb2e576e241247b2ef",
+  "inference_config.json": "b6f770ed9be834e1c4c50abcaad2866eac2979e83ce752ea61e2c68357456549",
+  "classes.json": "845441c934f4dbccb33f8bb990103c6895dd547e0d8ac382a4a4debe77c61e6c",
+  "lm_training_texts.json": "e3e864f0cd3da6b48a643873626f81e734334c4d1b68466abc38f765ba409d58",
+  "README.md": "86bfb423be5e5f34aca07578bf28693dcf96de1341c2b0ff29e93594ca2c2c10",
+  "scoring_models.json": "128bf36f9ce1984d129a10fdef622a71f60f0e3fc6d16b2b46e0c2ff868ca73c",
+  "pipeline.py": "74dec7dee97da23f1066dc5ea5b3772a91d972c95257bd38bd0ba825862cfb1e"
+}

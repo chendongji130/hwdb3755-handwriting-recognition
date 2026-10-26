@@ -1,0 +1,116 @@
+{
+  "status": "OFFICIAL_INVENTORY_FROZEN_RETEST_COMPLETE",
+  "signature": "6e6097e91fa5b0488c1990404b6252cf650c621f0209218ef8b07f52bad9cca7",
+  "scope": "OFFICIAL_INVENTORY_FROZEN_RETEST_NOT_FRESH_BLIND",
+  "primary_method": "04i p025_seed2026 B_frozen",
+  "CNN_sha256": "080ca40a97487feade10fce62ccd73770ab5a9223a097250f0a5e7594e7b9c03",
+  "frozen_inference_config": {
+    "setting": {
+      "name": "B_frozen",
+      "graph": "old",
+      "temperature": 1.0,
+      "geometry": 0.0,
+      "validity": 0.0
+    },
+    "fixed_decode": {
+      "lm_weight": 0.6,
+      "length_bonus": 2.0,
+      "beam_width": 32,
+      "top_k": 5
+    },
+    "run_signature": "c06bc169f3ab3b84a668ecf41b869e34c23250a3eeab5dd3c07d2e25e398e9ce",
+    "status": "FALL_BACK_TO_FROZEN_04I_B",
+    "CNN_origin": "04i p025_seed2026",
+    "input": "known text-line image",
+    "normalization": "none",
+    "official_test_read": false
+  },
+  "metrics": {
+    "primary": {
+      "lines": 3432,
+      "reference_characters": 83761,
+      "substitutions": 2552,
+      "deletions": 3024,
+      "insertions": 445,
+      "edits": 6021,
+      "cer": 0.0718830959515765,
+      "exact_lines": 1137,
+      "exact_line_accuracy": 0.3312937062937063
+    },
+    "excluded_invalid_or_empty_lines": 92,
+    "no_exact_training_text_overlap": {
+      "lines": 2769,
+      "reference_characters": 68711,
+      "substitutions": 2094,
+      "deletions": 2422,
+      "insertions": 392,
+      "edits": 4908,
+      "cer": 0.07142961097931917,
+      "exact_lines": 914,
+      "exact_line_accuracy": 0.3300830624774287
+    },
+    "fully_in_current_vocabulary_diagnostic": {
+      "lines": 2872,
+      "reference_characters": 69653,
+      "substitutions": 1524,
+      "deletions": 2352,
+      "insertions": 299,
+      "edits": 4175,
+      "cer": 0.059939988227355606,
+      "exact_lines": 1137,
+      "exact_line_accuracy": 0.395891364902507
+    }
+  },
+  "historical_04g_primary": {
+    "lines": 3432,
+    "reference_characters": 83761,
+    "substitutions": 4804,
+    "deletions": 8409,
+    "insertions": 405,
+    "edits": 13618,
+    "cer": 0.16258163106935208,
+    "exact_lines": 38,
+    "exact_line_accuracy": 0.011072261072261072
+  },
+  "paired_comparison": {
+    "same_valid_lines": 3432,
+    "reference_characters": 83761,
+    "new_minus_old_edits": -7597,
+    "new_minus_old_CER_percentage_points": -9.069853511777557,
+    "improved_lines": 2999,
+    "worse_lines": 73,
+    "unchanged_edit_count_lines": 360,
+    "improved_writers": 60,
+    "worse_writers": 0,
+    "paired_writer_bootstrap_95pct_CI_percentage_points": [
+      -9.705754681070706,
+      -8.389343741078841
+    ],
+    "bootstrap_samples": 2000,
+    "bootstrap_unit": "writer, sampled with replacement; paired difference on this already-viewed test set",
+    "not_used_for_model_selection": true
+  },
+  "page_GT_lines_diagnostic": {
+    "pages": 253,
+    "reference_characters": 72053,
+    "edits": 4933,
+    "cer": 0.06846349215161061,
+    "exact_pages": 0,
+    "exact_page_accuracy": 0.0,
+    "excluded_pages": 47,
+    "scope": "GT line regions and GT order concatenated without separators; not whole-page detection/OCR",
+    "not_used_for_model_selection": true
+  },
+  "selected_lines": 3524,
+  "test_writers": 60,
+  "model_selection_performed": false,
+  "new_lines_this_session": 3524,
+  "resumed_lines_this_session": 0,
+  "limitations": [
+    "Same official inventory previously viewed in 04g; frozen retest, not a new blind test",
+    "Known true line regions; does not measure automatic whole-page line detection",
+    "Invalid-label/empty lines excluded from primary score; predictions retained",
+    "No text normalization; punctuation, digits and supported/unsupported characters retained",
+    "Test results not used to tune or switch models"
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "status": "OFFICIAL_FROZEN_FINAL_TEST_COMPLETE",
+  "scope": "OFFICIAL_TEST_FROZEN_SINGLE_PROTOCOL",
+  "signature": "e95739f4557dda71c28454d7d23ee1f100b74e75dff72fe003ccad8496aaf529",
+  "primary_method": "E04e_local_scale",
+  "fixed_decode": {
+    "lm_weight": 0.6,
+    "length_bonus": 2.0,
+    "beam_width": 32,
+    "top_k": 5
+  },
+  "metrics": {
+    "primary": {
+      "lines": 3432,
+      "reference_characters": 83761,
+      "substitutions": 4804,
+      "deletions": 8409,
+      "insertions": 405,
+      "edits": 13618,
+      "cer": 0.16258163106935208,
+      "exact_line_accuracy": 0.011072261072261072
+    },
+    "excluded_invalid_or_empty_lines": 92,
+    "no_exact_train_text_overlap": {
+      "lines": 2769,
+      "reference_characters": 68711,
+      "substitutions": 3921,
+      "deletions": 6820,
+      "insertions": 355,
+      "edits": 11096,
+      "cer": 0.1614879713582978,
+      "exact_line_accuracy": 0.006861682918020947
+    },
+    "fully_in_vocabulary_diagnostic": {
+      "lines": 51,
+      "reference_characters": 900,
+      "substitutions": 10,
+      "deletions": 1,
+      "insertions": 9,
+      "edits": 20,
+      "cer": 0.022222222222222223,
+      "exact_line_accuracy": 0.7450980392156863
+    },
+    "scale_changed": {
+      "lines": 179,
+      "reference_characters": 4502,
+      "substitutions": 353,
+      "deletions": 411,
+      "insertions": 42,
+      "edits": 806,
+      "cer": 0.17903154153709464,
+      "exact_line_accuracy": 0.0111731843575419
+    },
+    "scale_unchanged": {
+      "lines": 3253,
+      "reference_characters": 79259,
+      "substitutions": 4451,
+      "deletions": 7998,
+      "insertions": 363,
+      "edits": 12812,
+      "cer": 0.1616472577246748,
+      "exact_line_accuracy": 0.011066707654472794
+    }
+  },
+  "error_attribution": {
+    "reference_characters": 83761,
+    "reference_supported": 71971,
+    "reference_unsupported": 11790,
+    "supported_matches": 70548,
+    "unsupported_matches": 0,
+    "supported_substitutions": 940,
+    "unsupported_substitutions": 3864,
+    "supported_deletions": 483,
+    "unsupported_deletions": 7926,
+    "insertions": 405,
+    "alphabet_CER_lower_bound": 0.14075763183343085,
+    "unsupported_reference_share_of_edit_count": 0.8657658980760757
+  },
+  "oracle": {
+    "primary": {
+      "lines": 3432,
+      "reference_characters": 83761,
+      "oracle_edits": 12803,
+      "actual_edits": 13618,
+      "oracle_cer": 0.1528515657644966,
+      "actual_minus_oracle_cer": 0.009730065304855482
+    },
+    "no_exact_train_text_overlap": {
+      "lines": 2769,
+      "reference_characters": 68711,
+      "oracle_edits": 10414,
+      "actual_edits": 11096,
+      "oracle_cer": 0.15156234081879175,
+      "actual_minus_oracle_cer": 0.009925630539506047
+    }
+  },
+  "resources": {
+    "lines": 3524,
+    "candidate_edges_total": 4175868,
+    "cnn_candidate_crops_total": 4194900,
+    "mean_pipeline_seconds": 1.2497119254159959,
+    "median_pipeline_seconds": 1.265525151500242
+  },
+  "scale_summary": {
+    "lines": 3524,
+    "local_scale_changed_lines": 186,
+    "uncertain_lines": 3
+  },
+  "page_GT_lines_diagnostic": {
+    "scope": "GT_LINE_REGIONS_AND_GT_ORDER_PAGE_CONCATENATION_DIAGNOSTIC_ONLY",
+    "automatic_line_detection_evaluated": false,
+    "paragraph_segmentation_evaluated": false,
+    "total_selected_page_groups": 300,
+    "scored_complete_valid_pages": 253,
+    "excluded_partial_pages": 0,
+    "excluded_complete_pages_with_invalid_or_empty_lines": 47,
+    "metrics": {
+      "reference_characters": 72053,
+      "substitutions": 3879,
+      "deletions": 7262,
+      "insertions": 308,
+      "edits": 11449,
+      "cer": 0.15889692309827488,
+      "pages": 253,
+      "exact_page_accuracy": 0.0
+    },
+    "note": "No added separators; invalid or partial pages excluded. Not end-to-end page/paragraph OCR."
+  },
+  "limitation": "Known line regions only; page aggregation uses GT order. Fixed 3755 outputs. No claim of complete paragraph OCR."
+}

@@ -1,0 +1,18 @@
+{
+  "same_valid_lines": 3432,
+  "reference_characters": 83761,
+  "new_minus_old_edits": -7597,
+  "new_minus_old_CER_percentage_points": -9.069853511777557,
+  "improved_lines": 2999,
+  "worse_lines": 73,
+  "unchanged_edit_count_lines": 360,
+  "improved_writers": 60,
+  "worse_writers": 0,
+  "paired_writer_bootstrap_95pct_CI_percentage_points": [
+    -9.705754681070706,
+    -8.389343741078841
+  ],
+  "bootstrap_samples": 2000,
+  "bootstrap_unit": "writer, sampled with replacement; paired difference on this already-viewed test set",
+  "not_used_for_model_selection": true
+}

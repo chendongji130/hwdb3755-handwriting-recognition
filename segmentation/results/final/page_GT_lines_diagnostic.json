@@ -1,0 +1,11 @@
+{
+  "pages": 253,
+  "reference_characters": 72053,
+  "edits": 4933,
+  "cer": 0.06846349215161061,
+  "exact_pages": 0,
+  "exact_page_accuracy": 0.0,
+  "excluded_pages": 47,
+  "scope": "GT line regions and GT order concatenated without separators; not whole-page detection/OCR",
+  "not_used_for_model_selection": true
+}

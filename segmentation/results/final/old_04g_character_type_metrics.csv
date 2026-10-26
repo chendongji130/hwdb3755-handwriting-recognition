@@ -1,0 +1,6 @@
+﻿character_type,reference_characters,matched_reference_characters,substitutions,deletions,insertions_by_output_type,reference_match_fraction,scope
+Han,72666,70548,1524,594,405,0.9708529436049872,"edit-alignment character-group diagnostic, not isolated-character classification accuracy"
+Latin,351,0,166,185,0,0.0,"edit-alignment character-group diagnostic, not isolated-character classification accuracy"
+digit,841,0,440,401,0,0.0,"edit-alignment character-group diagnostic, not isolated-character classification accuracy"
+other,26,0,18,8,0,0.0,"edit-alignment character-group diagnostic, not isolated-character classification accuracy"
+punctuation,9877,0,2656,7221,0,0.0,"edit-alignment character-group diagnostic, not isolated-character classification accuracy"

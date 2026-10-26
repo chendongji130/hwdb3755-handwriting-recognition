@@ -1,0 +1,796 @@
+{
+  "status": "FALL_BACK_TO_FROZEN_04I_B",
+  "signature": "c06bc169f3ab3b84a668ecf41b869e34c23250a3eeab5dd3c07d2e25e398e9ce",
+  "selection": {
+    "selected": {
+      "name": "B_frozen",
+      "graph": "old",
+      "temperature": 1.0,
+      "geometry": 0.0,
+      "validity": 0.0
+    },
+    "raw_tuning_winner": {
+      "name": "B_frozen",
+      "graph": "old",
+      "temperature": 1.0,
+      "geometry": 0.0,
+      "validity": 0.0
+    },
+    "promotion_gate_passed": false,
+    "rule": "tuning minimum edits, ties B/simpler/old graph; require >=2 saved edits on >=2 writers and no Han S+D increase",
+    "diagnostic_used_for_selection": false,
+    "baseline_edits": 71,
+    "ranked": [
+      {
+        "setting": {
+          "name": "B_frozen",
+          "graph": "old",
+          "temperature": 1.0,
+          "geometry": 0.0,
+          "validity": 0.0
+        },
+        "metrics": {
+          "lines": 32,
+          "reference_characters": 830,
+          "substitutions": 25,
+          "deletions": 34,
+          "insertions": 12,
+          "edits": 71,
+          "cer": 0.0855421686746988,
+          "exact_line_accuracy": 0.1875
+        },
+        "paired_vs_B": {
+          "saved_edits": 0,
+          "improved_lines": 0,
+          "worse_lines": 0,
+          "improved_writers": 0,
+          "worse_writers": 0,
+          "writer_saved_edits": {
+            "1027": 0,
+            "1082": 0,
+            "1143": 0,
+            "1160": 0,
+            "1193": 0,
+            "1197": 0,
+            "1201": 0,
+            "1216": 0
+          },
+          "Han_SD_change": 0
+        }
+      },
+      {
+        "setting": {
+          "name": "old_confidence_warm",
+          "graph": "old",
+          "temperature": 1.15,
+          "geometry": 0.0,
+          "validity": 0.0
+        },
+        "metrics": {
+          "lines": 32,
+          "reference_characters": 830,
+          "substitutions": 25,
+          "deletions": 34,
+          "insertions": 12,
+          "edits": 71,
+          "cer": 0.0855421686746988,
+          "exact_line_accuracy": 0.1875
+        },
+        "paired_vs_B": {
+          "saved_edits": 0,
+          "improved_lines": 1,
+          "worse_lines": 1,
+          "improved_writers": 1,
+          "worse_writers": 1,
+          "writer_saved_edits": {
+            "1027": 0,
+            "1082": 0,
+            "1143": 0,
+            "1160": 0,
+            "1193": -1,
+            "1197": 0,
+            "1201": 0,
+            "1216": 1
+          },
+          "Han_SD_change": 0
+        }
+      },
+      {
+        "setting": {
+          "name": "old_combined_warm",
+          "graph": "old",
+          "temperature": 1.15,
+          "geometry": 0.5,
+          "validity": 0.5
+        },
+        "metrics": {
+          "lines": 32,
+          "reference_characters": 830,
+          "substitutions": 25,
+          "deletions": 35,
+          "insertions": 11,
+          "edits": 71,
+          "cer": 0.0855421686746988,
+          "exact_line_accuracy": 0.1875
+        },
+        "paired_vs_B": {
+          "saved_edits": 0,
+          "improved_lines": 2,
+          "worse_lines": 2,
+          "improved_writers": 2,
+          "worse_writers": 2,
+          "writer_saved_edits": {
+            "1027": 0,
+            "1082": 0,
+            "1143": 0,
+            "1160": -1,
+            "1193": -1,
+            "1197": 0,
+            "1201": 1,
+            "1216": 1
+          },
+          "Han_SD_change": 0
+        }
+      },
+      {
+        "setting": {
+          "name": "old_geometry",
+          "graph": "old",
+          "temperature": 1.0,
+          "geometry": 0.5,
+          "validity": 0.0
+        },
+        "metrics": {
+          "lines": 32,
+          "reference_characters": 830,
+          "substitutions": 25,
+          "deletions": 36,
+          "insertions": 11,
+          "edits": 72,
+          "cer": 0.08674698795180723,
+          "exact_line_accuracy": 0.1875
+        },
+        "paired_vs_B": {
+          "saved_edits": -1,
+          "improved_lines": 1,
+          "worse_lines": 2,
+          "improved_writers": 1,
+          "worse_writers": 2,
+          "writer_saved_edits": {
+            "1027": 0,
+            "1082": 0,
+            "1143": 0,
+            "1160": -1,
+            "1193": -1,
+            "1197": 0,
+            "1201": 1,
+            "1216": 0
+          },
+          "Han_SD_change": 0
+        }
+      },
+      {
+        "setting": {
+          "name": "old_validity",
+          "graph": "old",
+          "temperature": 1.0,
+          "geometry": 0.0,
+          "validity": 0.5
+        },
+        "metrics": {
+          "lines": 32,
+          "reference_characters": 830,
+          "substitutions": 25,
+          "deletions": 35,
+          "insertions": 12,
+          "edits": 72,
+          "cer": 0.08674698795180723,
+          "exact_line_accuracy": 0.1875
+        },
+        "paired_vs_B": {
+          "saved_edits": -1,
+          "improved_lines": 0,
+          "worse_lines": 1,
+          "improved_writers": 0,
+          "worse_writers": 1,
+          "writer_saved_edits": {
+            "1027": 0,
+            "1082": 0,
+            "1143": 0,
+            "1160": -1,
+            "1193": 0,
+            "1197": 0,
+            "1201": 0,
+            "1216": 0
+          },
+          "Han_SD_change": -1
+        }
+      },
+      {
+        "setting": {
+          "name": "old_confidence_cold",
+          "graph": "old",
+          "temperature": 0.85,
+          "geometry": 0.0,
+          "validity": 0.0
+        },
+        "metrics": {
+          "lines": 32,
+          "reference_characters": 830,
+          "substitutions": 26,
+          "deletions": 36,
+          "insertions": 12,
+          "edits": 74,
+          "cer": 0.0891566265060241,
+          "exact_line_accuracy": 0.1875
+        },
+        "paired_vs_B": {
+          "saved_edits": -3,
+          "improved_lines": 0,
+          "worse_lines": 2,
+          "improved_writers": 0,
+          "worse_writers": 2,
+          "writer_saved_edits": {
+            "1027": 0,
+            "1082": -1,
+            "1143": 0,
+            "1160": 0,
+            "1193": 0,
+            "1197": 0,
+            "1201": 0,
+            "1216": -2
+          },
+          "Han_SD_change": 2
+        }
+      },
+      {
+        "setting": {
+          "name": "old_combined_cold",
+          "graph": "old",
+          "temperature": 0.85,
+          "geometry": 0.5,
+          "validity": 0.5
+        },
+        "metrics": {
+          "lines": 32,
+          "reference_characters": 830,
+          "substitutions": 25,
+          "deletions": 38,
+          "insertions": 12,
+          "edits": 75,
+          "cer": 0.09036144578313253,
+          "exact_line_accuracy": 0.1875
+        },
+        "paired_vs_B": {
+          "saved_edits": -4,
+          "improved_lines": 0,
+          "worse_lines": 3,
+          "improved_writers": 0,
+          "worse_writers": 3,
+          "writer_saved_edits": {
+            "1027": 0,
+            "1082": -2,
+            "1143": 0,
+            "1160": -1,
+            "1193": 0,
+            "1197": 0,
+            "1201": 0,
+            "1216": -1
+          },
+          "Han_SD_change": 2
+        }
+      },
+      {
+        "setting": {
+          "name": "symbols_geometry",
+          "graph": "symbols",
+          "temperature": 1.0,
+          "geometry": 0.5,
+          "validity": 0.0
+        },
+        "metrics": {
+          "lines": 32,
+          "reference_characters": 830,
+          "substitutions": 40,
+          "deletions": 15,
+          "insertions": 27,
+          "edits": 82,
+          "cer": 0.09879518072289156,
+          "exact_line_accuracy": 0.21875
+        },
+        "paired_vs_B": {
+          "saved_edits": -11,
+          "improved_lines": 7,
+          "worse_lines": 10,
+          "improved_writers": 1,
+          "worse_writers": 4,
+          "writer_saved_edits": {
+            "1027": 0,
+            "1082": 2,
+            "1143": -9,
+            "1160": 0,
+            "1193": -1,
+            "1197": 0,
+            "1201": -2,
+            "1216": -1
+          },
+          "Han_SD_change": 9
+        }
+      },
+      {
+        "setting": {
+          "name": "symbols_combined_cold",
+          "graph": "symbols",
+          "temperature": 0.85,
+          "geometry": 0.5,
+          "validity": 0.5
+        },
+        "metrics": {
+          "lines": 32,
+          "reference_characters": 830,
+          "substitutions": 42,
+          "deletions": 14,
+          "insertions": 27,
+          "edits": 83,
+          "cer": 0.1,
+          "exact_line_accuracy": 0.1875
+        },
+        "paired_vs_B": {
+          "saved_edits": -12,
+          "improved_lines": 7,
+          "worse_lines": 10,
+          "improved_writers": 1,
+          "worse_writers": 3,
+          "writer_saved_edits": {
+            "1027": 0,
+            "1082": 1,
+            "1143": -10,
+            "1160": 0,
+            "1193": -1,
+            "1197": 0,
+            "1201": -2,
+            "1216": 0
+          },
+          "Han_SD_change": 9
+        }
+      },
+      {
+        "setting": {
+          "name": "symbols_combined_warm",
+          "graph": "symbols",
+          "temperature": 1.15,
+          "geometry": 0.5,
+          "validity": 0.5
+        },
+        "metrics": {
+          "lines": 32,
+          "reference_characters": 830,
+          "substitutions": 41,
+          "deletions": 14,
+          "insertions": 29,
+          "edits": 84,
+          "cer": 0.10120481927710843,
+          "exact_line_accuracy": 0.25
+        },
+        "paired_vs_B": {
+          "saved_edits": -13,
+          "improved_lines": 8,
+          "worse_lines": 11,
+          "improved_writers": 1,
+          "worse_writers": 5,
+          "writer_saved_edits": {
+            "1027": 0,
+            "1082": 2,
+            "1143": -9,
+            "1160": -1,
+            "1193": -1,
+            "1197": 0,
+            "1201": -2,
+            "1216": -2
+          },
+          "Han_SD_change": 10
+        }
+      },
+      {
+        "setting": {
+          "name": "D_symbols_fixed",
+          "graph": "symbols",
+          "temperature": 1.0,
+          "geometry": 0.0,
+          "validity": 0.0
+        },
+        "metrics": {
+          "lines": 32,
+          "reference_characters": 830,
+          "substitutions": 44,
+          "deletions": 8,
+          "insertions": 33,
+          "edits": 85,
+          "cer": 0.10240963855421686,
+          "exact_line_accuracy": 0.25
+        },
+        "paired_vs_B": {
+          "saved_edits": -14,
+          "improved_lines": 9,
+          "worse_lines": 11,
+          "improved_writers": 2,
+          "worse_writers": 5,
+          "writer_saved_edits": {
+            "1027": -1,
+            "1082": 1,
+            "1143": -10,
+            "1160": -1,
+            "1193": -2,
+            "1197": 0,
+            "1201": -2,
+            "1216": 1
+          },
+          "Han_SD_change": 9
+        }
+      },
+      {
+        "setting": {
+          "name": "symbols_confidence_warm",
+          "graph": "symbols",
+          "temperature": 1.15,
+          "geometry": 0.0,
+          "validity": 0.0
+        },
+        "metrics": {
+          "lines": 32,
+          "reference_characters": 830,
+          "substitutions": 45,
+          "deletions": 8,
+          "insertions": 32,
+          "edits": 85,
+          "cer": 0.10240963855421686,
+          "exact_line_accuracy": 0.25
+        },
+        "paired_vs_B": {
+          "saved_edits": -14,
+          "improved_lines": 9,
+          "worse_lines": 11,
+          "improved_writers": 1,
+          "worse_writers": 5,
+          "writer_saved_edits": {
+            "1027": -1,
+            "1082": 1,
+            "1143": -9,
+            "1160": -1,
+            "1193": -2,
+            "1197": 0,
+            "1201": -2,
+            "1216": 0
+          },
+          "Han_SD_change": 9
+        }
+      },
+      {
+        "setting": {
+          "name": "symbols_validity",
+          "graph": "symbols",
+          "temperature": 1.0,
+          "geometry": 0.0,
+          "validity": 0.5
+        },
+        "metrics": {
+          "lines": 32,
+          "reference_characters": 830,
+          "substitutions": 43,
+          "deletions": 11,
+          "insertions": 32,
+          "edits": 86,
+          "cer": 0.10361445783132531,
+          "exact_line_accuracy": 0.25
+        },
+        "paired_vs_B": {
+          "saved_edits": -15,
+          "improved_lines": 9,
+          "worse_lines": 11,
+          "improved_writers": 1,
+          "worse_writers": 4,
+          "writer_saved_edits": {
+            "1027": 0,
+            "1082": 1,
+            "1143": -11,
+            "1160": -1,
+            "1193": -2,
+            "1197": 0,
+            "1201": -2,
+            "1216": 0
+          },
+          "Han_SD_change": 9
+        }
+      },
+      {
+        "setting": {
+          "name": "symbols_confidence_cold",
+          "graph": "symbols",
+          "temperature": 0.85,
+          "geometry": 0.0,
+          "validity": 0.0
+        },
+        "metrics": {
+          "lines": 32,
+          "reference_characters": 830,
+          "substitutions": 44,
+          "deletions": 11,
+          "insertions": 34,
+          "edits": 89,
+          "cer": 0.10722891566265061,
+          "exact_line_accuracy": 0.1875
+        },
+        "paired_vs_B": {
+          "saved_edits": -18,
+          "improved_lines": 6,
+          "worse_lines": 12,
+          "improved_writers": 0,
+          "worse_writers": 7,
+          "writer_saved_edits": {
+            "1027": -1,
+            "1082": -1,
+            "1143": -11,
+            "1160": -1,
+            "1193": -1,
+            "1197": 0,
+            "1201": -2,
+            "1216": -1
+          },
+          "Han_SD_change": 10
+        }
+      }
+    ],
+    "signature": "c06bc169f3ab3b84a668ecf41b869e34c23250a3eeab5dd3c07d2e25e398e9ce",
+    "selection_ids": [
+      "1027-P16-L007",
+      "1027-P18-L000",
+      "1027-P20-L004",
+      "1027-P20-L005",
+      "1082-P18-L000",
+      "1082-P18-L002",
+      "1082-P19-L000",
+      "1082-P20-L006",
+      "1143-P16-L001",
+      "1143-P16-L010",
+      "1143-P18-L010",
+      "1143-P20-L008",
+      "1143-P20-L009",
+      "1160-P19-L002",
+      "1160-P20-L006",
+      "1193-P19-L004",
+      "1193-P19-L008",
+      "1193-P20-L000",
+      "1193-P20-L006",
+      "1197-P16-L006",
+      "1197-P16-L013",
+      "1197-P19-L006",
+      "1197-P20-L003",
+      "1197-P20-L010",
+      "1197-P20-L011",
+      "1201-P17-L007",
+      "1201-P19-L001",
+      "1201-P19-L006",
+      "1201-P19-L008",
+      "1216-P16-L000",
+      "1216-P16-L005",
+      "1216-P16-L007",
+      "1216-P17-L002",
+      "1216-P17-L011",
+      "1216-P19-L010",
+      "1216-P20-L002"
+    ],
+    "diagnostic_confirmation_rule": ">=2 saved edits, improved writers >= worse writers, Han S+D not increased; otherwise B"
+  },
+  "decision": {
+    "signature": "c06bc169f3ab3b84a668ecf41b869e34c23250a3eeab5dd3c07d2e25e398e9ce",
+    "tuning_selected": {
+      "name": "B_frozen",
+      "graph": "old",
+      "temperature": 1.0,
+      "geometry": 0.0,
+      "validity": 0.0
+    },
+    "diagnostic_paired_vs_B": {
+      "saved_edits": 0,
+      "improved_lines": 0,
+      "worse_lines": 0,
+      "improved_writers": 0,
+      "worse_writers": 0,
+      "writer_saved_edits": {
+        "1031": 0,
+        "1058": 0,
+        "1108": 0,
+        "1126": 0,
+        "1129": 0,
+        "1132": 0,
+        "1141": 0,
+        "1147": 0,
+        "1154": 0,
+        "1166": 0,
+        "1188": 0,
+        "1198": 0,
+        "1199": 0,
+        "1221": 0,
+        "1227": 0,
+        "1230": 0
+      },
+      "Han_SD_change": 0
+    },
+    "development_confirmation_passed": false,
+    "handoff_setting": {
+      "name": "B_frozen",
+      "graph": "old",
+      "temperature": 1.0,
+      "geometry": 0.0,
+      "validity": 0.0
+    },
+    "status": "FALL_BACK_TO_FROZEN_04I_B",
+    "not_a_new_blind_test": true,
+    "official_test_read": false,
+    "second_best_reselection": false
+  },
+  "tuning_metrics": {
+    "B_frozen": {
+      "lines": 32,
+      "reference_characters": 830,
+      "substitutions": 25,
+      "deletions": 34,
+      "insertions": 12,
+      "edits": 71,
+      "cer": 0.0855421686746988,
+      "exact_line_accuracy": 0.1875
+    },
+    "D_symbols_fixed": {
+      "lines": 32,
+      "reference_characters": 830,
+      "substitutions": 44,
+      "deletions": 8,
+      "insertions": 33,
+      "edits": 85,
+      "cer": 0.10240963855421686,
+      "exact_line_accuracy": 0.25
+    },
+    "old_confidence_cold": {
+      "lines": 32,
+      "reference_characters": 830,
+      "substitutions": 26,
+      "deletions": 36,
+      "insertions": 12,
+      "edits": 74,
+      "cer": 0.0891566265060241,
+      "exact_line_accuracy": 0.1875
+    },
+    "old_confidence_warm": {
+      "lines": 32,
+      "reference_characters": 830,
+      "substitutions": 25,
+      "deletions": 34,
+      "insertions": 12,
+      "edits": 71,
+      "cer": 0.0855421686746988,
+      "exact_line_accuracy": 0.1875
+    },
+    "old_geometry": {
+      "lines": 32,
+      "reference_characters": 830,
+      "substitutions": 25,
+      "deletions": 36,
+      "insertions": 11,
+      "edits": 72,
+      "cer": 0.08674698795180723,
+      "exact_line_accuracy": 0.1875
+    },
+    "old_validity": {
+      "lines": 32,
+      "reference_characters": 830,
+      "substitutions": 25,
+      "deletions": 35,
+      "insertions": 12,
+      "edits": 72,
+      "cer": 0.08674698795180723,
+      "exact_line_accuracy": 0.1875
+    },
+    "old_combined_cold": {
+      "lines": 32,
+      "reference_characters": 830,
+      "substitutions": 25,
+      "deletions": 38,
+      "insertions": 12,
+      "edits": 75,
+      "cer": 0.09036144578313253,
+      "exact_line_accuracy": 0.1875
+    },
+    "old_combined_warm": {
+      "lines": 32,
+      "reference_characters": 830,
+      "substitutions": 25,
+      "deletions": 35,
+      "insertions": 11,
+      "edits": 71,
+      "cer": 0.0855421686746988,
+      "exact_line_accuracy": 0.1875
+    },
+    "symbols_confidence_cold": {
+      "lines": 32,
+      "reference_characters": 830,
+      "substitutions": 44,
+      "deletions": 11,
+      "insertions": 34,
+      "edits": 89,
+      "cer": 0.10722891566265061,
+      "exact_line_accuracy": 0.1875
+    },
+    "symbols_confidence_warm": {
+      "lines": 32,
+      "reference_characters": 830,
+      "substitutions": 45,
+      "deletions": 8,
+      "insertions": 32,
+      "edits": 85,
+      "cer": 0.10240963855421686,
+      "exact_line_accuracy": 0.25
+    },
+    "symbols_geometry": {
+      "lines": 32,
+      "reference_characters": 830,
+      "substitutions": 40,
+      "deletions": 15,
+      "insertions": 27,
+      "edits": 82,
+      "cer": 0.09879518072289156,
+      "exact_line_accuracy": 0.21875
+    },
+    "symbols_validity": {
+      "lines": 32,
+      "reference_characters": 830,
+      "substitutions": 43,
+      "deletions": 11,
+      "insertions": 32,
+      "edits": 86,
+      "cer": 0.10361445783132531,
+      "exact_line_accuracy": 0.25
+    },
+    "symbols_combined_cold": {
+      "lines": 32,
+      "reference_characters": 830,
+      "substitutions": 42,
+      "deletions": 14,
+      "insertions": 27,
+      "edits": 83,
+      "cer": 0.1,
+      "exact_line_accuracy": 0.1875
+    },
+    "symbols_combined_warm": {
+      "lines": 32,
+      "reference_characters": 830,
+      "substitutions": 41,
+      "deletions": 14,
+      "insertions": 29,
+      "edits": 84,
+      "cer": 0.10120481927710843,
+      "exact_line_accuracy": 0.25
+    }
+  },
+  "diagnostic_metrics": {
+    "B_frozen": {
+      "lines": 61,
+      "reference_characters": 1430,
+      "substitutions": 48,
+      "deletions": 53,
+      "insertions": 5,
+      "edits": 106,
+      "cer": 0.07412587412587412,
+      "exact_line_accuracy": 0.29508196721311475
+    }
+  },
+  "classes": 3950,
+  "official_test_read": false,
+  "CNN_retrained": false,
+  "limitations": [
+    "Previously inspected development set; no statistical significance claim",
+    "No measured character segmentation accuracy; transcript-alignment proxies only",
+    "Synthetic validity labels and selected training crops can be biased",
+    "SCUT exact dedup only; writer independence unknown",
+    "Known line regions only; not automatic whole-page OCR"
+  ]
+}
