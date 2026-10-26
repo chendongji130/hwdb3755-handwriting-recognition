@@ -2,7 +2,7 @@
   "scope": "GitHub source/model/results snapshot; raw datasets and raw image examples excluded",
   "files": {
     ".gitattributes": "2150db74e0accf89461c146403dda7bfe1ea87a6b5d15cc30cc03126fc8c22a3",
-    ".gitignore": "08d848aea51b5a6c517930124a11c4714ee0458ae64c3dea8b61e77fc9bfe8ce",
+    ".gitignore": "91bebb6b9f4fe1795c85e6cab4635ab0dd52b02267fbcb55e4afb0606f504c80",
     "datasets/README.md": "e555cc7e6540081748b56b37e513d64f83d96721ff2bc796a4f32b87ab136e33",
     "datasets/SCUT_audit.json": "fb728a5796632c10b77e221ebc73ae03658815d6208bb6929db7ec2b9738997e",
     "METHOD.md": "35289281431e0e0fb39af050dc886054fc5e2126dc1f12f558e7ab87de5b9802",
