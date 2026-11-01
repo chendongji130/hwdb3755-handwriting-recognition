@@ -1,0 +1,79 @@
+{
+  "scope": "validation only",
+  "checkpoint_epoch": 20,
+  "checkpoint_sha256": "a5b4bfb52a2b130d297e10ed4a70380d947e512df94de62167d5801e19d0ede6",
+  "language_model_source": "valid training transcriptions only",
+  "training_text_lines": 12223,
+  "beam_width": 8,
+  "top_k_nonblank_per_frame": 6,
+  "length_bonus": "lm_weight * log(vocabulary_size)",
+  "elapsed_seconds": 153.0,
+  "results": {
+    "greedy": {
+      "lines": 1327,
+      "reference_characters": 32985,
+      "substitutions": 3023,
+      "deletions": 448,
+      "insertions": 145,
+      "edits": 3616,
+      "cer": 0.10962558738820675,
+      "exact_lines": 246,
+      "exact_line_accuracy": 0.18538055764883196
+    },
+    "beam_no_lm": {
+      "lines": 1327,
+      "reference_characters": 32985,
+      "substitutions": 3025,
+      "deletions": 440,
+      "insertions": 142,
+      "edits": 3607,
+      "cer": 0.1093527360921631,
+      "exact_lines": 246,
+      "exact_line_accuracy": 0.18538055764883196
+    },
+    "lm_0.8": {
+      "lines": 1327,
+      "reference_characters": 32985,
+      "substitutions": 677,
+      "deletions": 75,
+      "insertions": 176,
+      "edits": 928,
+      "cer": 0.028134000303168108,
+      "exact_lines": 834,
+      "exact_line_accuracy": 0.6284853051996986
+    },
+    "lm_1.0": {
+      "lines": 1327,
+      "reference_characters": 32985,
+      "substitutions": 661,
+      "deletions": 72,
+      "insertions": 279,
+      "edits": 1012,
+      "cer": 0.030680612399575563,
+      "exact_lines": 822,
+      "exact_line_accuracy": 0.6194423511680482
+    },
+    "lm_1.5": {
+      "lines": 1327,
+      "reference_characters": 32985,
+      "substitutions": 745,
+      "deletions": 53,
+      "insertions": 889,
+      "edits": 1687,
+      "cer": 0.05114445960284978,
+      "exact_lines": 690,
+      "exact_line_accuracy": 0.5199698568198945
+    },
+    "lm_2.0": {
+      "lines": 1327,
+      "reference_characters": 32985,
+      "substitutions": 1022,
+      "deletions": 25,
+      "insertions": 2659,
+      "edits": 3706,
+      "cer": 0.11235410034864332,
+      "exact_lines": 444,
+      "exact_line_accuracy": 0.33458929917106256
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "scope": "validation: decoder weight selection",
+  "checkpoint_epoch": 20,
+  "checkpoint_sha256": "a5b4bfb52a2b130d297e10ed4a70380d947e512df94de62167d5801e19d0ede6",
+  "language_model_source": "valid training transcriptions only",
+  "training_text_lines": 12223,
+  "beam_width": 8,
+  "batch_size": 1,
+  "top_k_nonblank_per_frame": 6,
+  "length_bonus": "lm_weight * log(vocabulary_size)",
+  "elapsed_seconds": 91.1,
+  "results": {
+    "greedy": {
+      "lines": 1327,
+      "reference_characters": 32985,
+      "substitutions": 3053,
+      "deletions": 458,
+      "insertions": 146,
+      "edits": 3657,
+      "cer": 0.11086857662573897,
+      "exact_lines": 240,
+      "exact_line_accuracy": 0.1808590806330068
+    },
+    "beam_no_lm": {
+      "lines": 1327,
+      "reference_characters": 32985,
+      "substitutions": 3055,
+      "deletions": 444,
+      "insertions": 143,
+      "edits": 3642,
+      "cer": 0.11041382446566621,
+      "exact_lines": 241,
+      "exact_line_accuracy": 0.1816126601356443
+    },
+    "lm_0.6": {
+      "lines": 1327,
+      "reference_characters": 32985,
+      "substitutions": 727,
+      "deletions": 103,
+      "insertions": 137,
+      "edits": 967,
+      "cer": 0.029316355919357284,
+      "exact_lines": 820,
+      "exact_line_accuracy": 0.6179351921627732
+    }
+  }
+}

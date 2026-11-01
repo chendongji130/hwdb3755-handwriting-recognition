@@ -1,0 +1,46 @@
+{
+  "scope": "fixed, previously viewed test: exploratory evaluation of validation-selected decoder",
+  "checkpoint_epoch": 20,
+  "checkpoint_sha256": "a5b4bfb52a2b130d297e10ed4a70380d947e512df94de62167d5801e19d0ede6",
+  "language_model_source": "valid training transcriptions only",
+  "training_text_lines": 12223,
+  "beam_width": 8,
+  "top_k_nonblank_per_frame": 6,
+  "length_bonus": "lm_weight * log(vocabulary_size)",
+  "elapsed_seconds": 205.4,
+  "results": {
+    "greedy": {
+      "lines": 3432,
+      "reference_characters": 83761,
+      "substitutions": 6736,
+      "deletions": 992,
+      "insertions": 424,
+      "edits": 8152,
+      "cer": 0.09732453050942563,
+      "exact_lines": 902,
+      "exact_line_accuracy": 0.26282051282051283
+    },
+    "beam_no_lm": {
+      "lines": 3432,
+      "reference_characters": 83761,
+      "substitutions": 6733,
+      "deletions": 966,
+      "insertions": 427,
+      "edits": 8126,
+      "cer": 0.09701412351810508,
+      "exact_lines": 906,
+      "exact_line_accuracy": 0.263986013986014
+    },
+    "lm_0.6": {
+      "lines": 3432,
+      "reference_characters": 83761,
+      "substitutions": 2131,
+      "deletions": 272,
+      "insertions": 377,
+      "edits": 2780,
+      "cer": 0.03318967061042729,
+      "exact_lines": 2330,
+      "exact_line_accuracy": 0.6789044289044289
+    }
+  }
+}

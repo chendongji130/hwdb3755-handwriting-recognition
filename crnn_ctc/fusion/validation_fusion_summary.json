@@ -1,0 +1,364 @@
+{
+  "scope": "validation only; checkpoint was previously selected on this validation split",
+  "lines": 1327,
+  "writers": 24,
+  "reference_characters": 32985,
+  "standalone": {
+    "segmentation": {
+      "edits": 2584,
+      "cer": 0.07833863877520085,
+      "exact_lines": 361
+    },
+    "crnn_ctc": {
+      "edits": 3616,
+      "cer": 0.10962558738820675,
+      "exact_lines": 246
+    }
+  },
+  "best_apparent_block": [
+    "block_0.05",
+    {
+      "edits": 2608,
+      "cer": 0.07906624223131727,
+      "exact_lines": 350
+    }
+  ],
+  "best_apparent_line": [
+    "line_0.45",
+    {
+      "edits": 2565,
+      "cer": 0.07776261937244201,
+      "exact_lines": 362
+    }
+  ],
+  "writer_grouped_cv": {
+    "block": {
+      "edits": 2639,
+      "cer": 0.0800060633621343,
+      "exact_lines": 357,
+      "folds": [
+        {
+          "held_writers": [
+            1027,
+            1126,
+            1147,
+            1193,
+            1216
+          ],
+          "selected": "segmentation"
+        },
+        {
+          "held_writers": [
+            1031,
+            1129,
+            1154,
+            1197,
+            1221
+          ],
+          "selected": "segmentation"
+        },
+        {
+          "held_writers": [
+            1058,
+            1132,
+            1160,
+            1198,
+            1227
+          ],
+          "selected": "segmentation"
+        },
+        {
+          "held_writers": [
+            1082,
+            1141,
+            1166,
+            1199,
+            1230
+          ],
+          "selected": "segmentation"
+        },
+        {
+          "held_writers": [
+            1108,
+            1143,
+            1188,
+            1201
+          ],
+          "selected": "block_0.20"
+        }
+      ]
+    },
+    "line": {
+      "edits": 2577,
+      "cer": 0.07812642110050022,
+      "exact_lines": 362,
+      "folds": [
+        {
+          "held_writers": [
+            1027,
+            1126,
+            1147,
+            1193,
+            1216
+          ],
+          "selected": "line_0.45"
+        },
+        {
+          "held_writers": [
+            1031,
+            1129,
+            1154,
+            1197,
+            1221
+          ],
+          "selected": "line_0.45"
+        },
+        {
+          "held_writers": [
+            1058,
+            1132,
+            1160,
+            1198,
+            1227
+          ],
+          "selected": "line_0.45"
+        },
+        {
+          "held_writers": [
+            1082,
+            1141,
+            1166,
+            1199,
+            1230
+          ],
+          "selected": "line_0.40"
+        },
+        {
+          "held_writers": [
+            1108,
+            1143,
+            1188,
+            1201
+          ],
+          "selected": "line_0.45"
+        }
+      ]
+    }
+  },
+  "oracle_line_choice_diagnostic": {
+    "edits": 1790,
+    "cer": 0.054267091102016066
+  },
+  "all_thresholds": {
+    "segmentation": {
+      "edits": 2584,
+      "cer": 0.07833863877520085,
+      "exact_lines": 361
+    },
+    "crnn_ctc": {
+      "edits": 3616,
+      "cer": 0.10962558738820675,
+      "exact_lines": 246
+    },
+    "block_0.05": {
+      "edits": 2608,
+      "cer": 0.07906624223131727,
+      "exact_lines": 350
+    },
+    "line_0.05": {
+      "edits": 2584,
+      "cer": 0.07833863877520085,
+      "exact_lines": 361
+    },
+    "block_0.10": {
+      "edits": 2639,
+      "cer": 0.0800060633621343,
+      "exact_lines": 337
+    },
+    "line_0.10": {
+      "edits": 2584,
+      "cer": 0.07833863877520085,
+      "exact_lines": 361
+    },
+    "block_0.15": {
+      "edits": 2630,
+      "cer": 0.07973321206609064,
+      "exact_lines": 338
+    },
+    "line_0.15": {
+      "edits": 2584,
+      "cer": 0.07833863877520085,
+      "exact_lines": 361
+    },
+    "block_0.20": {
+      "edits": 2626,
+      "cer": 0.07961194482340458,
+      "exact_lines": 329
+    },
+    "line_0.20": {
+      "edits": 2584,
+      "cer": 0.07833863877520085,
+      "exact_lines": 361
+    },
+    "block_0.25": {
+      "edits": 2660,
+      "cer": 0.08064271638623617,
+      "exact_lines": 319
+    },
+    "line_0.25": {
+      "edits": 2584,
+      "cer": 0.07833863877520085,
+      "exact_lines": 361
+    },
+    "block_0.30": {
+      "edits": 2678,
+      "cer": 0.08118841897832348,
+      "exact_lines": 315
+    },
+    "line_0.30": {
+      "edits": 2584,
+      "cer": 0.07833863877520085,
+      "exact_lines": 361
+    },
+    "block_0.35": {
+      "edits": 2687,
+      "cer": 0.08146127027436714,
+      "exact_lines": 313
+    },
+    "line_0.35": {
+      "edits": 2575,
+      "cer": 0.0780657874791572,
+      "exact_lines": 362
+    },
+    "block_0.40": {
+      "edits": 2723,
+      "cer": 0.08255267545854177,
+      "exact_lines": 308
+    },
+    "line_0.40": {
+      "edits": 2566,
+      "cer": 0.07779293618311353,
+      "exact_lines": 362
+    },
+    "block_0.45": {
+      "edits": 2781,
+      "cer": 0.08431105047748977,
+      "exact_lines": 299
+    },
+    "line_0.45": {
+      "edits": 2565,
+      "cer": 0.07776261937244201,
+      "exact_lines": 362
+    },
+    "block_0.50": {
+      "edits": 2864,
+      "cer": 0.0868273457632257,
+      "exact_lines": 295
+    },
+    "line_0.50": {
+      "edits": 2587,
+      "cer": 0.0784295892072154,
+      "exact_lines": 362
+    },
+    "block_0.55": {
+      "edits": 2938,
+      "cer": 0.08907078975291799,
+      "exact_lines": 292
+    },
+    "line_0.55": {
+      "edits": 2633,
+      "cer": 0.0798241624981052,
+      "exact_lines": 360
+    },
+    "block_0.60": {
+      "edits": 3053,
+      "cer": 0.09255722298014249,
+      "exact_lines": 286
+    },
+    "line_0.60": {
+      "edits": 2776,
+      "cer": 0.08415946642413218,
+      "exact_lines": 354
+    },
+    "block_0.65": {
+      "edits": 3101,
+      "cer": 0.09401242989237532,
+      "exact_lines": 287
+    },
+    "line_0.65": {
+      "edits": 2930,
+      "cer": 0.08882825526754586,
+      "exact_lines": 352
+    },
+    "block_0.70": {
+      "edits": 3185,
+      "cer": 0.09655904198878278,
+      "exact_lines": 282
+    },
+    "line_0.70": {
+      "edits": 3023,
+      "cer": 0.09164771865999696,
+      "exact_lines": 343
+    },
+    "block_0.75": {
+      "edits": 3254,
+      "cer": 0.09865090192511748,
+      "exact_lines": 273
+    },
+    "line_0.75": {
+      "edits": 3160,
+      "cer": 0.09580112172199484,
+      "exact_lines": 335
+    },
+    "block_0.80": {
+      "edits": 3371,
+      "cer": 0.102197968773685,
+      "exact_lines": 258
+    },
+    "line_0.80": {
+      "edits": 3366,
+      "cer": 0.10204638472032743,
+      "exact_lines": 314
+    },
+    "block_0.85": {
+      "edits": 3491,
+      "cer": 0.1058359860542671,
+      "exact_lines": 250
+    },
+    "line_0.85": {
+      "edits": 3526,
+      "cer": 0.1068970744277702,
+      "exact_lines": 274
+    },
+    "block_0.90": {
+      "edits": 3645,
+      "cer": 0.11050477489768076,
+      "exact_lines": 242
+    },
+    "line_0.90": {
+      "edits": 3602,
+      "cer": 0.10920115203880552,
+      "exact_lines": 256
+    },
+    "block_0.95": {
+      "edits": 3882,
+      "cer": 0.11768985902683038,
+      "exact_lines": 202
+    },
+    "line_0.95": {
+      "edits": 3617,
+      "cer": 0.10965590419887827,
+      "exact_lines": 245
+    },
+    "block_1.00": {
+      "edits": 4258,
+      "cer": 0.1290889798393209,
+      "exact_lines": 165
+    },
+    "line_1.00": {
+      "edits": 3616,
+      "cer": 0.10962558738820675,
+      "exact_lines": 246
+    }
+  }
+}
