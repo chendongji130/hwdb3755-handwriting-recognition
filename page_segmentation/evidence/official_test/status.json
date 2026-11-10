@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "groups": {
+    "b1_a": {
+      "status": "PASS",
+      "pages": 300,
+      "jobs": 3511,
+      "failed_lines": 0,
+      "fresh_calls": 3177,
+      "reused_results": 334
+    },
+    "b1_b": {
+      "status": "PASS",
+      "pages": 300,
+      "jobs": 3511,
+      "failed_lines": 0,
+      "fresh_calls": 2054,
+      "reused_results": 1457
+    },
+    "gt_a": {
+      "status": "PASS",
+      "pages": 300,
+      "jobs": 3524,
+      "failed_lines": 0,
+      "fresh_calls": 3182,
+      "reused_results": 342
+    },
+    "gt_b": {
+      "status": "PASS",
+      "pages": 300,
+      "jobs": 3524,
+      "failed_lines": 0,
+      "fresh_calls": 2024,
+      "reused_results": 1500
+    }
+  },
+  "elapsed_seconds": 2522.782188,
+  "active_controller_seconds_this_attempt": 2079.988962299998,
+  "completed_at_utc": "2026-11-10T11:37:28.329980+00:00"
+}

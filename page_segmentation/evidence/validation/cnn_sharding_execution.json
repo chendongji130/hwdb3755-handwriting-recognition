@@ -1,0 +1,14 @@
+{
+  "scope": "Same frozen crops/model/decoder; disjoint whole-page CNN shards only; 4 CPU threads per worker",
+  "started_at_utc": "2026-11-10T10:17:24.378678+00:00",
+  "serial_completed_checkpoints": 117,
+  "serial_provenance_sha256": "b80797965a1c9b50ad0cc20a36d815a5cd015ab11eb6f67a120a5875d088a316",
+  "loads": [
+    339,
+    339,
+    339,
+    338
+  ],
+  "launcher_sha256": "d187a2387a0ec478aabc8469c2734de27909441320b97d0c6d7219731b3508fc",
+  "worker_sha256": "a6922e3470ba001dea6f0ac5a76ba1814653c284209441fa6ebf725f46cec783"
+}

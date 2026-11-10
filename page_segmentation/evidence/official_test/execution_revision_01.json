@@ -1,0 +1,28 @@
+{
+  "reason": "Windows transient status.json atomic-replace sharing lock; bounded retry and explicit checkpoint resume only",
+  "recorded_at_utc": "2026-11-10T11:02:33.153528+00:00",
+  "model_detector_decoder_and_config_unchanged": true,
+  "previous_worker_sha256": "2a7fd3eff57870ae7ad6d4ada50fa75070ea7347296d4c16862de1840760cb5b",
+  "changed_execution_and_provenance_sources": {
+    "official_test_recognition.py": {
+      "previous": "2a7fd3eff57870ae7ad6d4ada50fa75070ea7347296d4c16862de1840760cb5b",
+      "current": "6c044b97d91d5f053574a50ec380ece64e61ddd632c83c74619d8e8b5cb9d4d4"
+    },
+    "evaluate_official_test.py": {
+      "previous": "04742a866b0e9343419e5c26146a5de47b65af3f23226d140c30d996b9a9e1f2",
+      "current": "82562a50e3d4111a85f329f4f7e1a5e3b667ae16905e68b0be49607ae443fbc8"
+    }
+  },
+  "completed_checkpoints": {
+    "groups\\b1_a\\shards\\00": 115,
+    "groups\\b1_a\\shards\\01": 108,
+    "groups\\b1_a\\shards\\02": 111,
+    "groups\\b1_b\\shards\\00": 1457,
+    "groups\\gt_a\\shards\\00": 113,
+    "groups\\gt_a\\shards\\01": 111,
+    "groups\\gt_a\\shards\\02": 118,
+    "groups\\gt_b\\shards\\00": 1500
+  },
+  "original_protocol_sha256": "e9b939933291f40b3e1e30b9949b6ad02ea9b602469e92dae757d2f436fcdfda",
+  "original_source_snapshots_preserved": true
+}

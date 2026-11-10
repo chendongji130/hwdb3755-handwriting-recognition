@@ -1,0 +1,40 @@
+{
+  "deskew": {
+    "max_angle": 7.0,
+    "coarse_step": 0.5,
+    "fine_step": 0.1,
+    "analysis_width": 1000,
+    "minimum_gain": 0.015,
+    "minimum_angle": 0.25
+  },
+  "split": {
+    "suspicious_height_ratio": 1.5,
+    "local_prominence_ratio": 0.04,
+    "minimum_distance_scale_ratio": 0.9,
+    "minimum_distance_pitch_ratio": 0.65
+  },
+  "paths": {
+    "horizontal_step_scale_ratio": 0.15,
+    "maximum_slope": 0.25,
+    "search_half_pitch_ratio": 0.4,
+    "anchor_weight": 0.025,
+    "step_weight": 0.015
+  },
+  "assignment": {
+    "minimum_dominance": 0.7,
+    "maximum_component_height_ratio": 1.6
+  },
+  "evaluation": {
+    "development_split": "fixed_historical_official_test_300_pages",
+    "minimum_iou": 0.5,
+    "full_validation": false,
+    "official_test": true,
+    "selection_on_test": false
+  },
+  "recognition": {
+    "device": "cuda",
+    "threads": 4,
+    "batch_size": 1,
+    "decoder_b": "beam_lm"
+  }
+}

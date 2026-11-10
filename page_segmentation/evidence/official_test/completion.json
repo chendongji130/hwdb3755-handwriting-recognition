@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "completed_at_utc": "2026-11-10T11:42:47.107172+00:00",
+  "scope": "Same-device GT/B1 x CNN/CRNN; fixed historical official test; no B0 or test parameter selection",
+  "processed_pages_per_group": 300,
+  "primary_pages": 253,
+  "primary_reference_characters": 72053,
+  "unique_line_results": 14070,
+  "failed_lines": 0,
+  "b0_run": false,
+  "photos_evaluated": false,
+  "result_identity": "(group, job_id)",
+  "protocol_sha256": "e9b939933291f40b3e1e30b9949b6ad02ea9b602469e92dae757d2f436fcdfda",
+  "summary_sha256": "0a8bf4284799aafabe96ca47d84cf5613d3f20be4a67b010fe984d089f3a9dfa",
+  "effective_protocol_sha256": "a4bba3ee73242eaec59fc5d336f2e656a04fe0117186b8b8f78008b150b6e8cb",
+  "execution_revision_sha256": "05c0e08cb74470217b45fc83dd1079d49a7e754bdfbce798ed23cb9417a01398",
+  "report_sha256": "6baae590d80dd2fba58bebbc56c92712463117ad72c6f3b0fb0eb0a313df89e7",
+  "execution_status_sha256": "cab4a81abf5a5550cdfb0211e2cfdb88ee0ada541b324ca2186861d0d43c6a1b",
+  "reporting_sources_sha256": {
+    "write_official_test_report.py": "9d433d770f546fef222e6ae1e008f2b76c29824f97ad4e674a7c46df2281c461",
+    "complete_official_test.py": "14546a5c8c003025c23584193b75bc51a3d2ac3f4e802eea1d200c6c918cafed"
+  }
+}

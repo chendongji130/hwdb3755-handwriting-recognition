@@ -1,0 +1,73 @@
+{
+  "scope": "Previously viewed official historical test, no test selection; GT/B1 only, no B0",
+  "created_at_utc": "2026-11-10T10:55:25.547792+00:00",
+  "variant": "curved",
+  "pages": 300,
+  "primary_pages": 253,
+  "device": "cuda",
+  "batch_size": 1,
+  "threads_per_worker": 4,
+  "cnn_workers_per_group": 3,
+  "jobs_per_group": {
+    "b1_a": 3511,
+    "b1_b": 3511,
+    "gt_a": 3524,
+    "gt_b": 3524
+  },
+  "config_sha256": "6482b7a4e8316c68f68b0ac1eceec748f96daf857157ef8da62e4144ae027680",
+  "source_sha256": {
+    "official_test_recognition.py": "2a7fd3eff57870ae7ad6d4ada50fa75070ea7347296d4c16862de1840760cb5b",
+    "prepare_official_test.py": "568e9bdd177f49c9b08df3f2c290c7031d088e98f199fff6bbb6bfb99a506b78",
+    "segment_official_test.py": "753076c7776b206b9f6c73955822e54843a8f20d4f5afa34eeea594c82e71b25",
+    "evaluate_official_test.py": "04742a866b0e9343419e5c26146a5de47b65af3f23226d140c30d996b9a9e1f2",
+    "page_optimization.py": "2080fdb8d3d5c2d571ab8998ab985ed18cbd156887c33bb31d5b11716c0d14e0",
+    "run_page_optimization.py": "4e9f4bc0a89aded98b2dfe6f038be68371c2e22958ea789989fe54d2179d1258",
+    "recognize_pages.py": "b80ba02c42ba4e0e720ad1176dbed10212af0d0e892a6ef41ecf79735a81cdae",
+    "prepare_pages.py": "2de8d6e5a12f01d0b54990c8c8091bd5c93e596ce97e8964979758dceb9a125e",
+    "evaluate_optimization.py": "1fe54c6b1a073379b88fec06e0fa0743017c060217cc7cc494b8e65f57c84a07"
+  },
+  "preparation_sha256": "7cbbd7915dae19f22468f568896079ce266e659c5776079a5bd0caf4a8a2dd49",
+  "reference_sha256": "e04193ea4c2500ff5d6d424dffad8324a930957b0f46d4b37fbc9ebf05ae4817",
+  "test_image_manifest_sha256": "7cb498c66e0c66953c46897d21c1f456a753673c1238dd50fd20ab19cb8077c7",
+  "native": {
+    "a": {
+      "route": "a",
+      "device": "cuda",
+      "decoder": "frozen_B_with_train_ngram",
+      "batch_size": 1,
+      "threads": 4,
+      "torch_version": "2.5.1+cu121",
+      "cuda_available": true,
+      "vendor_sha256": {
+        "best.pt": "080ca40a97487feade10fce62ccd73770ab5a9223a097250f0a5e7594e7b9c03",
+        "model.py": "616582a3bc9e2ac8712c2208b328c9cf390f0959c0cd1e818030c466f564347a",
+        "preprocessing.py": "bfdc6fd6c3f44e2ef6d9f88cf4025e6acbb2517712bb2feb2e576e241247b2ef",
+        "pipeline.py": "74dec7dee97da23f1066dc5ea5b3772a91d972c95257bd38bd0ba825862cfb1e",
+        "segmentation_api.py": "6f6b002fc7bfba745af2ebe70954ae1af155841d28813f0ec3f2908ba76fc827",
+        "inference_config.json": "b6f770ed9be834e1c4c50abcaad2866eac2979e83ce752ea61e2c68357456549",
+        "classes.json": "845441c934f4dbccb33f8bb990103c6895dd547e0d8ac382a4a4debe77c61e6c",
+        "scoring_models.json": "128bf36f9ce1984d129a10fdef622a71f60f0e3fc6d16b2b46e0c2ff868ca73c",
+        "lm_training_texts.json": "e3e864f0cd3da6b48a643873626f81e734334c4d1b68466abc38f765ba409d58"
+      },
+      "adapter_sha256": "b80ba02c42ba4e0e720ad1176dbed10212af0d0e892a6ef41ecf79735a81cdae"
+    },
+    "b": {
+      "route": "b",
+      "device": "cuda",
+      "decoder": "beam_lm",
+      "batch_size": 1,
+      "threads": 4,
+      "torch_version": "2.5.1+cu121",
+      "cuda_available": true,
+      "vendor_sha256": {
+        "experiment_01/frozen_epoch20.pt": "a5b4bfb52a2b130d297e10ed4a70380d947e512df94de62167d5801e19d0ede6",
+        "model.py": "2cc0bb1704c5b6ae610022dcc3a4e4b9f13e6d2e1724ef3550a5d801604a5195",
+        "data.py": "632679b723b168fd3015b1a35d8db1f25329b63c0bc3e855aaed43860a51461b",
+        "inference_api.py": "5d637b450eecf145c452f50d0aaf04cf43b1005bd4183af11a6507d2b992cc8a",
+        "ctc_beam.py": "b119850026bb44dbf1f6a041988159e407bea98e287ebb248bd6561570e3d417",
+        "lm_training_texts.json": "b83c45615df20cd8d55724006dc5f30e8628e6bfe3264738d1257a54408ab5f2"
+      },
+      "adapter_sha256": "b80ba02c42ba4e0e720ad1176dbed10212af0d0e892a6ef41ecf79735a81cdae"
+    }
+  }
+}
