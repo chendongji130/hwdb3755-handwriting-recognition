@@ -1,0 +1,3 @@
+# Preserve audited bytes across Git checkouts.
+* -text
+*.png binary
