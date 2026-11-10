@@ -1,0 +1,1301 @@
+{
+  "scope": "Full exposed validation, frozen B1 configuration, 120 processed / 99 scored pages; official test excluded",
+  "geometry": {
+    "scope": "Post-hoc source-space box envelopes and GT ink point coverage; not direct photometric fidelity",
+    "f1": 0.9739258171134778,
+    "gt_lines": 1368,
+    "pred_lines": 1355,
+    "tp": 1326,
+    "fp": 29,
+    "fn": 42,
+    "retained_matching_foreground": 45242308,
+    "gt_foreground": 46261615,
+    "pred_region_foreground": 46261615,
+    "foreground_region_recall": 0.9779664631249904,
+    "foreground_region_precision": 0.9779664631249904
+  },
+  "routes": {
+    "a": {
+      "metrics": {
+        "gt": {
+          "edits": 2106,
+          "cer": 0.0754081924949871
+        },
+        "b0": {
+          "edits": 4851,
+          "cer": 0.173696648524778
+        },
+        "candidate": {
+          "edits": 2306,
+          "cer": 0.08256946433686622
+        }
+      },
+      "processed_pages": 120,
+      "scored_pages": 99,
+      "characters": 27928,
+      "error_types": {
+        "gt": {
+          "substitutions": 863,
+          "deletions": 1107,
+          "insertions": 136
+        },
+        "b0": {
+          "substitutions": 2580,
+          "deletions": 1920,
+          "insertions": 351
+        },
+        "candidate": {
+          "substitutions": 964,
+          "deletions": 1115,
+          "insertions": 227
+        }
+      },
+      "zero_error_pages": {
+        "gt": 0,
+        "b0": 0,
+        "candidate": 0
+      },
+      "improved_pages": 68,
+      "worse_pages": 14,
+      "tied_pages": 17,
+      "writers": {
+        "1027": {
+          "characters": 1543,
+          "gt_edits": 63,
+          "b0_edits": 336,
+          "b1_edits": 67
+        },
+        "1031": {
+          "characters": 941,
+          "gt_edits": 55,
+          "b0_edits": 62,
+          "b1_edits": 53
+        },
+        "1058": {
+          "characters": 1235,
+          "gt_edits": 75,
+          "b0_edits": 99,
+          "b1_edits": 78
+        },
+        "1082": {
+          "characters": 1137,
+          "gt_edits": 76,
+          "b0_edits": 92,
+          "b1_edits": 80
+        },
+        "1108": {
+          "characters": 1445,
+          "gt_edits": 100,
+          "b0_edits": 100,
+          "b1_edits": 100
+        },
+        "1126": {
+          "characters": 1217,
+          "gt_edits": 64,
+          "b0_edits": 70,
+          "b1_edits": 66
+        },
+        "1129": {
+          "characters": 603,
+          "gt_edits": 63,
+          "b0_edits": 122,
+          "b1_edits": 66
+        },
+        "1132": {
+          "characters": 1447,
+          "gt_edits": 185,
+          "b0_edits": 204,
+          "b1_edits": 175
+        },
+        "1141": {
+          "characters": 1514,
+          "gt_edits": 121,
+          "b0_edits": 757,
+          "b1_edits": 113
+        },
+        "1143": {
+          "characters": 1275,
+          "gt_edits": 88,
+          "b0_edits": 407,
+          "b1_edits": 148
+        },
+        "1147": {
+          "characters": 1510,
+          "gt_edits": 76,
+          "b0_edits": 78,
+          "b1_edits": 87
+        },
+        "1154": {
+          "characters": 938,
+          "gt_edits": 68,
+          "b0_edits": 133,
+          "b1_edits": 97
+        },
+        "1160": {
+          "characters": 1147,
+          "gt_edits": 120,
+          "b0_edits": 160,
+          "b1_edits": 127
+        },
+        "1166": {
+          "characters": 1205,
+          "gt_edits": 101,
+          "b0_edits": 235,
+          "b1_edits": 115
+        },
+        "1188": {
+          "characters": 927,
+          "gt_edits": 112,
+          "b0_edits": 301,
+          "b1_edits": 99
+        },
+        "1193": {
+          "characters": 1238,
+          "gt_edits": 25,
+          "b0_edits": 27,
+          "b1_edits": 26
+        },
+        "1197": {
+          "characters": 1540,
+          "gt_edits": 68,
+          "b0_edits": 89,
+          "b1_edits": 66
+        },
+        "1198": {
+          "characters": 898,
+          "gt_edits": 79,
+          "b0_edits": 548,
+          "b1_edits": 127
+        },
+        "1199": {
+          "characters": 1467,
+          "gt_edits": 261,
+          "b0_edits": 278,
+          "b1_edits": 262
+        },
+        "1201": {
+          "characters": 641,
+          "gt_edits": 59,
+          "b0_edits": 63,
+          "b1_edits": 59
+        },
+        "1216": {
+          "characters": 626,
+          "gt_edits": 58,
+          "b0_edits": 289,
+          "b1_edits": 98
+        },
+        "1221": {
+          "characters": 1226,
+          "gt_edits": 54,
+          "b0_edits": 201,
+          "b1_edits": 67
+        },
+        "1227": {
+          "characters": 974,
+          "gt_edits": 93,
+          "b0_edits": 115,
+          "b1_edits": 86
+        },
+        "1230": {
+          "characters": 1234,
+          "gt_edits": 42,
+          "b0_edits": 85,
+          "b1_edits": 44
+        }
+      },
+      "geometry_groups": {
+        "all_boxes_matched": {
+          "pages": 80,
+          "characters": 22400,
+          "cer": {
+            "gt": 0.07566964285714285,
+            "b0": 0.1339732142857143,
+            "candidate": 0.075625
+          }
+        },
+        "box_mismatch": {
+          "pages": 19,
+          "characters": 5528,
+          "cer": {
+            "gt": 0.07434876989869754,
+            "b0": 0.3346599131693198,
+            "candidate": 0.11070911722141824
+          }
+        }
+      },
+      "top_regressions": [
+        {
+          "page_id": "casia-hwdb2.1--1147-P16--036d9f92c742e958",
+          "included": true,
+          "reference_characters": 315,
+          "failed_lines": 0,
+          "gt": {
+            "edits": 22,
+            "substitutions": 9,
+            "deletions": 2,
+            "insertions": 11
+          },
+          "b0": {
+            "edits": 21,
+            "substitutions": 9,
+            "deletions": 3,
+            "insertions": 9
+          },
+          "candidate": {
+            "edits": 31,
+            "substitutions": 9,
+            "deletions": 4,
+            "insertions": 18
+          },
+          "delta_edits_vs_b0": 10,
+          "delta_cer_pp_vs_b0": 3.1746031746031744
+        },
+        {
+          "page_id": "casia-hwdb2.1--1201-P16--2b562646c2760dfc",
+          "included": true,
+          "reference_characters": 270,
+          "failed_lines": 0,
+          "gt": {
+            "edits": 23,
+            "substitutions": 13,
+            "deletions": 8,
+            "insertions": 2
+          },
+          "b0": {
+            "edits": 20,
+            "substitutions": 11,
+            "deletions": 8,
+            "insertions": 1
+          },
+          "candidate": {
+            "edits": 25,
+            "substitutions": 14,
+            "deletions": 11,
+            "insertions": 0
+          },
+          "delta_edits_vs_b0": 5,
+          "delta_cer_pp_vs_b0": 1.8518518518518519
+        },
+        {
+          "page_id": "casia-hwdb2.1--1132-P20--8584fde90023b82c",
+          "included": true,
+          "reference_characters": 248,
+          "failed_lines": 0,
+          "gt": {
+            "edits": 24,
+            "substitutions": 7,
+            "deletions": 17,
+            "insertions": 0
+          },
+          "b0": {
+            "edits": 19,
+            "substitutions": 5,
+            "deletions": 14,
+            "insertions": 0
+          },
+          "candidate": {
+            "edits": 23,
+            "substitutions": 7,
+            "deletions": 16,
+            "insertions": 0
+          },
+          "delta_edits_vs_b0": 4,
+          "delta_cer_pp_vs_b0": 1.6129032258064515
+        },
+        {
+          "page_id": "casia-hwdb2.1--1199-P17--b0c330ffee0bcd21",
+          "included": true,
+          "reference_characters": 253,
+          "failed_lines": 0,
+          "gt": {
+            "edits": 59,
+            "substitutions": 24,
+            "deletions": 34,
+            "insertions": 1
+          },
+          "b0": {
+            "edits": 62,
+            "substitutions": 29,
+            "deletions": 32,
+            "insertions": 1
+          },
+          "candidate": {
+            "edits": 65,
+            "substitutions": 28,
+            "deletions": 36,
+            "insertions": 1
+          },
+          "delta_edits_vs_b0": 3,
+          "delta_cer_pp_vs_b0": 1.1857707509881423
+        },
+        {
+          "page_id": "casia-hwdb2.1--1082-P17--6e3ab40a1729ba9f",
+          "included": true,
+          "reference_characters": 280,
+          "failed_lines": 0,
+          "gt": {
+            "edits": 13,
+            "substitutions": 1,
+            "deletions": 12,
+            "insertions": 0
+          },
+          "b0": {
+            "edits": 14,
+            "substitutions": 5,
+            "deletions": 9,
+            "insertions": 0
+          },
+          "candidate": {
+            "edits": 16,
+            "substitutions": 2,
+            "deletions": 14,
+            "insertions": 0
+          },
+          "delta_edits_vs_b0": 2,
+          "delta_cer_pp_vs_b0": 0.7142857142857143
+        }
+      ],
+      "top_improvements": [
+        {
+          "page_id": "casia-hwdb2.1--1141-P20--3b98f7385f9bbdd8",
+          "included": true,
+          "reference_characters": 316,
+          "failed_lines": 0,
+          "gt": {
+            "edits": 28,
+            "substitutions": 12,
+            "deletions": 13,
+            "insertions": 3
+          },
+          "b0": {
+            "edits": 198,
+            "substitutions": 121,
+            "deletions": 73,
+            "insertions": 4
+          },
+          "candidate": {
+            "edits": 27,
+            "substitutions": 15,
+            "deletions": 7,
+            "insertions": 5
+          },
+          "delta_edits_vs_b0": -171,
+          "delta_cer_pp_vs_b0": -54.11392405063291
+        },
+        {
+          "page_id": "casia-hwdb2.1--1198-P17--f3e018c93ecebffb",
+          "included": true,
+          "reference_characters": 298,
+          "failed_lines": 0,
+          "gt": {
+            "edits": 35,
+            "substitutions": 15,
+            "deletions": 20,
+            "insertions": 0
+          },
+          "b0": {
+            "edits": 205,
+            "substitutions": 107,
+            "deletions": 97,
+            "insertions": 1
+          },
+          "candidate": {
+            "edits": 34,
+            "substitutions": 15,
+            "deletions": 18,
+            "insertions": 1
+          },
+          "delta_edits_vs_b0": -171,
+          "delta_cer_pp_vs_b0": -57.38255033557047
+        },
+        {
+          "page_id": "casia-hwdb2.1--1188-P20--db26b36315e774e2",
+          "included": true,
+          "reference_characters": 302,
+          "failed_lines": 0,
+          "gt": {
+            "edits": 33,
+            "substitutions": 18,
+            "deletions": 14,
+            "insertions": 1
+          },
+          "b0": {
+            "edits": 194,
+            "substitutions": 90,
+            "deletions": 97,
+            "insertions": 7
+          },
+          "candidate": {
+            "edits": 29,
+            "substitutions": 22,
+            "deletions": 6,
+            "insertions": 1
+          },
+          "delta_edits_vs_b0": -165,
+          "delta_cer_pp_vs_b0": -54.63576158940398
+        },
+        {
+          "page_id": "casia-hwdb2.1--1143-P16--85c86c60d8fff33c",
+          "included": true,
+          "reference_characters": 270,
+          "failed_lines": 0,
+          "gt": {
+            "edits": 11,
+            "substitutions": 4,
+            "deletions": 1,
+            "insertions": 6
+          },
+          "b0": {
+            "edits": 191,
+            "substitutions": 102,
+            "deletions": 82,
+            "insertions": 7
+          },
+          "candidate": {
+            "edits": 32,
+            "substitutions": 16,
+            "deletions": 9,
+            "insertions": 7
+          },
+          "delta_edits_vs_b0": -159,
+          "delta_cer_pp_vs_b0": -58.888888888888886
+        },
+        {
+          "page_id": "casia-hwdb2.1--1141-P18--d2e1d1bd96b187bb",
+          "included": true,
+          "reference_characters": 299,
+          "failed_lines": 0,
+          "gt": {
+            "edits": 30,
+            "substitutions": 14,
+            "deletions": 14,
+            "insertions": 2
+          },
+          "b0": {
+            "edits": 180,
+            "substitutions": 118,
+            "deletions": 37,
+            "insertions": 25
+          },
+          "candidate": {
+            "edits": 22,
+            "substitutions": 11,
+            "deletions": 8,
+            "insertions": 3
+          },
+          "delta_edits_vs_b0": -158,
+          "delta_cer_pp_vs_b0": -52.84280936454849
+        }
+      ],
+      "largest_gaps_vs_gt": [
+        {
+          "page_id": "casia-hwdb2.1--1216-P19--80c95131d0df056c",
+          "included": true,
+          "reference_characters": 329,
+          "failed_lines": 0,
+          "gt": {
+            "edits": 28,
+            "substitutions": 12,
+            "deletions": 15,
+            "insertions": 1
+          },
+          "b0": {
+            "edits": 195,
+            "substitutions": 102,
+            "deletions": 90,
+            "insertions": 3
+          },
+          "candidate": {
+            "edits": 72,
+            "substitutions": 16,
+            "deletions": 55,
+            "insertions": 1
+          },
+          "delta_edits_vs_b0": -123,
+          "delta_cer_pp_vs_b0": -37.38601823708207
+        },
+        {
+          "page_id": "casia-hwdb2.1--1198-P20--50ecfcd97fce4349",
+          "included": true,
+          "reference_characters": 315,
+          "failed_lines": 0,
+          "gt": {
+            "edits": 29,
+            "substitutions": 15,
+            "deletions": 14,
+            "insertions": 0
+          },
+          "b0": {
+            "edits": 170,
+            "substitutions": 117,
+            "deletions": 49,
+            "insertions": 4
+          },
+          "candidate": {
+            "edits": 70,
+            "substitutions": 27,
+            "deletions": 25,
+            "insertions": 18
+          },
+          "delta_edits_vs_b0": -100,
+          "delta_cer_pp_vs_b0": -31.746031746031747
+        },
+        {
+          "page_id": "casia-hwdb2.1--1143-P18--40929effd9727e53",
+          "included": true,
+          "reference_characters": 307,
+          "failed_lines": 0,
+          "gt": {
+            "edits": 33,
+            "substitutions": 13,
+            "deletions": 3,
+            "insertions": 17
+          },
+          "b0": {
+            "edits": 68,
+            "substitutions": 34,
+            "deletions": 13,
+            "insertions": 21
+          },
+          "candidate": {
+            "edits": 61,
+            "substitutions": 18,
+            "deletions": 28,
+            "insertions": 15
+          },
+          "delta_edits_vs_b0": -7,
+          "delta_cer_pp_vs_b0": -2.2801302931596092
+        },
+        {
+          "page_id": "casia-hwdb2.1--1143-P16--85c86c60d8fff33c",
+          "included": true,
+          "reference_characters": 270,
+          "failed_lines": 0,
+          "gt": {
+            "edits": 11,
+            "substitutions": 4,
+            "deletions": 1,
+            "insertions": 6
+          },
+          "b0": {
+            "edits": 191,
+            "substitutions": 102,
+            "deletions": 82,
+            "insertions": 7
+          },
+          "candidate": {
+            "edits": 32,
+            "substitutions": 16,
+            "deletions": 9,
+            "insertions": 7
+          },
+          "delta_edits_vs_b0": -159,
+          "delta_cer_pp_vs_b0": -58.888888888888886
+        },
+        {
+          "page_id": "casia-hwdb2.1--1154-P18--c03001d625fe92fe",
+          "included": true,
+          "reference_characters": 225,
+          "failed_lines": 0,
+          "gt": {
+            "edits": 16,
+            "substitutions": 7,
+            "deletions": 9,
+            "insertions": 0
+          },
+          "b0": {
+            "edits": 37,
+            "substitutions": 11,
+            "deletions": 25,
+            "insertions": 1
+          },
+          "candidate": {
+            "edits": 32,
+            "substitutions": 11,
+            "deletions": 20,
+            "insertions": 1
+          },
+          "delta_edits_vs_b0": -5,
+          "delta_cer_pp_vs_b0": -2.2222222222222223
+        }
+      ],
+      "same_pixel_controls": [],
+      "execution": {
+        "status": "PASS",
+        "pages": 120,
+        "jobs": 1355,
+        "failed_lines": 0,
+        "shards": 4,
+        "fresh_calls_this_invocation": 1238,
+        "reused_serial_checkpoints": 117,
+        "shard_wall_seconds": 541.0326373999997,
+        "started_at_utc": "2026-11-10T10:17:24.378678+00:00",
+        "completed_at_utc": "2026-11-10T10:26:25.413521+00:00"
+      },
+      "cached_control_receipts": {
+        "provenance.json": "cf97ca75e62158d7470453f7293829a142bf5a7ccad788bd8d5c5380360abb4c",
+        "line_predictions.jsonl": "53338c6869a3e11958b7f44a6e26a57d49408bfe78c196b4a0d145c4565b663a",
+        "page_predictions.jsonl": "6cd8e64e4cbffe4a558448d8536bc43b489bb62752ae5109d2f59f76e22b4717"
+      }
+    },
+    "b": {
+      "metrics": {
+        "gt": {
+          "edits": 876,
+          "cer": 0.03136637066743054
+        },
+        "b0": {
+          "edits": 3047,
+          "cer": 0.10910197651102836
+        },
+        "candidate": {
+          "edits": 938,
+          "cer": 0.03358636493841306
+        }
+      },
+      "processed_pages": 120,
+      "scored_pages": 99,
+      "characters": 27928,
+      "error_types": {
+        "gt": {
+          "substitutions": 655,
+          "deletions": 83,
+          "insertions": 138
+        },
+        "b0": {
+          "substitutions": 1953,
+          "deletions": 736,
+          "insertions": 358
+        },
+        "candidate": {
+          "substitutions": 633,
+          "deletions": 154,
+          "insertions": 151
+        }
+      },
+      "zero_error_pages": {
+        "gt": 4,
+        "b0": 2,
+        "candidate": 6
+      },
+      "improved_pages": 73,
+      "worse_pages": 10,
+      "tied_pages": 16,
+      "writers": {
+        "1027": {
+          "characters": 1543,
+          "gt_edits": 25,
+          "b0_edits": 211,
+          "b1_edits": 17
+        },
+        "1031": {
+          "characters": 941,
+          "gt_edits": 12,
+          "b0_edits": 20,
+          "b1_edits": 16
+        },
+        "1058": {
+          "characters": 1235,
+          "gt_edits": 16,
+          "b0_edits": 28,
+          "b1_edits": 19
+        },
+        "1082": {
+          "characters": 1137,
+          "gt_edits": 21,
+          "b0_edits": 25,
+          "b1_edits": 24
+        },
+        "1108": {
+          "characters": 1445,
+          "gt_edits": 32,
+          "b0_edits": 30,
+          "b1_edits": 34
+        },
+        "1126": {
+          "characters": 1217,
+          "gt_edits": 46,
+          "b0_edits": 40,
+          "b1_edits": 31
+        },
+        "1129": {
+          "characters": 603,
+          "gt_edits": 15,
+          "b0_edits": 40,
+          "b1_edits": 26
+        },
+        "1132": {
+          "characters": 1447,
+          "gt_edits": 49,
+          "b0_edits": 76,
+          "b1_edits": 60
+        },
+        "1141": {
+          "characters": 1514,
+          "gt_edits": 74,
+          "b0_edits": 630,
+          "b1_edits": 61
+        },
+        "1143": {
+          "characters": 1275,
+          "gt_edits": 67,
+          "b0_edits": 331,
+          "b1_edits": 75
+        },
+        "1147": {
+          "characters": 1510,
+          "gt_edits": 18,
+          "b0_edits": 12,
+          "b1_edits": 12
+        },
+        "1154": {
+          "characters": 938,
+          "gt_edits": 23,
+          "b0_edits": 58,
+          "b1_edits": 46
+        },
+        "1160": {
+          "characters": 1147,
+          "gt_edits": 18,
+          "b0_edits": 57,
+          "b1_edits": 24
+        },
+        "1166": {
+          "characters": 1205,
+          "gt_edits": 54,
+          "b0_edits": 176,
+          "b1_edits": 44
+        },
+        "1188": {
+          "characters": 927,
+          "gt_edits": 71,
+          "b0_edits": 217,
+          "b1_edits": 61
+        },
+        "1193": {
+          "characters": 1238,
+          "gt_edits": 6,
+          "b0_edits": 7,
+          "b1_edits": 6
+        },
+        "1197": {
+          "characters": 1540,
+          "gt_edits": 12,
+          "b0_edits": 27,
+          "b1_edits": 12
+        },
+        "1198": {
+          "characters": 898,
+          "gt_edits": 76,
+          "b0_edits": 456,
+          "b1_edits": 93
+        },
+        "1199": {
+          "characters": 1467,
+          "gt_edits": 140,
+          "b0_edits": 130,
+          "b1_edits": 128
+        },
+        "1201": {
+          "characters": 641,
+          "gt_edits": 25,
+          "b0_edits": 31,
+          "b1_edits": 25
+        },
+        "1216": {
+          "characters": 626,
+          "gt_edits": 28,
+          "b0_edits": 231,
+          "b1_edits": 75
+        },
+        "1221": {
+          "characters": 1226,
+          "gt_edits": 18,
+          "b0_edits": 126,
+          "b1_edits": 19
+        },
+        "1227": {
+          "characters": 974,
+          "gt_edits": 12,
+          "b0_edits": 29,
+          "b1_edits": 7
+        },
+        "1230": {
+          "characters": 1234,
+          "gt_edits": 18,
+          "b0_edits": 59,
+          "b1_edits": 23
+        }
+      },
+      "geometry_groups": {
+        "all_boxes_matched": {
+          "pages": 80,
+          "characters": 22400,
+          "cer": {
+            "gt": 0.028973214285714286,
+            "b0": 0.07165178571428571,
+            "candidate": 0.026785714285714284
+          }
+        },
+        "box_mismatch": {
+          "pages": 19,
+          "characters": 5528,
+          "cer": {
+            "gt": 0.041063675832127354,
+            "b0": 0.26085383502170767,
+            "candidate": 0.06114327062228654
+          }
+        }
+      },
+      "top_regressions": [
+        {
+          "page_id": "casia-hwdb2.1--1082-P20--d4613c104faff9fb",
+          "included": true,
+          "reference_characters": 237,
+          "failed_lines": 0,
+          "gt": {
+            "edits": 9,
+            "substitutions": 7,
+            "deletions": 1,
+            "insertions": 1
+          },
+          "b0": {
+            "edits": 9,
+            "substitutions": 8,
+            "deletions": 0,
+            "insertions": 1
+          },
+          "candidate": {
+            "edits": 13,
+            "substitutions": 11,
+            "deletions": 1,
+            "insertions": 1
+          },
+          "delta_edits_vs_b0": 4,
+          "delta_cer_pp_vs_b0": 1.6877637130801688
+        },
+        {
+          "page_id": "casia-hwdb2.1--1199-P19--b3b1ee7f52217088",
+          "included": true,
+          "reference_characters": 325,
+          "failed_lines": 0,
+          "gt": {
+            "edits": 20,
+            "substitutions": 20,
+            "deletions": 0,
+            "insertions": 0
+          },
+          "b0": {
+            "edits": 20,
+            "substitutions": 19,
+            "deletions": 0,
+            "insertions": 1
+          },
+          "candidate": {
+            "edits": 24,
+            "substitutions": 24,
+            "deletions": 0,
+            "insertions": 0
+          },
+          "delta_edits_vs_b0": 4,
+          "delta_cer_pp_vs_b0": 1.2307692307692308
+        },
+        {
+          "page_id": "casia-hwdb2.1--1031-P19--ef01c2fe0f7ac7b3",
+          "included": true,
+          "reference_characters": 195,
+          "failed_lines": 0,
+          "gt": {
+            "edits": 1,
+            "substitutions": 1,
+            "deletions": 0,
+            "insertions": 0
+          },
+          "b0": {
+            "edits": 3,
+            "substitutions": 2,
+            "deletions": 1,
+            "insertions": 0
+          },
+          "candidate": {
+            "edits": 5,
+            "substitutions": 2,
+            "deletions": 1,
+            "insertions": 2
+          },
+          "delta_edits_vs_b0": 2,
+          "delta_cer_pp_vs_b0": 1.0256410256410255
+        },
+        {
+          "page_id": "casia-hwdb2.1--1108-P17--33be65a9a3fc1390",
+          "included": true,
+          "reference_characters": 322,
+          "failed_lines": 0,
+          "gt": {
+            "edits": 8,
+            "substitutions": 3,
+            "deletions": 3,
+            "insertions": 2
+          },
+          "b0": {
+            "edits": 6,
+            "substitutions": 3,
+            "deletions": 2,
+            "insertions": 1
+          },
+          "candidate": {
+            "edits": 8,
+            "substitutions": 3,
+            "deletions": 2,
+            "insertions": 3
+          },
+          "delta_edits_vs_b0": 2,
+          "delta_cer_pp_vs_b0": 0.6211180124223602
+        },
+        {
+          "page_id": "casia-hwdb2.1--1108-P20--09001adc86801bfd",
+          "included": true,
+          "reference_characters": 248,
+          "failed_lines": 0,
+          "gt": {
+            "edits": 7,
+            "substitutions": 5,
+            "deletions": 1,
+            "insertions": 1
+          },
+          "b0": {
+            "edits": 7,
+            "substitutions": 4,
+            "deletions": 2,
+            "insertions": 1
+          },
+          "candidate": {
+            "edits": 9,
+            "substitutions": 6,
+            "deletions": 2,
+            "insertions": 1
+          },
+          "delta_edits_vs_b0": 2,
+          "delta_cer_pp_vs_b0": 0.8064516129032258
+        }
+      ],
+      "top_improvements": [
+        {
+          "page_id": "casia-hwdb2.1--1141-P20--3b98f7385f9bbdd8",
+          "included": true,
+          "reference_characters": 316,
+          "failed_lines": 0,
+          "gt": {
+            "edits": 19,
+            "substitutions": 16,
+            "deletions": 0,
+            "insertions": 3
+          },
+          "b0": {
+            "edits": 160,
+            "substitutions": 86,
+            "deletions": 72,
+            "insertions": 2
+          },
+          "candidate": {
+            "edits": 9,
+            "substitutions": 8,
+            "deletions": 0,
+            "insertions": 1
+          },
+          "delta_edits_vs_b0": -151,
+          "delta_cer_pp_vs_b0": -47.78481012658228
+        },
+        {
+          "page_id": "casia-hwdb2.1--1188-P20--db26b36315e774e2",
+          "included": true,
+          "reference_characters": 302,
+          "failed_lines": 0,
+          "gt": {
+            "edits": 18,
+            "substitutions": 15,
+            "deletions": 3,
+            "insertions": 0
+          },
+          "b0": {
+            "edits": 160,
+            "substitutions": 88,
+            "deletions": 56,
+            "insertions": 16
+          },
+          "candidate": {
+            "edits": 11,
+            "substitutions": 11,
+            "deletions": 0,
+            "insertions": 0
+          },
+          "delta_edits_vs_b0": -149,
+          "delta_cer_pp_vs_b0": -49.33774834437086
+        },
+        {
+          "page_id": "casia-hwdb2.1--1143-P16--85c86c60d8fff33c",
+          "included": true,
+          "reference_characters": 270,
+          "failed_lines": 0,
+          "gt": {
+            "edits": 23,
+            "substitutions": 16,
+            "deletions": 3,
+            "insertions": 4
+          },
+          "b0": {
+            "edits": 172,
+            "substitutions": 108,
+            "deletions": 52,
+            "insertions": 12
+          },
+          "candidate": {
+            "edits": 24,
+            "substitutions": 10,
+            "deletions": 8,
+            "insertions": 6
+          },
+          "delta_edits_vs_b0": -148,
+          "delta_cer_pp_vs_b0": -54.81481481481482
+        },
+        {
+          "page_id": "casia-hwdb2.1--1198-P17--f3e018c93ecebffb",
+          "included": true,
+          "reference_characters": 298,
+          "failed_lines": 0,
+          "gt": {
+            "edits": 26,
+            "substitutions": 21,
+            "deletions": 3,
+            "insertions": 2
+          },
+          "b0": {
+            "edits": 158,
+            "substitutions": 108,
+            "deletions": 46,
+            "insertions": 4
+          },
+          "candidate": {
+            "edits": 15,
+            "substitutions": 10,
+            "deletions": 1,
+            "insertions": 4
+          },
+          "delta_edits_vs_b0": -143,
+          "delta_cer_pp_vs_b0": -47.986577181208055
+        },
+        {
+          "page_id": "casia-hwdb2.1--1141-P17--e2885842793d81f1",
+          "included": true,
+          "reference_characters": 301,
+          "failed_lines": 0,
+          "gt": {
+            "edits": 12,
+            "substitutions": 7,
+            "deletions": 2,
+            "insertions": 3
+          },
+          "b0": {
+            "edits": 154,
+            "substitutions": 80,
+            "deletions": 73,
+            "insertions": 1
+          },
+          "candidate": {
+            "edits": 14,
+            "substitutions": 9,
+            "deletions": 4,
+            "insertions": 1
+          },
+          "delta_edits_vs_b0": -140,
+          "delta_cer_pp_vs_b0": -46.51162790697674
+        }
+      ],
+      "largest_gaps_vs_gt": [
+        {
+          "page_id": "casia-hwdb2.1--1216-P19--80c95131d0df056c",
+          "included": true,
+          "reference_characters": 329,
+          "failed_lines": 0,
+          "gt": {
+            "edits": 18,
+            "substitutions": 14,
+            "deletions": 2,
+            "insertions": 2
+          },
+          "b0": {
+            "edits": 163,
+            "substitutions": 106,
+            "deletions": 49,
+            "insertions": 8
+          },
+          "candidate": {
+            "edits": 65,
+            "substitutions": 34,
+            "deletions": 31,
+            "insertions": 0
+          },
+          "delta_edits_vs_b0": -98,
+          "delta_cer_pp_vs_b0": -29.78723404255319
+        },
+        {
+          "page_id": "casia-hwdb2.1--1198-P20--50ecfcd97fce4349",
+          "included": true,
+          "reference_characters": 315,
+          "failed_lines": 0,
+          "gt": {
+            "edits": 33,
+            "substitutions": 25,
+            "deletions": 5,
+            "insertions": 3
+          },
+          "b0": {
+            "edits": 142,
+            "substitutions": 104,
+            "deletions": 34,
+            "insertions": 4
+          },
+          "candidate": {
+            "edits": 61,
+            "substitutions": 28,
+            "deletions": 14,
+            "insertions": 19
+          },
+          "delta_edits_vs_b0": -81,
+          "delta_cer_pp_vs_b0": -25.714285714285715
+        },
+        {
+          "page_id": "casia-hwdb2.1--1129-P20--30e0e8f0919c93fa",
+          "included": true,
+          "reference_characters": 298,
+          "failed_lines": 0,
+          "gt": {
+            "edits": 9,
+            "substitutions": 4,
+            "deletions": 4,
+            "insertions": 1
+          },
+          "b0": {
+            "edits": 27,
+            "substitutions": 17,
+            "deletions": 7,
+            "insertions": 3
+          },
+          "candidate": {
+            "edits": 23,
+            "substitutions": 15,
+            "deletions": 5,
+            "insertions": 3
+          },
+          "delta_edits_vs_b0": -4,
+          "delta_cer_pp_vs_b0": -1.342281879194631
+        },
+        {
+          "page_id": "casia-hwdb2.1--1154-P18--c03001d625fe92fe",
+          "included": true,
+          "reference_characters": 225,
+          "failed_lines": 0,
+          "gt": {
+            "edits": 7,
+            "substitutions": 6,
+            "deletions": 0,
+            "insertions": 1
+          },
+          "b0": {
+            "edits": 21,
+            "substitutions": 12,
+            "deletions": 6,
+            "insertions": 3
+          },
+          "candidate": {
+            "edits": 18,
+            "substitutions": 10,
+            "deletions": 6,
+            "insertions": 2
+          },
+          "delta_edits_vs_b0": -3,
+          "delta_cer_pp_vs_b0": -1.3333333333333333
+        },
+        {
+          "page_id": "casia-hwdb2.1--1143-P18--40929effd9727e53",
+          "included": true,
+          "reference_characters": 307,
+          "failed_lines": 0,
+          "gt": {
+            "edits": 25,
+            "substitutions": 18,
+            "deletions": 1,
+            "insertions": 6
+          },
+          "b0": {
+            "edits": 46,
+            "substitutions": 21,
+            "deletions": 13,
+            "insertions": 12
+          },
+          "candidate": {
+            "edits": 34,
+            "substitutions": 16,
+            "deletions": 13,
+            "insertions": 5
+          },
+          "delta_edits_vs_b0": -12,
+          "delta_cer_pp_vs_b0": -3.9087947882736156
+        }
+      ],
+      "same_pixel_controls": [],
+      "execution": {
+        "status": "PASS",
+        "pages": 120,
+        "jobs": 1355,
+        "fresh_calls_this_invocation": 1355,
+        "reused_results_this_invocation": 0,
+        "elapsed_seconds": 143.20847539999886,
+        "started_at_utc": "2026-11-10T10:13:43.832460+00:00",
+        "completed_at_utc": "2026-11-10T10:16:07.041021+00:00",
+        "failed_lines": 0
+      },
+      "cached_control_receipts": {
+        "provenance.json": "ad2bc9aef49e4ea8377c1acccba67230faa60592d3e2bd7c72c1a63a88769d70",
+        "line_predictions.jsonl": "b63468c1d4f04208db697dcf86ec44c76137ab5a7463cd24bcfe68ec8c6cb011",
+        "page_predictions.jsonl": "7ee3be2981b2b9a07dccfc210fe901d91690be758b4793828520f1ac559cf7b2"
+      }
+    }
+  },
+  "boundary_angle_pages": [
+    "casia-hwdb2.1--1143-P16--85c86c60d8fff33c",
+    "casia-hwdb2.1--1198-P20--50ecfcd97fce4349"
+  ],
+  "integrity": {
+    "frozen_protocol_hashes_match": true,
+    "source_pages_rechecked": 120,
+    "unchanged_vendor_files_excluding_pyc": 146
+  },
+  "cpu_gpu_bridge": {
+    "scope": "24 same-input crops per route, 12 GT + 12 B0; not exhaustive numerical equivalence",
+    "results": [
+      {
+        "route": "a",
+        "status": "PASS",
+        "count": 24,
+        "different_jobs": []
+      },
+      {
+        "route": "b",
+        "status": "PASS",
+        "count": 24,
+        "different_jobs": []
+      }
+    ]
+  },
+  "primary_geometry": {
+    "f1": 0.976063829787234,
+    "tp": 1101,
+    "fp": 22,
+    "fn": 32
+  },
+  "order_inversions": 0,
+  "same_line_count_pages": 105,
+  "all_boxes_matched_pages": 95
+}

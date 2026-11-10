@@ -1,0 +1,90 @@
+{
+  "scope": "Small exposed training development/check population only; not full validation or official test",
+  "route": "a",
+  "processed_pages": 2,
+  "scored_pages": 2,
+  "reference_characters": 530,
+  "metrics": {
+    "gt": {
+      "edits": 26,
+      "cer": 0.04905660377358491
+    },
+    "b0": {
+      "edits": 114,
+      "cer": 0.21509433962264152
+    },
+    "candidate": {
+      "edits": 36,
+      "cer": 0.06792452830188679
+    },
+    "previous": {
+      "edits": 36,
+      "cer": 0.06792452830188679
+    }
+  },
+  "delta_vs_b0_percentage_points": -14.716981132075475,
+  "failed_lines": 0,
+  "per_page": [
+    {
+      "page_id": "casia-hwdb2.1--1126-P18--83d14226749c3e0d",
+      "included": true,
+      "reference_characters": 160,
+      "failed_lines": 0,
+      "gt": {
+        "edits": 6,
+        "substitutions": 3,
+        "deletions": 2,
+        "insertions": 1
+      },
+      "b0": {
+        "edits": 6,
+        "substitutions": 3,
+        "deletions": 2,
+        "insertions": 1
+      },
+      "candidate": {
+        "edits": 7,
+        "substitutions": 2,
+        "deletions": 2,
+        "insertions": 3
+      },
+      "previous": {
+        "edits": 7,
+        "substitutions": 2,
+        "deletions": 2,
+        "insertions": 3
+      }
+    },
+    {
+      "page_id": "casia-hwdb2.1--1143-P17--5b6972f2354626b5",
+      "included": true,
+      "reference_characters": 370,
+      "failed_lines": 0,
+      "gt": {
+        "edits": 20,
+        "substitutions": 8,
+        "deletions": 9,
+        "insertions": 3
+      },
+      "b0": {
+        "edits": 108,
+        "substitutions": 65,
+        "deletions": 27,
+        "insertions": 16
+      },
+      "candidate": {
+        "edits": 29,
+        "substitutions": 11,
+        "deletions": 8,
+        "insertions": 10
+      },
+      "previous": {
+        "edits": 29,
+        "substitutions": 11,
+        "deletions": 8,
+        "insertions": 10
+      }
+    }
+  ],
+  "baseline_provenance_sha256": "cf97ca75e62158d7470453f7293829a142bf5a7ccad788bd8d5c5380360abb4c"
+}

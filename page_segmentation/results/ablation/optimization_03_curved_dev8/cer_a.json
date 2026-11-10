@@ -1,0 +1,90 @@
+{
+  "scope": "Small exposed training development/check population only; not full validation or official test",
+  "route": "a",
+  "processed_pages": 2,
+  "scored_pages": 2,
+  "reference_characters": 621,
+  "metrics": {
+    "gt": {
+      "edits": 33,
+      "cer": 0.05314009661835749
+    },
+    "b0": {
+      "edits": 53,
+      "cer": 0.0853462157809984
+    },
+    "candidate": {
+      "edits": 30,
+      "cer": 0.04830917874396135
+    },
+    "previous": {
+      "edits": 43,
+      "cer": 0.06924315619967794
+    }
+  },
+  "delta_vs_b0_percentage_points": -3.703703703703704,
+  "failed_lines": 0,
+  "per_page": [
+    {
+      "page_id": "casia-hwdb2.1--1033-P20--872bd3e169c97917",
+      "included": true,
+      "reference_characters": 292,
+      "failed_lines": 0,
+      "gt": {
+        "edits": 6,
+        "substitutions": 3,
+        "deletions": 3,
+        "insertions": 0
+      },
+      "b0": {
+        "edits": 7,
+        "substitutions": 3,
+        "deletions": 4,
+        "insertions": 0
+      },
+      "candidate": {
+        "edits": 6,
+        "substitutions": 3,
+        "deletions": 3,
+        "insertions": 0
+      },
+      "previous": {
+        "edits": 6,
+        "substitutions": 3,
+        "deletions": 3,
+        "insertions": 0
+      }
+    },
+    {
+      "page_id": "casia-hwdb2.1--1140-P19--f8b44ce98034d35a",
+      "included": true,
+      "reference_characters": 329,
+      "failed_lines": 0,
+      "gt": {
+        "edits": 27,
+        "substitutions": 8,
+        "deletions": 19,
+        "insertions": 0
+      },
+      "b0": {
+        "edits": 46,
+        "substitutions": 18,
+        "deletions": 28,
+        "insertions": 0
+      },
+      "candidate": {
+        "edits": 24,
+        "substitutions": 9,
+        "deletions": 15,
+        "insertions": 0
+      },
+      "previous": {
+        "edits": 37,
+        "substitutions": 17,
+        "deletions": 16,
+        "insertions": 4
+      }
+    }
+  ],
+  "baseline_provenance_sha256": "9ffacc80af7686084804f13f146450c41a642ca0af50ef46eb65fb0c858d738e"
+}

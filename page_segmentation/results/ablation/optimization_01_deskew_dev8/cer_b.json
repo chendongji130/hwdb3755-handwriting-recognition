@@ -1,0 +1,199 @@
+{
+  "scope": "Small exposed training development/check population only; not full validation or official test",
+  "route": "b",
+  "processed_pages": 8,
+  "scored_pages": 7,
+  "reference_characters": 2100,
+  "metrics": {
+    "gt": {
+      "edits": 9,
+      "cer": 0.004285714285714286
+    },
+    "b0": {
+      "edits": 43,
+      "cer": 0.020476190476190478
+    },
+    "candidate": {
+      "edits": 34,
+      "cer": 0.01619047619047619
+    }
+  },
+  "delta_vs_b0_percentage_points": -0.4285714285714288,
+  "failed_lines": 0,
+  "per_page": [
+    {
+      "page_id": "casia-hwdb2.1--1028-P20--6e3435ffcbee9536",
+      "included": true,
+      "reference_characters": 317,
+      "failed_lines": 0,
+      "gt": {
+        "edits": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "b0": {
+        "edits": 4,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 2
+      },
+      "candidate": {
+        "edits": 2,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 1
+      }
+    },
+    {
+      "page_id": "casia-hwdb2.1--1033-P20--872bd3e169c97917",
+      "included": true,
+      "reference_characters": 292,
+      "failed_lines": 0,
+      "gt": {
+        "edits": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "b0": {
+        "edits": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "candidate": {
+        "edits": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    },
+    {
+      "page_id": "casia-hwdb2.1--1061-P19--3c4ea9123a1aab2f",
+      "included": true,
+      "reference_characters": 253,
+      "failed_lines": 0,
+      "gt": {
+        "edits": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "b0": {
+        "edits": 5,
+        "substitutions": 4,
+        "deletions": 0,
+        "insertions": 1
+      },
+      "candidate": {
+        "edits": 3,
+        "substitutions": 2,
+        "deletions": 1,
+        "insertions": 0
+      }
+    },
+    {
+      "page_id": "casia-hwdb2.1--1086-P20--0b64ce5c3ce2f82f",
+      "included": false,
+      "reason": "invalid_or_empty_GT_line_transcription"
+    },
+    {
+      "page_id": "casia-hwdb2.1--1137-P20--9b9723884171dbf1",
+      "included": true,
+      "reference_characters": 296,
+      "failed_lines": 0,
+      "gt": {
+        "edits": 3,
+        "substitutions": 3,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "b0": {
+        "edits": 5,
+        "substitutions": 2,
+        "deletions": 1,
+        "insertions": 2
+      },
+      "candidate": {
+        "edits": 3,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 1
+      }
+    },
+    {
+      "page_id": "casia-hwdb2.1--1140-P19--f8b44ce98034d35a",
+      "included": true,
+      "reference_characters": 329,
+      "failed_lines": 0,
+      "gt": {
+        "edits": 2,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 1
+      },
+      "b0": {
+        "edits": 24,
+        "substitutions": 14,
+        "deletions": 9,
+        "insertions": 1
+      },
+      "candidate": {
+        "edits": 24,
+        "substitutions": 14,
+        "deletions": 9,
+        "insertions": 1
+      }
+    },
+    {
+      "page_id": "casia-hwdb2.1--1168-P20--ceba16799673b220",
+      "included": true,
+      "reference_characters": 300,
+      "failed_lines": 0,
+      "gt": {
+        "edits": 1,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 1
+      },
+      "b0": {
+        "edits": 1,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 1
+      },
+      "candidate": {
+        "edits": 2,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 2
+      }
+    },
+    {
+      "page_id": "casia-hwdb2.1--1180-P19--d5b7b51ca09c72db",
+      "included": true,
+      "reference_characters": 313,
+      "failed_lines": 0,
+      "gt": {
+        "edits": 1,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0
+      },
+      "b0": {
+        "edits": 4,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 2
+      },
+      "candidate": {
+        "edits": 0,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0
+      }
+    }
+  ],
+  "baseline_provenance_sha256": "5b4ede8ed2c7bdfaa8fad5dab7fae2e56cc5a6ea2442181bc6c516ca4282b1a5"
+}

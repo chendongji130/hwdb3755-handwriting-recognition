@@ -1,0 +1,314 @@
+{
+  "scope": "Fixed previously viewed official HWDB2.1Test; same-device GT/B1, no B0 and no test selection",
+  "processed_pages": 300,
+  "primary_pages": 253,
+  "excluded_pages": 47,
+  "reference_characters": 72053,
+  "geometry": {
+    "scope": "Post-hoc source-space box envelopes and GT ink point coverage; not direct photometric fidelity",
+    "f1": 0.9836531627576404,
+    "gt_lines": 3524,
+    "pred_lines": 3511,
+    "tp": 3460,
+    "fp": 51,
+    "fn": 64,
+    "retained_matching_foreground": 114439233,
+    "gt_foreground": 116040938,
+    "pred_region_foreground": 116040938,
+    "foreground_region_recall": 0.9861970695204135,
+    "foreground_region_precision": 0.9861970695204135
+  },
+  "groups": {
+    "gt_a": {
+      "metrics": {
+        "edits": 4934,
+        "substitutions": 2013,
+        "deletions": 2563,
+        "insertions": 358,
+        "cer": 0.06847737082425437,
+        "exact_pages": 0
+      },
+      "processed_pages": 300,
+      "scored_pages": 253,
+      "reference_characters": 72053,
+      "jobs": 3524,
+      "failed_lines": 0,
+      "provenance_sha256": "8900d6fb01c2595c1e130da2e2569cb6ffec29023288324310652f8a6c69ecc7",
+      "results_sha256": "59a292627faa6b7aa1b3477355eb31c894d3891699069cdfb6bc367d96c6fb3e",
+      "all_valid_gt_line_metrics": {
+        "lines": 3432,
+        "reference_characters": 83761,
+        "edits": 6026,
+        "cer": 0.07194278960375354
+      }
+    },
+    "gt_b": {
+      "metrics": {
+        "edits": 2572,
+        "substitutions": 1923,
+        "deletions": 254,
+        "insertions": 395,
+        "cer": 0.03569594603972076,
+        "exact_pages": 11
+      },
+      "processed_pages": 300,
+      "scored_pages": 253,
+      "reference_characters": 72053,
+      "jobs": 3524,
+      "failed_lines": 0,
+      "provenance_sha256": "ee8a6ee6a41f62b4553dc4f6cdb9c49404d237527740cbba2b7cd362caf74324",
+      "results_sha256": "30ac55f58c44f432169ba3d989722b7f3aa6679b898eff2654754fe39564b87e",
+      "all_valid_gt_line_metrics": {
+        "lines": 3432,
+        "reference_characters": 83761,
+        "edits": 3069,
+        "cer": 0.03663996370625948
+      }
+    },
+    "b1_a": {
+      "metrics": {
+        "edits": 5184,
+        "substitutions": 2278,
+        "deletions": 2363,
+        "insertions": 543,
+        "cer": 0.07194703898519146,
+        "exact_pages": 0
+      },
+      "processed_pages": 300,
+      "scored_pages": 253,
+      "reference_characters": 72053,
+      "jobs": 3511,
+      "failed_lines": 0,
+      "provenance_sha256": "0e2ac8faa956a9366ac379fb5edc53ea12211d848b1962d68a0b805b45c3e367",
+      "results_sha256": "f9693dd503adf0892f340e4c9576106db57d738a78d371d41170dd955cc62be8"
+    },
+    "b1_b": {
+      "metrics": {
+        "edits": 2080,
+        "substitutions": 1347,
+        "deletions": 279,
+        "insertions": 454,
+        "cer": 0.028867639098996572,
+        "exact_pages": 8
+      },
+      "processed_pages": 300,
+      "scored_pages": 253,
+      "reference_characters": 72053,
+      "jobs": 3511,
+      "failed_lines": 0,
+      "provenance_sha256": "ab497e43286032bc428fdf4e7769fccf4ded5fb64875954629a7184448de3fb9",
+      "results_sha256": "61791666bd317227475dfe98c7a9be35c840aefcb0bcb18ae458d563ff5cfe32"
+    }
+  },
+  "routes": {
+    "a": {
+      "b1_minus_gt_cer_pp": 0.3469668160937092,
+      "b1_better_pages": 96,
+      "equal_edit_pages": 54,
+      "b1_worse_pages": 103,
+      "largest_input_gaps": [
+        {
+          "page_id": "casia-hwdb2.1--1262-P18--bcfa1422521620ba",
+          "characters": 311,
+          "gt_edits": 24,
+          "b1_edits": 77,
+          "delta_edits": 53
+        },
+        {
+          "page_id": "casia-hwdb2.1--1266-P20--9d4e6dad5d4477e0",
+          "characters": 247,
+          "gt_edits": 8,
+          "b1_edits": 49,
+          "delta_edits": 41
+        },
+        {
+          "page_id": "casia-hwdb2.1--1262-P16--9d0225ccd98d36e7",
+          "characters": 257,
+          "gt_edits": 7,
+          "b1_edits": 35,
+          "delta_edits": 28
+        },
+        {
+          "page_id": "casia-hwdb2.1--1287-P18--8cdd5cf09eccb8c4",
+          "characters": 307,
+          "gt_edits": 22,
+          "b1_edits": 49,
+          "delta_edits": 27
+        },
+        {
+          "page_id": "casia-hwdb2.1--1262-P17--0f3ed5e59a78aa77",
+          "characters": 321,
+          "gt_edits": 26,
+          "b1_edits": 52,
+          "delta_edits": 26
+        }
+      ],
+      "b1_improvement_examples": [
+        {
+          "page_id": "casia-hwdb2.1--1265-P17--c18596e30c9d44b8",
+          "characters": 252,
+          "gt_edits": 45,
+          "b1_edits": 31,
+          "delta_edits": -14
+        },
+        {
+          "page_id": "casia-hwdb2.1--1256-P17--650d9982b0adea3e",
+          "characters": 320,
+          "gt_edits": 112,
+          "b1_edits": 100,
+          "delta_edits": -12
+        },
+        {
+          "page_id": "casia-hwdb2.1--1261-P19--34d326cc46115fb9",
+          "characters": 307,
+          "gt_edits": 60,
+          "b1_edits": 48,
+          "delta_edits": -12
+        },
+        {
+          "page_id": "casia-hwdb2.1--1277-P16--c6cfcf3c23a224d6",
+          "characters": 254,
+          "gt_edits": 65,
+          "b1_edits": 53,
+          "delta_edits": -12
+        },
+        {
+          "page_id": "casia-hwdb2.1--1277-P18--c1bf28f16117e0c3",
+          "characters": 320,
+          "gt_edits": 47,
+          "b1_edits": 35,
+          "delta_edits": -12
+        }
+      ],
+      "geometry_groups": {
+        "all_boxes_matched": {
+          "pages": 212,
+          "reference_characters": 59995,
+          "gt_cer": 0.06773897824818735,
+          "b1_cer": 0.06700558379864989
+        },
+        "box_mismatch": {
+          "pages": 41,
+          "reference_characters": 12058,
+          "gt_cer": 0.07215126886714214,
+          "b1_cer": 0.09653342179465915
+        }
+      }
+    },
+    "b": {
+      "b1_minus_gt_cer_pp": -0.6828306940724189,
+      "b1_better_pages": 109,
+      "equal_edit_pages": 52,
+      "b1_worse_pages": 92,
+      "largest_input_gaps": [
+        {
+          "page_id": "casia-hwdb2.1--1266-P20--9d4e6dad5d4477e0",
+          "characters": 247,
+          "gt_edits": 5,
+          "b1_edits": 47,
+          "delta_edits": 42
+        },
+        {
+          "page_id": "casia-hwdb2.1--1259-P16--551357da2bd87108",
+          "characters": 258,
+          "gt_edits": 41,
+          "b1_edits": 70,
+          "delta_edits": 29
+        },
+        {
+          "page_id": "casia-hwdb2.1--1287-P18--8cdd5cf09eccb8c4",
+          "characters": 307,
+          "gt_edits": 9,
+          "b1_edits": 31,
+          "delta_edits": 22
+        },
+        {
+          "page_id": "casia-hwdb2.1--1298-P18--80f2fea78e556354",
+          "characters": 231,
+          "gt_edits": 8,
+          "b1_edits": 30,
+          "delta_edits": 22
+        },
+        {
+          "page_id": "casia-hwdb2.1--1251-P17--f57859e483519036",
+          "characters": 370,
+          "gt_edits": 1,
+          "b1_edits": 21,
+          "delta_edits": 20
+        }
+      ],
+      "b1_improvement_examples": [
+        {
+          "page_id": "casia-hwdb2.1--1262-P16--9d0225ccd98d36e7",
+          "characters": 257,
+          "gt_edits": 166,
+          "b1_edits": 23,
+          "delta_edits": -143
+        },
+        {
+          "page_id": "casia-hwdb2.1--1262-P19--e1098f6703feeb44",
+          "characters": 307,
+          "gt_edits": 143,
+          "b1_edits": 1,
+          "delta_edits": -142
+        },
+        {
+          "page_id": "casia-hwdb2.1--1262-P17--0f3ed5e59a78aa77",
+          "characters": 321,
+          "gt_edits": 125,
+          "b1_edits": 32,
+          "delta_edits": -93
+        },
+        {
+          "page_id": "casia-hwdb2.1--1262-P18--bcfa1422521620ba",
+          "characters": 311,
+          "gt_edits": 123,
+          "b1_edits": 49,
+          "delta_edits": -74
+        },
+        {
+          "page_id": "casia-hwdb2.1--1262-P20--de751592fe7b0df4",
+          "characters": 246,
+          "gt_edits": 60,
+          "b1_edits": 1,
+          "delta_edits": -59
+        }
+      ],
+      "geometry_groups": {
+        "all_boxes_matched": {
+          "pages": 212,
+          "reference_characters": 59995,
+          "gt_cer": 0.02501875156263022,
+          "b1_cer": 0.023868655721310108
+        },
+        "box_mismatch": {
+          "pages": 41,
+          "reference_characters": 12058,
+          "gt_cer": 0.0888206999502405,
+          "b1_cer": 0.05374025543207829
+        }
+      }
+    }
+  },
+  "integrity": {
+    "frozen_source_and_config_match": true,
+    "source_pages_rechecked": 300,
+    "unchanged_vendor_files_excluding_pyc": 146
+  },
+  "primary_geometry": {
+    "f1": 0.982672842683136,
+    "tp": 2864,
+    "fp": 46,
+    "fn": 55
+  },
+  "same_line_count_pages": 283,
+  "all_boxes_matched_pages": 252,
+  "matched_order_inversions": 0,
+  "boundary_angle_pages": [
+    "casia-hwdb2.1--1262-P16--9d0225ccd98d36e7",
+    "casia-hwdb2.1--1262-P17--0f3ed5e59a78aa77",
+    "casia-hwdb2.1--1262-P18--bcfa1422521620ba",
+    "casia-hwdb2.1--1262-P19--e1098f6703feeb44",
+    "casia-hwdb2.1--1262-P20--de751592fe7b0df4"
+  ]
+}

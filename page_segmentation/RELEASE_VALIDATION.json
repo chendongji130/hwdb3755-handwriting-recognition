@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "scope": "Relocated one-page GPU smoke, not a full official-test rerun",
+  "page_id": "casia-hwdb2.1--1241-P16--df82f93ef90e1125",
+  "b1_default": true,
+  "crop_bytes_equal_to_formal_test": true,
+  "coordinate_transforms_equal": true,
+  "routes": {
+    "a": {
+      "text_equal_to_formal_test": true,
+      "lines": 8
+    },
+    "b": {
+      "text_equal_to_formal_test": true,
+      "lines": 8
+    }
+  },
+  "portable_gt_annotation_equal": true,
+  "page_restoration_pixels_equal": true,
+  "segment_only_without_torch": "PASS",
+  "blank_cpu_both_routes": "PASS",
+  "core_sha256": "2080fdb8d3d5c2d571ab8998ab985ed18cbd156887c33bb31d5b11716c0d14e0"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "FROZEN_BEFORE_RUN",
+  "created_at_utc": "2026-11-10T10:11:15.519764+00:00",
+  "variant": "curved",
+  "pages": 120,
+  "primary_pages": 99,
+  "primary_characters": 27928,
+  "routes": [
+    "a",
+    "b"
+  ],
+  "device": "cuda",
+  "batch_size": 1,
+  "threads_per_route": 4,
+  "decoder_b": "beam_lm",
+  "cached_controls_device": "cpu",
+  "full_official_test": false,
+  "sha256": {
+    "page_optimization.py": "2080fdb8d3d5c2d571ab8998ab985ed18cbd156887c33bb31d5b11716c0d14e0",
+    "run_page_optimization.py": "4e9f4bc0a89aded98b2dfe6f038be68371c2e22958ea789989fe54d2179d1258",
+    "recognize_optimization.py": "a6922e3470ba001dea6f0ac5a76ba1814653c284209441fa6ebf725f46cec783",
+    "score_optimization.py": "caf3e0b02a618f0fdbff40c4c6eb3d86865b39f04a74cbba8d9a77d4e490803e",
+    "evaluate_optimization.py": "1fe54c6b1a073379b88fec06e0fa0743017c060217cc7cc494b8e65f57c84a07",
+    "configs/curved_validation_gpu_v1.json": "0ab6fd8c9afbc9a9df753d955ae1625f5b82e19014b37f2d6c63fb0d839aa02e",
+    "data/manifests/val_images.jsonl": "51e9561a6ab2b7349b214485c021ca714cff2cec668af910452b691695636e05",
+    "data/manifests/val_pages_ready.jsonl": "7858b526c664c369b2cb4e86e44886fa02f86d4d2fb148d9e7b6a8269f2fb046"
+  }
+}

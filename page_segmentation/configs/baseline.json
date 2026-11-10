@@ -1,0 +1,15 @@
+{
+  "algorithm": "B0_global_projection_v1",
+  "threshold": "otsu",
+  "minimum_component_area": 3,
+  "scale_component_min_area": 12,
+  "scale_component_min_height": 8,
+  "scale_height_percentile": 75,
+  "smoothing_sigma_height_ratio": 0.22,
+  "minimum_peak_distance_height_ratio": 0.9,
+  "peak_prominence_max_ratio": 0.08,
+  "peak_height_max_ratio": 0.04,
+  "padding_height_ratio": 0.08,
+  "minimum_foreground_pixels": 12,
+  "deskew": false
+}

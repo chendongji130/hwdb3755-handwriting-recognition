@@ -1,0 +1,548 @@
+{
+  "scope": "Post-hoc source-space box envelopes and GT ink point coverage; not direct photometric fidelity",
+  "f1": 0.9696969696969697,
+  "gt_lines": 66,
+  "pred_lines": 66,
+  "tp": 64,
+  "fp": 2,
+  "fn": 2,
+  "retained_matching_foreground": 1939899,
+  "gt_foreground": 1996116,
+  "pred_region_foreground": 1996116,
+  "foreground_region_recall": 0.971836807079348,
+  "foreground_region_precision": 0.971836807079348,
+  "pages": [
+    {
+      "page_id": "casia-hwdb2.1--1126-P18--83d14226749c3e0d",
+      "gt_lines": 8,
+      "pred_lines": 8,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "retained_matching_foreground": 229142,
+      "gt_foreground": 229142,
+      "pred_region_foreground": 229142,
+      "matched_pairs": [
+        {
+          "gt": 0,
+          "pred": 0,
+          "iou": 0.7438319295188305,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 1,
+          "pred": 1,
+          "iou": 0.8663876258386874,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 2,
+          "pred": 2,
+          "iou": 0.8869687534141811,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 3,
+          "pred": 3,
+          "iou": 0.8702593561132774,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 4,
+          "pred": 4,
+          "iou": 0.8102472496800955,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 5,
+          "pred": 5,
+          "iou": 0.7673472320778952,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 6,
+          "pred": 6,
+          "iou": 0.7708754358852433,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 7,
+          "pred": 7,
+          "iou": 0.8216060758362651,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        }
+      ],
+      "valid_for_page_cer": true
+    },
+    {
+      "page_id": "casia-hwdb2.1--1143-P17--5b6972f2354626b5",
+      "gt_lines": 14,
+      "pred_lines": 14,
+      "tp": 12,
+      "fp": 2,
+      "fn": 2,
+      "retained_matching_foreground": 400612,
+      "gt_foreground": 456488,
+      "pred_region_foreground": 456488,
+      "matched_pairs": [
+        {
+          "gt": 2,
+          "pred": 2,
+          "iou": 0.5342790561241119,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 3,
+          "pred": 3,
+          "iou": 0.8514606250455307,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 4,
+          "pred": 4,
+          "iou": 0.894300969815844,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 5,
+          "pred": 5,
+          "iou": 0.8763679890560876,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 6,
+          "pred": 6,
+          "iou": 0.7910896917999111,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 7,
+          "pred": 7,
+          "iou": 0.8704062816390914,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 8,
+          "pred": 8,
+          "iou": 0.8611191158273015,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 9,
+          "pred": 9,
+          "iou": 0.8866995073891626,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 10,
+          "pred": 10,
+          "iou": 0.8134933324542173,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 11,
+          "pred": 11,
+          "iou": 0.7417679117025522,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 12,
+          "pred": 12,
+          "iou": 0.9219209654629265,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 13,
+          "pred": 13,
+          "iou": 0.8814998602180598,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        }
+      ],
+      "valid_for_page_cer": true
+    },
+    {
+      "page_id": "casia-hwdb2.1--1154-P19--d6d8cf2df13a5259",
+      "gt_lines": 8,
+      "pred_lines": 8,
+      "tp": 8,
+      "fp": 0,
+      "fn": 0,
+      "retained_matching_foreground": 261996,
+      "gt_foreground": 262121,
+      "pred_region_foreground": 262121,
+      "matched_pairs": [
+        {
+          "gt": 0,
+          "pred": 0,
+          "iou": 0.8040237371544362,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 1,
+          "pred": 1,
+          "iou": 0.8482047202333598,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 2,
+          "pred": 2,
+          "iou": 0.8477297738041613,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 3,
+          "pred": 3,
+          "iou": 0.8663155001318277,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 4,
+          "pred": 4,
+          "iou": 0.7063785472533195,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 5,
+          "pred": 5,
+          "iou": 0.6757462511531906,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 0.9968834924829839
+        },
+        {
+          "gt": 6,
+          "pred": 6,
+          "iou": 0.7230998771283131,
+          "gt_foreground_region_recall": 0.9966702184336708,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 7,
+          "pred": 7,
+          "iou": 0.7722838194248841,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        }
+      ],
+      "valid_for_page_cer": true
+    },
+    {
+      "page_id": "casia-hwdb2.1--1193-P17--86b9c0171c346f03",
+      "gt_lines": 10,
+      "pred_lines": 10,
+      "tp": 10,
+      "fp": 0,
+      "fn": 0,
+      "retained_matching_foreground": 282779,
+      "gt_foreground": 282779,
+      "pred_region_foreground": 282779,
+      "matched_pairs": [
+        {
+          "gt": 0,
+          "pred": 0,
+          "iou": 0.8054176804541768,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 1,
+          "pred": 1,
+          "iou": 0.881657586599447,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 2,
+          "pred": 2,
+          "iou": 0.7757685817007851,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 3,
+          "pred": 3,
+          "iou": 0.786045465429295,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 4,
+          "pred": 4,
+          "iou": 0.7097868217054264,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 5,
+          "pred": 5,
+          "iou": 0.7084803921568628,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 6,
+          "pred": 6,
+          "iou": 0.723465251395226,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 7,
+          "pred": 7,
+          "iou": 0.7003500635465674,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 8,
+          "pred": 8,
+          "iou": 0.8378538215312737,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 9,
+          "pred": 9,
+          "iou": 0.7904761904761904,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        }
+      ],
+      "valid_for_page_cer": true
+    },
+    {
+      "page_id": "casia-hwdb2.1--1199-P18--735a3243708a0435",
+      "gt_lines": 15,
+      "pred_lines": 15,
+      "tp": 15,
+      "fp": 0,
+      "fn": 0,
+      "retained_matching_foreground": 437927,
+      "gt_foreground": 437932,
+      "pred_region_foreground": 437932,
+      "matched_pairs": [
+        {
+          "gt": 0,
+          "pred": 0,
+          "iou": 0.9001679613688851,
+          "gt_foreground_region_recall": 0.9999229494933929,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 1,
+          "pred": 1,
+          "iou": 0.8056962737813802,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 0.9999280109423367
+        },
+        {
+          "gt": 2,
+          "pred": 2,
+          "iou": 0.7444702207317914,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 3,
+          "pred": 3,
+          "iou": 0.7582429096067206,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 4,
+          "pred": 4,
+          "iou": 0.7105937723242426,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 5,
+          "pred": 5,
+          "iou": 0.8804485848216934,
+          "gt_foreground_region_recall": 0.9999100746380504,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 6,
+          "pred": 6,
+          "iou": 0.8443049915918133,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 0.9998932232346242
+        },
+        {
+          "gt": 7,
+          "pred": 7,
+          "iou": 0.7908816508512695,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 8,
+          "pred": 8,
+          "iou": 0.8598523631799716,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 9,
+          "pred": 9,
+          "iou": 0.8534673904732778,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 10,
+          "pred": 10,
+          "iou": 0.8809541230701691,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 11,
+          "pred": 11,
+          "iou": 0.8236815452506692,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 12,
+          "pred": 12,
+          "iou": 0.7638848893240415,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 13,
+          "pred": 13,
+          "iou": 0.8036996443509965,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 14,
+          "pred": 14,
+          "iou": 0.8291173794358507,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        }
+      ],
+      "valid_for_page_cer": true
+    },
+    {
+      "page_id": "casia-hwdb2.1--1216-P20--9a241a083e47bd7a",
+      "gt_lines": 11,
+      "pred_lines": 11,
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "retained_matching_foreground": 327443,
+      "gt_foreground": 327654,
+      "pred_region_foreground": 327654,
+      "matched_pairs": [
+        {
+          "gt": 0,
+          "pred": 0,
+          "iou": 0.5666321880235339,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 0.9984134012250019
+        },
+        {
+          "gt": 1,
+          "pred": 1,
+          "iou": 0.5715013620240265,
+          "gt_foreground_region_recall": 0.9987642612868926,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 2,
+          "pred": 2,
+          "iou": 0.7759788374444275,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 3,
+          "pred": 3,
+          "iou": 0.7986587929136223,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 4,
+          "pred": 4,
+          "iou": 0.7213177667321697,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 5,
+          "pred": 5,
+          "iou": 0.8708013030610016,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 6,
+          "pred": 6,
+          "iou": 0.8755129958960328,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 0.9992016233658229
+        },
+        {
+          "gt": 7,
+          "pred": 7,
+          "iou": 0.8622123333987741,
+          "gt_foreground_region_recall": 0.9992112009465589,
+          "pred_foreground_region_precision": 0.9952857984678845
+        },
+        {
+          "gt": 8,
+          "pred": 8,
+          "iou": 0.9417863765331427,
+          "gt_foreground_region_recall": 0.9953614224971009,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 9,
+          "pred": 9,
+          "iou": 0.8624429989639175,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        },
+        {
+          "gt": 10,
+          "pred": 10,
+          "iou": 0.9208472686733556,
+          "gt_foreground_region_recall": 1.0,
+          "pred_foreground_region_precision": 1.0
+        }
+      ],
+      "valid_for_page_cer": true
+    }
+  ]
+}

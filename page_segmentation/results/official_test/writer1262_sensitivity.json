@@ -1,0 +1,34 @@
+{
+  "scope": "Post-hoc writer sensitivity only; all 253 pages remain in the primary score",
+  "writer": 1262,
+  "writer_pages": 5,
+  "writer_characters": 1442,
+  "remaining_pages": 248,
+  "remaining_characters": 70611,
+  "groups": {
+    "gt_a": {
+      "writer_edits": 72,
+      "writer_cer": 0.049930651872399444,
+      "remaining_edits": 4862,
+      "remaining_cer": 0.06885612723230092
+    },
+    "gt_b": {
+      "writer_edits": 617,
+      "writer_cer": 0.427877947295423,
+      "remaining_edits": 1955,
+      "remaining_cer": 0.027686904306694425
+    },
+    "b1_a": {
+      "writer_edits": 185,
+      "writer_cer": 0.12829403606102635,
+      "remaining_edits": 4999,
+      "remaining_cer": 0.07079633484867796
+    },
+    "b1_b": {
+      "writer_edits": 106,
+      "writer_cer": 0.07350901525658807,
+      "remaining_edits": 1974,
+      "remaining_cer": 0.02795598419509708
+    }
+  }
+}
