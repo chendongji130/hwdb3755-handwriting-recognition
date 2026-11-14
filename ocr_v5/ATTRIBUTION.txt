@@ -1,0 +1,21 @@
+This stage builds on the local HWDB2.1 CRNN and page OCR V2.
+The original 8-convolution / packed 2-layer BiLSTM architecture is retained.
+Its CTC output head is expanded; all previous class IDs and initial weights are preserved.
+The model is subsequently fine-tuned, so weights after training differ from V2.
+
+Source glyphs: the user's existing CASIA-HWDB1.1 3755-class training/validation/test splits.
+Real lines: the user's existing CASIA-HWDB2.1 writer-separated data.
+Dataset usage remains subject to the original CASIA dataset terms.
+
+decoder.py retains the token-ID trigram/CTC prefix-search adaptation of Samuel's code:
+https://github.com/chendongji130/hwdb3755-handwriting-recognition
+Pinned team revision: 565fff42340ff39989e5d2cd546a944767cc18bf
+Original reference path: crnn_ctc/ctc_beam.py (commit 951f46d300).
+No teammate's neural checkpoint is used.
+
+Segmentation remains the previous local V1 / V2-default algorithm, unchanged.
+Personal-scan evaluation reuses the prior locally written scorer, with model-path updates.
+No external API receives the user's scan images or transcripts. This release publishes inference code and derived model artifacts; raw datasets and personal examples are excluded.
+
+V4 language model: character GRU, embedding192, hidden384 x2. V5: fixed horizontal multiview CTC fusion and pairwise adjacent-line language scoring.
+Public text source authors and license references: see provenance.json. Wikipedia contributors: CC BY-SA 3.0 / GFDL as marked in the pinned dataset card. D2L textbook: Aston Zhang, Zachary C. Lipton, Mu Li, Alexander J. Smola; CC BY-SA 4.0 text. No source corpus files are included. CASIA source data remains subject to its original terms.

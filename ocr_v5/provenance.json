@@ -1,0 +1,58 @@
+{
+  "version": "V5",
+  "upstream_team_revision": "565fff42340ff39989e5d2cd546a944767cc18bf",
+  "source_stage": "HWDB21 context V5, 2026-11-14",
+  "visual_model_sha256": "5daa69d29c66ca5d48b9515afe13524c0b09bcd23cf8b5e1faf519cd127680f8",
+  "neural_language_model_sha256": "a236d94d71d37d618cc123ee74cc690fa7b26096450b8c66d94703918622f71c",
+  "broad_ngram_sha256": "efea0e521ca46cee6a99b2896dbef1d5d9a1bc93e7ddb67606e02ae49e09e597",
+  "training_ngram_source": "Compiled count tables of the existing HWDB training-only trigram; full transcripts excluded",
+  "v5_algorithm_source_hashes": {
+    "engine.py": "1210adf4055dac9c47def694eb7c92c447828cab2a3f87be8f2d741df1218e76",
+    "language.py": "15a19f32b777577db32ce155bbebb8b1373455aa8fc4849d3434d572b69fd254",
+    "legacy_decoder.py": "fd4df489d9ae562fcf7475fe60816c2b24b53dffe414c1557db3c65fd18d6067",
+    "v4_decoder.py": "b366a0bb7639f368b3796b931e955eaeafcb96cd1166484ed262a77041c1616d",
+    "visual.py": "c42b4b39c1ad66fb0299cf5a3d8b54f6653f05bd4b8855e9a82c4e166b691a99",
+    "model.py": "3d7515e154fedba79c7781f9aa41d0a5885db221e8fa05868295f9dd782e7937",
+    "metrics.py": "ecdbebc5d146b0747d6c793168e20ca1e7da00a47d308f09e04c78fb8eb52c63",
+    "segment.py": "7f170e2ff60bbf4192926dcc9cfbf5540d67f7ec2cd53ff555eb320b0c62037e",
+    "segment_v1.py": "d7eaeaf7330e955b3713600166827de208bf9f198bf20948e78d51bd3be15da0",
+    "recognizer.py": "94c1ca92fe759d1bdcd31f920b5a6500eb41070c303236f3733254b9a569b4f8",
+    "predict_page.py": "3e6dc4507e0f5753e984457830596ebc8b9bc05caedcceb4238627cce75318e9",
+    "test_engine.py": "917afabe91ffd856ad2fb3e22d709fdbbc5046d28570b865002a4bfa06c8b56f"
+  },
+  "publication_changes": [
+    "Repository-relative inference asset paths",
+    "Environment-configurable paths for optional experiment datasets",
+    "Compiled legacy n-gram count tables instead of raw training transcripts",
+    "Summary-only report; no raw datasets, personal scans, personal TXT answers, per-image results or caches"
+  ],
+  "wikipedia": {
+    "revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+    "url": "https://huggingface.co/datasets/wikimedia/wikipedia/resolve/b04c8d1ceb2f5cd4588862100d08de323dccfbaa/20231101.zh/train-00002-of-00006.parquet?download=true",
+    "sha256": "ec8f6c0dd1418b8fcd454278fb4f2bc7cd0ce8312f29c80b672533942601338f",
+    "license": "CC BY-SA 3.0 / GFDL as recorded in dataset card"
+  },
+  "d2l": {
+    "revision": "e6b18ccea71451a55fcd861d7b96fddf2587b09a",
+    "url": "https://github.com/d2l-ai/d2l-zh",
+    "license": "CC BY-SA 4.0, authors Aston Zhang, Zachary C. Lipton, Mu Li, Alexander J. Smola; see config.ini; repository LICENSE also retained"
+  },
+  "experimental_config": {
+    "segmentation": {
+      "backend": "local_v1"
+    },
+    "decoder": {
+      "mode": "v5",
+      "local": {
+        "optical": "log33",
+        "change_penalty": 0.0
+      },
+      "cross": {
+        "weight": 0.5,
+        "change_penalty": 0.5
+      }
+    }
+  },
+  "no_new_training_in_v5": true,
+  "original_models_unchanged": true
+}

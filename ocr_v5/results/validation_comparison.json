@@ -1,0 +1,275 @@
+{
+  "selected": {
+    "config": {
+      "weight": 0.5,
+      "change_penalty": 0.5
+    },
+    "metrics": {
+      "substitutions": 356,
+      "deletions": 41,
+      "insertions": 53,
+      "distance": 450,
+      "reference_chars": 34172,
+      "cer": 0.013168676109095166,
+      "samples": 1368,
+      "exact": 1114
+    }
+  },
+  "local": {
+    "config": {
+      "optical": "log33",
+      "change_penalty": 0.0
+    },
+    "metrics": {
+      "substitutions": 374,
+      "deletions": 40,
+      "insertions": 67,
+      "distance": 481,
+      "reference_chars": 34172,
+      "cer": 0.014075851574388388,
+      "samples": 1368,
+      "exact": 1097
+    }
+  },
+  "baseline": {
+    "v4": {
+      "substitutions": 727,
+      "deletions": 55,
+      "insertions": 146,
+      "distance": 928,
+      "reference_chars": 34172,
+      "cer": 0.027156736509422918,
+      "samples": 1368,
+      "exact": 930
+    },
+    "legacy": {
+      "substitutions": 1098,
+      "deletions": 182,
+      "insertions": 157,
+      "distance": 1437,
+      "reference_chars": 34172,
+      "cer": 0.0420519723750439,
+      "samples": 1368,
+      "exact": 745
+    },
+    "greedy": {
+      "substitutions": 2019,
+      "deletions": 337,
+      "insertions": 205,
+      "distance": 2561,
+      "reference_chars": 34172,
+      "cer": 0.07494439892309493,
+      "samples": 1368,
+      "exact": 453
+    },
+    "local": {
+      "substitutions": 374,
+      "deletions": 40,
+      "insertions": 67,
+      "distance": 481,
+      "reference_chars": 34172,
+      "cer": 0.014075851574388388,
+      "samples": 1368,
+      "exact": 1097
+    }
+  },
+  "cross_all": [
+    {
+      "config": {
+        "weight": 0.0,
+        "change_penalty": 0.0
+      },
+      "metrics": {
+        "substitutions": 374,
+        "deletions": 40,
+        "insertions": 67,
+        "distance": 481,
+        "reference_chars": 34172,
+        "cer": 0.014075851574388388,
+        "samples": 1368,
+        "exact": 1097
+      }
+    },
+    {
+      "config": {
+        "weight": 0.0,
+        "change_penalty": 0.5
+      },
+      "metrics": {
+        "substitutions": 374,
+        "deletions": 40,
+        "insertions": 67,
+        "distance": 481,
+        "reference_chars": 34172,
+        "cer": 0.014075851574388388,
+        "samples": 1368,
+        "exact": 1097
+      }
+    },
+    {
+      "config": {
+        "weight": 0.0,
+        "change_penalty": 1.0
+      },
+      "metrics": {
+        "substitutions": 374,
+        "deletions": 40,
+        "insertions": 67,
+        "distance": 481,
+        "reference_chars": 34172,
+        "cer": 0.014075851574388388,
+        "samples": 1368,
+        "exact": 1097
+      }
+    },
+    {
+      "config": {
+        "weight": 0.25,
+        "change_penalty": 0.0
+      },
+      "metrics": {
+        "substitutions": 359,
+        "deletions": 42,
+        "insertions": 56,
+        "distance": 457,
+        "reference_chars": 34172,
+        "cer": 0.013373522181903312,
+        "samples": 1368,
+        "exact": 1111
+      }
+    },
+    {
+      "config": {
+        "weight": 0.25,
+        "change_penalty": 0.5
+      },
+      "metrics": {
+        "substitutions": 363,
+        "deletions": 41,
+        "insertions": 62,
+        "distance": 466,
+        "reference_chars": 34172,
+        "cer": 0.013636895704085217,
+        "samples": 1368,
+        "exact": 1107
+      }
+    },
+    {
+      "config": {
+        "weight": 0.25,
+        "change_penalty": 1.0
+      },
+      "metrics": {
+        "substitutions": 365,
+        "deletions": 41,
+        "insertions": 67,
+        "distance": 473,
+        "reference_chars": 34172,
+        "cer": 0.013841741776893363,
+        "samples": 1368,
+        "exact": 1103
+      }
+    },
+    {
+      "config": {
+        "weight": 0.5,
+        "change_penalty": 0.0
+      },
+      "metrics": {
+        "substitutions": 355,
+        "deletions": 43,
+        "insertions": 53,
+        "distance": 451,
+        "reference_chars": 34172,
+        "cer": 0.013197939833782044,
+        "samples": 1368,
+        "exact": 1115
+      }
+    },
+    {
+      "config": {
+        "weight": 0.5,
+        "change_penalty": 0.5
+      },
+      "metrics": {
+        "substitutions": 356,
+        "deletions": 41,
+        "insertions": 53,
+        "distance": 450,
+        "reference_chars": 34172,
+        "cer": 0.013168676109095166,
+        "samples": 1368,
+        "exact": 1114
+      }
+    },
+    {
+      "config": {
+        "weight": 0.5,
+        "change_penalty": 1.0
+      },
+      "metrics": {
+        "substitutions": 360,
+        "deletions": 40,
+        "insertions": 58,
+        "distance": 458,
+        "reference_chars": 34172,
+        "cer": 0.01340278590659019,
+        "samples": 1368,
+        "exact": 1111
+      }
+    },
+    {
+      "config": {
+        "weight": 1.0,
+        "change_penalty": 0.0
+      },
+      "metrics": {
+        "substitutions": 361,
+        "deletions": 42,
+        "insertions": 61,
+        "distance": 464,
+        "reference_chars": 34172,
+        "cer": 0.013578368254711459,
+        "samples": 1368,
+        "exact": 1104
+      }
+    },
+    {
+      "config": {
+        "weight": 1.0,
+        "change_penalty": 0.5
+      },
+      "metrics": {
+        "substitutions": 354,
+        "deletions": 41,
+        "insertions": 60,
+        "distance": 455,
+        "reference_chars": 34172,
+        "cer": 0.013314994732529556,
+        "samples": 1368,
+        "exact": 1109
+      }
+    },
+    {
+      "config": {
+        "weight": 1.0,
+        "change_penalty": 1.0
+      },
+      "metrics": {
+        "substitutions": 352,
+        "deletions": 44,
+        "insertions": 59,
+        "distance": 455,
+        "reference_chars": 34172,
+        "cer": 0.013314994732529556,
+        "samples": 1368,
+        "exact": 1107
+      }
+    }
+  ],
+  "oracle_errors": {
+    "v4_candidates": 741,
+    "v5_candidates": 287
+  },
+  "reference_chars": 34172
+}

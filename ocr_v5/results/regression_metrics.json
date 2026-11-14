@@ -1,0 +1,272 @@
+{
+  "test": {
+    "selected": {
+      "substitutions": 1308,
+      "deletions": 224,
+      "insertions": 139,
+      "distance": 1671,
+      "reference_chars": 85878,
+      "cer": 0.019457835534129813,
+      "samples": 3524,
+      "exact": 2927
+    },
+    "local": {
+      "substitutions": 1332,
+      "deletions": 233,
+      "insertions": 148,
+      "distance": 1713,
+      "reference_chars": 85878,
+      "cer": 0.019946901418291065,
+      "samples": 3524,
+      "exact": 2901
+    },
+    "v4": {
+      "substitutions": 1860,
+      "deletions": 253,
+      "insertions": 291,
+      "distance": 2404,
+      "reference_chars": 85878,
+      "cer": 0.027993199655324996,
+      "samples": 3524,
+      "exact": 2616
+    },
+    "legacy": {
+      "substitutions": 2576,
+      "deletions": 564,
+      "insertions": 353,
+      "distance": 3493,
+      "reference_chars": 85878,
+      "cer": 0.04067397936607746,
+      "samples": 3524,
+      "exact": 2156
+    },
+    "greedy": {
+      "substitutions": 4380,
+      "deletions": 869,
+      "insertions": 478,
+      "distance": 5727,
+      "reference_chars": 85878,
+      "cer": 0.06668762663313071,
+      "samples": 3524,
+      "exact": 1521
+    }
+  },
+  "synthetic": {
+    "selected": {
+      "substitutions": 1895,
+      "deletions": 70,
+      "insertions": 18,
+      "distance": 1983,
+      "reference_chars": 13186,
+      "cer": 0.15038677385105415,
+      "samples": 1024,
+      "exact": 211
+    },
+    "local": {
+      "substitutions": 1895,
+      "deletions": 70,
+      "insertions": 18,
+      "distance": 1983,
+      "reference_chars": 13186,
+      "cer": 0.15038677385105415,
+      "samples": 1024,
+      "exact": 211
+    },
+    "v4": {
+      "substitutions": 1845,
+      "deletions": 80,
+      "insertions": 31,
+      "distance": 1956,
+      "reference_chars": 13186,
+      "cer": 0.1483391475807675,
+      "samples": 1024,
+      "exact": 208
+    },
+    "legacy": {
+      "substitutions": 1337,
+      "deletions": 42,
+      "insertions": 21,
+      "distance": 1400,
+      "reference_chars": 13186,
+      "cer": 0.10617321401486425,
+      "samples": 1024,
+      "exact": 345
+    },
+    "greedy": {
+      "substitutions": 1251,
+      "deletions": 34,
+      "insertions": 26,
+      "distance": 1311,
+      "reference_chars": 13186,
+      "cer": 0.0994236311239193,
+      "samples": 1024,
+      "exact": 377
+    }
+  },
+  "pages": {
+    "selected": {
+      "substitutions": 818,
+      "deletions": 305,
+      "insertions": 151,
+      "distance": 1274,
+      "reference_chars": 85878,
+      "cer": 0.014834998486224644,
+      "samples": 300,
+      "exact": 86
+    },
+    "local": {
+      "substitutions": 840,
+      "deletions": 311,
+      "insertions": 157,
+      "distance": 1308,
+      "reference_chars": 85878,
+      "cer": 0.015230908963878992,
+      "samples": 300,
+      "exact": 77
+    },
+    "v4": {
+      "substitutions": 1272,
+      "deletions": 319,
+      "insertions": 273,
+      "distance": 1864,
+      "reference_chars": 85878,
+      "cer": 0.021705209716108897,
+      "samples": 300,
+      "exact": 51
+    },
+    "legacy": {
+      "substitutions": 1923,
+      "deletions": 556,
+      "insertions": 334,
+      "distance": 2813,
+      "reference_chars": 85878,
+      "cer": 0.03275576981299052,
+      "samples": 300,
+      "exact": 23
+    },
+    "greedy": {
+      "substitutions": 3533,
+      "deletions": 838,
+      "insertions": 464,
+      "distance": 4835,
+      "reference_chars": 85878,
+      "cer": 0.0563007988076108,
+      "samples": 300,
+      "exact": 4
+    },
+    "changes_vs_v4": {
+      "improved": 183,
+      "worsened": 19,
+      "same": 98
+    }
+  },
+  "personal": {
+    "selected": {
+      "substitutions": 11,
+      "deletions": 1,
+      "insertions": 2,
+      "distance": 14,
+      "reference_chars": 313,
+      "cer": 0.04472843450479233,
+      "samples": 2,
+      "exact": 0
+    },
+    "local": {
+      "substitutions": 11,
+      "deletions": 1,
+      "insertions": 2,
+      "distance": 14,
+      "reference_chars": 313,
+      "cer": 0.04472843450479233,
+      "samples": 2,
+      "exact": 0
+    },
+    "v4": {
+      "substitutions": 13,
+      "deletions": 0,
+      "insertions": 3,
+      "distance": 16,
+      "reference_chars": 313,
+      "cer": 0.051118210862619806,
+      "samples": 2,
+      "exact": 0
+    },
+    "legacy": {
+      "substitutions": 27,
+      "deletions": 2,
+      "insertions": 3,
+      "distance": 32,
+      "reference_chars": 313,
+      "cer": 0.10223642172523961,
+      "samples": 2,
+      "exact": 0
+    },
+    "greedy": {
+      "substitutions": 30,
+      "deletions": 2,
+      "insertions": 3,
+      "distance": 35,
+      "reference_chars": 313,
+      "cer": 0.11182108626198083,
+      "samples": 2,
+      "exact": 0
+    },
+    "changes_vs_v4": {
+      "improved": 1,
+      "worsened": 0,
+      "same": 1
+    },
+    "without_punctuation": {
+      "selected": {
+        "substitutions": 9,
+        "deletions": 1,
+        "insertions": 0,
+        "distance": 10,
+        "reference_chars": 284,
+        "cer": 0.035211267605633804,
+        "samples": 2,
+        "exact": 0
+      },
+      "local": {
+        "substitutions": 9,
+        "deletions": 1,
+        "insertions": 0,
+        "distance": 10,
+        "reference_chars": 284,
+        "cer": 0.035211267605633804,
+        "samples": 2,
+        "exact": 0
+      },
+      "v4": {
+        "substitutions": 11,
+        "deletions": 0,
+        "insertions": 1,
+        "distance": 12,
+        "reference_chars": 284,
+        "cer": 0.04225352112676056,
+        "samples": 2,
+        "exact": 0
+      },
+      "legacy": {
+        "substitutions": 25,
+        "deletions": 0,
+        "insertions": 2,
+        "distance": 27,
+        "reference_chars": 284,
+        "cer": 0.09507042253521127,
+        "samples": 2,
+        "exact": 0
+      },
+      "greedy": {
+        "substitutions": 28,
+        "deletions": 0,
+        "insertions": 2,
+        "distance": 30,
+        "reference_chars": 284,
+        "cer": 0.1056338028169014,
+        "samples": 2,
+        "exact": 0
+      }
+    }
+  }
+}

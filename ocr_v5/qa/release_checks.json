@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "date": "2026-11-14",
+  "scope": "Portable inference release; private smoke-test inputs and text outputs are excluded",
+  "syntax_checks": 20,
+  "engine_checks": {
+    "passed": true,
+    "dynamic_programming_exhaustive_cases": 20,
+    "zero_context_equals_local": true,
+    "empty_prefix_equals_single_line": true,
+    "conditional_masks_correct": true
+  },
+  "original_model_hashes_unchanged": true,
+  "vocabulary_and_config_unchanged": true,
+  "compiled_training_ngram_identical": true,
+  "training_ngram_has_only_counts_and_inventory": true,
+  "private_input_parity": [
+    {
+      "case": "page1",
+      "lines": 9,
+      "all_decoders_equal": true,
+      "all_crop_hashes_equal": true
+    },
+    {
+      "case": "page2",
+      "lines": 10,
+      "all_decoders_equal": true,
+      "all_crop_hashes_equal": true
+    }
+  ]
+}

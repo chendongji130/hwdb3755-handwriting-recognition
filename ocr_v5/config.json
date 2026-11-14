@@ -1,0 +1,16 @@
+{
+  "segmentation": {
+    "backend": "local_v1"
+  },
+  "decoder": {
+    "mode": "v5",
+    "local": {
+      "optical": "log33",
+      "change_penalty": 0.0
+    },
+    "cross": {
+      "weight": 0.5,
+      "change_penalty": 0.5
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "writers": [
+    {
+      "writer": 1027,
+      "characters": 1543,
+      "v4_errors": 17,
+      "v5_errors": 8
+    },
+    {
+      "writer": 1031,
+      "characters": 1164,
+      "v4_errors": 11,
+      "v5_errors": 3
+    },
+    {
+      "writer": 1058,
+      "characters": 1533,
+      "v4_errors": 11,
+      "v5_errors": 8
+    },
+    {
+      "writer": 1082,
+      "characters": 1437,
+      "v4_errors": 11,
+      "v5_errors": 5
+    },
+    {
+      "writer": 1108,
+      "characters": 1445,
+      "v4_errors": 9,
+      "v5_errors": 3
+    },
+    {
+      "writer": 1126,
+      "characters": 1217,
+      "v4_errors": 16,
+      "v5_errors": 6
+    },
+    {
+      "writer": 1129,
+      "characters": 1490,
+      "v4_errors": 28,
+      "v5_errors": 22
+    },
+    {
+      "writer": 1132,
+      "characters": 1447,
+      "v4_errors": 26,
+      "v5_errors": 8
+    },
+    {
+      "writer": 1141,
+      "characters": 1514,
+      "v4_errors": 44,
+      "v5_errors": 19
+    },
+    {
+      "writer": 1143,
+      "characters": 1574,
+      "v4_errors": 78,
+      "v5_errors": 42
+    },
+    {
+      "writer": 1147,
+      "characters": 1510,
+      "v4_errors": 10,
+      "v5_errors": 7
+    },
+    {
+      "writer": 1154,
+      "characters": 1159,
+      "v4_errors": 31,
+      "v5_errors": 12
+    },
+    {
+      "writer": 1160,
+      "characters": 1473,
+      "v4_errors": 15,
+      "v5_errors": 12
+    },
+    {
+      "writer": 1166,
+      "characters": 1506,
+      "v4_errors": 44,
+      "v5_errors": 20
+    },
+    {
+      "writer": 1188,
+      "characters": 1535,
+      "v4_errors": 86,
+      "v5_errors": 45
+    },
+    {
+      "writer": 1193,
+      "characters": 1238,
+      "v4_errors": 6,
+      "v5_errors": 1
+    },
+    {
+      "writer": 1197,
+      "characters": 1540,
+      "v4_errors": 3,
+      "v5_errors": 0
+    },
+    {
+      "writer": 1198,
+      "characters": 1509,
+      "v4_errors": 154,
+      "v5_errors": 57
+    },
+    {
+      "writer": 1199,
+      "characters": 1467,
+      "v4_errors": 85,
+      "v5_errors": 39
+    },
+    {
+      "writer": 1201,
+      "characters": 1571,
+      "v4_errors": 83,
+      "v5_errors": 56
+    },
+    {
+      "writer": 1216,
+      "characters": 1567,
+      "v4_errors": 128,
+      "v5_errors": 65
+    },
+    {
+      "writer": 1221,
+      "characters": 1226,
+      "v4_errors": 11,
+      "v5_errors": 3
+    },
+    {
+      "writer": 1227,
+      "characters": 1273,
+      "v4_errors": 11,
+      "v5_errors": 5
+    },
+    {
+      "writer": 1230,
+      "characters": 1234,
+      "v4_errors": 10,
+      "v5_errors": 4
+    }
+  ],
+  "improved": 24,
+  "worsened": 0,
+  "same": 0,
+  "delta_cer_interval95": [
+    -0.020602685626112067,
+    -0.008415620761547683
+  ],
+  "note": "Paired writer bootstrap, descriptive only: same validation was used for parameter selection."
+}

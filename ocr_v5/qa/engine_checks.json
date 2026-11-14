@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "dynamic_programming_exhaustive_cases": 20,
+  "zero_context_equals_local": true,
+  "empty_prefix_equals_single_line": true,
+  "conditional_masks_correct": true
+}

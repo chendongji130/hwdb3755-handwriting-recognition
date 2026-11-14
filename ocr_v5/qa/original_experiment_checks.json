@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "independent_metric_checks": 4850,
+  "images_verified": 3833,
+  "all_frozen_hashes_unchanged": true,
+  "same_image_inputs": true,
+  "baseline_parity": {
+    "test": {
+      "visual_greedy_and_v3_legacy_identical": true,
+      "v4_recomputed_mismatches": [],
+      "note": "V4 scoring reuses identical weights; batch-dependent floating-point effects can alter very close scores. Published old V4 metrics remain separately reported if any differ."
+    },
+    "synthetic": {
+      "visual_greedy_and_v3_legacy_identical": true,
+      "v4_recomputed_mismatches": [],
+      "note": "V4 scoring reuses identical weights; batch-dependent floating-point effects can alter very close scores. Published old V4 metrics remain separately reported if any differ."
+    },
+    "pages": {
+      "visual_greedy_and_v3_legacy_identical": true,
+      "v4_recomputed_mismatches": [],
+      "note": "V4 scoring reuses identical weights; batch-dependent floating-point effects can alter very close scores. Published old V4 metrics remain separately reported if any differ."
+    },
+    "personal": {
+      "visual_greedy_and_v3_legacy_identical": true,
+      "v4_recomputed_mismatches": [],
+      "note": "V4 scoring reuses identical weights; batch-dependent floating-point effects can alter very close scores. Published old V4 metrics remain separately reported if any differ."
+    }
+  },
+  "engine_checks": {
+    "passed": true,
+    "dynamic_programming_exhaustive_cases": 20,
+    "zero_context_equals_local": true,
+    "empty_prefix_equals_single_line": true,
+    "conditional_masks_correct": true
+  }
+}

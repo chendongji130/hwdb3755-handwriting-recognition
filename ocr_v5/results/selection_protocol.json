@@ -1,0 +1,135 @@
+{
+  "local_grid": [
+    {
+      "optical": "base",
+      "change_penalty": 0.0,
+      "v4_only": true
+    },
+    {
+      "optical": "base",
+      "change_penalty": 0.0
+    },
+    {
+      "optical": "base",
+      "change_penalty": 0.3
+    },
+    {
+      "optical": "base",
+      "change_penalty": 0.6
+    },
+    {
+      "optical": "prob50",
+      "change_penalty": 0.0
+    },
+    {
+      "optical": "prob50",
+      "change_penalty": 0.3
+    },
+    {
+      "optical": "prob50",
+      "change_penalty": 0.6
+    },
+    {
+      "optical": "prob33",
+      "change_penalty": 0.0
+    },
+    {
+      "optical": "prob33",
+      "change_penalty": 0.3
+    },
+    {
+      "optical": "prob33",
+      "change_penalty": 0.6
+    },
+    {
+      "optical": "log50",
+      "change_penalty": 0.0
+    },
+    {
+      "optical": "log50",
+      "change_penalty": 0.3
+    },
+    {
+      "optical": "log50",
+      "change_penalty": 0.6
+    },
+    {
+      "optical": "log33",
+      "change_penalty": 0.0
+    },
+    {
+      "optical": "log33",
+      "change_penalty": 0.3
+    },
+    {
+      "optical": "log33",
+      "change_penalty": 0.6
+    }
+  ],
+  "cross_grid": [
+    {
+      "weight": 0.0,
+      "change_penalty": 0.0
+    },
+    {
+      "weight": 0.0,
+      "change_penalty": 0.5
+    },
+    {
+      "weight": 0.0,
+      "change_penalty": 1.0
+    },
+    {
+      "weight": 0.25,
+      "change_penalty": 0.0
+    },
+    {
+      "weight": 0.25,
+      "change_penalty": 0.5
+    },
+    {
+      "weight": 0.25,
+      "change_penalty": 1.0
+    },
+    {
+      "weight": 0.5,
+      "change_penalty": 0.0
+    },
+    {
+      "weight": 0.5,
+      "change_penalty": 0.5
+    },
+    {
+      "weight": 0.5,
+      "change_penalty": 1.0
+    },
+    {
+      "weight": 1.0,
+      "change_penalty": 0.0
+    },
+    {
+      "weight": 1.0,
+      "change_penalty": 0.5
+    },
+    {
+      "weight": 1.0,
+      "change_penalty": 1.0
+    }
+  ],
+  "criterion": "Aggregate natural handwriting validation CER, 1368 lines, 24 writers; no test/personal tuning",
+  "fixed_lm_weights": {
+    "old_weight": 0.3,
+    "broad_weight": 0.0,
+    "neural_weight": 0.4
+  },
+  "scales": [
+    1.0,
+    0.75,
+    1.25
+  ],
+  "search_topk": 12,
+  "beam_width": 32,
+  "page_states_per_line": 12,
+  "previous_characters": 24,
+  "cross_ties": "lower weight, higher change penalty"
+}

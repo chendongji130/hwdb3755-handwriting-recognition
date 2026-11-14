@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "pages": 2,
+  "line_crops_identical_to_v4": 19,
+  "times_seconds": {
+    "page1": 8.427632299950346,
+    "page2": 9.620458600111306
+  },
+  "note": "One live run per page during background regression; timings exclude model loading and are not dedicated speed benchmarks."
+}

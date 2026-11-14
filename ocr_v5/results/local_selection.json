@@ -1,0 +1,277 @@
+{
+  "selected": {
+    "config": {
+      "optical": "log33",
+      "change_penalty": 0.0
+    },
+    "metrics": {
+      "substitutions": 374,
+      "deletions": 40,
+      "insertions": 67,
+      "distance": 481,
+      "reference_chars": 34172,
+      "cer": 0.014075851574388388,
+      "samples": 1368,
+      "exact": 1097
+    }
+  },
+  "all": [
+    {
+      "config": {
+        "optical": "base",
+        "change_penalty": 0.0,
+        "v4_only": true
+      },
+      "metrics": {
+        "substitutions": 727,
+        "deletions": 55,
+        "insertions": 146,
+        "distance": 928,
+        "reference_chars": 34172,
+        "cer": 0.027156736509422918,
+        "samples": 1368,
+        "exact": 930
+      }
+    },
+    {
+      "config": {
+        "optical": "base",
+        "change_penalty": 0.0
+      },
+      "metrics": {
+        "substitutions": 414,
+        "deletions": 40,
+        "insertions": 126,
+        "distance": 580,
+        "reference_chars": 34172,
+        "cer": 0.016972960318389324,
+        "samples": 1368,
+        "exact": 1061
+      }
+    },
+    {
+      "config": {
+        "optical": "base",
+        "change_penalty": 0.3
+      },
+      "metrics": {
+        "substitutions": 419,
+        "deletions": 41,
+        "insertions": 123,
+        "distance": 583,
+        "reference_chars": 34172,
+        "cer": 0.01706075149244996,
+        "samples": 1368,
+        "exact": 1060
+      }
+    },
+    {
+      "config": {
+        "optical": "base",
+        "change_penalty": 0.6
+      },
+      "metrics": {
+        "substitutions": 424,
+        "deletions": 41,
+        "insertions": 123,
+        "distance": 588,
+        "reference_chars": 34172,
+        "cer": 0.01720707011588435,
+        "samples": 1368,
+        "exact": 1059
+      }
+    },
+    {
+      "config": {
+        "optical": "prob50",
+        "change_penalty": 0.0
+      },
+      "metrics": {
+        "substitutions": 365,
+        "deletions": 36,
+        "insertions": 100,
+        "distance": 501,
+        "reference_chars": 34172,
+        "cer": 0.014661126068125951,
+        "samples": 1368,
+        "exact": 1074
+      }
+    },
+    {
+      "config": {
+        "optical": "prob50",
+        "change_penalty": 0.3
+      },
+      "metrics": {
+        "substitutions": 372,
+        "deletions": 33,
+        "insertions": 102,
+        "distance": 507,
+        "reference_chars": 34172,
+        "cer": 0.01483670841624722,
+        "samples": 1368,
+        "exact": 1075
+      }
+    },
+    {
+      "config": {
+        "optical": "prob50",
+        "change_penalty": 0.6
+      },
+      "metrics": {
+        "substitutions": 377,
+        "deletions": 33,
+        "insertions": 104,
+        "distance": 514,
+        "reference_chars": 34172,
+        "cer": 0.015041554489055368,
+        "samples": 1368,
+        "exact": 1074
+      }
+    },
+    {
+      "config": {
+        "optical": "prob33",
+        "change_penalty": 0.0
+      },
+      "metrics": {
+        "substitutions": 362,
+        "deletions": 35,
+        "insertions": 98,
+        "distance": 495,
+        "reference_chars": 34172,
+        "cer": 0.014485543720004683,
+        "samples": 1368,
+        "exact": 1077
+      }
+    },
+    {
+      "config": {
+        "optical": "prob33",
+        "change_penalty": 0.3
+      },
+      "metrics": {
+        "substitutions": 367,
+        "deletions": 34,
+        "insertions": 100,
+        "distance": 501,
+        "reference_chars": 34172,
+        "cer": 0.014661126068125951,
+        "samples": 1368,
+        "exact": 1076
+      }
+    },
+    {
+      "config": {
+        "optical": "prob33",
+        "change_penalty": 0.6
+      },
+      "metrics": {
+        "substitutions": 375,
+        "deletions": 33,
+        "insertions": 100,
+        "distance": 508,
+        "reference_chars": 34172,
+        "cer": 0.014865972140934098,
+        "samples": 1368,
+        "exact": 1077
+      }
+    },
+    {
+      "config": {
+        "optical": "log50",
+        "change_penalty": 0.0
+      },
+      "metrics": {
+        "substitutions": 384,
+        "deletions": 42,
+        "insertions": 76,
+        "distance": 502,
+        "reference_chars": 34172,
+        "cer": 0.01469038979281283,
+        "samples": 1368,
+        "exact": 1088
+      }
+    },
+    {
+      "config": {
+        "optical": "log50",
+        "change_penalty": 0.3
+      },
+      "metrics": {
+        "substitutions": 390,
+        "deletions": 42,
+        "insertions": 77,
+        "distance": 509,
+        "reference_chars": 34172,
+        "cer": 0.014895235865620976,
+        "samples": 1368,
+        "exact": 1086
+      }
+    },
+    {
+      "config": {
+        "optical": "log50",
+        "change_penalty": 0.6
+      },
+      "metrics": {
+        "substitutions": 392,
+        "deletions": 41,
+        "insertions": 83,
+        "distance": 516,
+        "reference_chars": 34172,
+        "cer": 0.015100081938429124,
+        "samples": 1368,
+        "exact": 1082
+      }
+    },
+    {
+      "config": {
+        "optical": "log33",
+        "change_penalty": 0.0
+      },
+      "metrics": {
+        "substitutions": 374,
+        "deletions": 40,
+        "insertions": 67,
+        "distance": 481,
+        "reference_chars": 34172,
+        "cer": 0.014075851574388388,
+        "samples": 1368,
+        "exact": 1097
+      }
+    },
+    {
+      "config": {
+        "optical": "log33",
+        "change_penalty": 0.3
+      },
+      "metrics": {
+        "substitutions": 384,
+        "deletions": 41,
+        "insertions": 70,
+        "distance": 495,
+        "reference_chars": 34172,
+        "cer": 0.014485543720004683,
+        "samples": 1368,
+        "exact": 1091
+      }
+    },
+    {
+      "config": {
+        "optical": "log33",
+        "change_penalty": 0.6
+      },
+      "metrics": {
+        "substitutions": 386,
+        "deletions": 41,
+        "insertions": 74,
+        "distance": 501,
+        "reference_chars": 34172,
+        "cer": 0.014661126068125951,
+        "samples": 1368,
+        "exact": 1090
+      }
+    }
+  ]
+}
