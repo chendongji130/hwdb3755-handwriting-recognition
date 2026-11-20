@@ -1,0 +1,42 @@
+{
+  "model": "Frozen pretrained 3755-class CharacterCNN encoder + standardized 512D features + binary logistic head",
+  "fine_tuned_encoder": false,
+  "classes": {
+    "0": "other_writer",
+    "1": "target_A"
+  },
+  "characters": [
+    "我",
+    "成",
+    "学",
+    "家",
+    "道"
+  ],
+  "feature_dimension": 512,
+  "threshold": 0.5,
+  "score_calibrated_on_independent_data": false,
+  "seed": 20261120,
+  "regularization_candidates": [
+    0.01,
+    0.1,
+    1.0,
+    10.0
+  ],
+  "selected_C": 1.0,
+  "selection": "Validation balanced accuracy; tie break by validation log loss then smaller C; fixed threshold 0.5",
+  "class_weight": "balanced",
+  "original_training_samples": 1139,
+  "training_views_per_original": 5,
+  "training_views_total": 5695,
+  "augmentation": "Original + four independent rotations ±5 degrees, scale 0.94–1.06, shifts ±2 pixels; no flips",
+  "positive_split": "Physical-row-grouped 60/20/20 from ONE PAGE; positive test is same-page exploratory only",
+  "negative_split": "216/24/60 disjoint CASIA writers, matching character-CNN pretraining splits",
+  "risk": "Writer label is confounded with image source; this run cannot establish reliability on other people scanned by the user",
+  "encoder_sha256": "e399911f35dc9f403f8daac44e9e796ce56bdda54db81e77c555b8eb7929b247",
+  "manifest_sha256": "17151e3e7d3f92cfc03464c1c586b74310c14849c635974d9dccdacdc0615a75",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "python": "3.12.3",
+  "torch": "2.11.0+cu128",
+  "sklearn": "1.8.0"
+}

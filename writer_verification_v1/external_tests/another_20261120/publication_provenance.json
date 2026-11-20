@@ -1,0 +1,10 @@
+{
+  "original_predictions_sha256": "0f6a3c9594a6f8335416b9ebbae211fc8bd47a97d00e2998ab889f3898b2df7d",
+  "published_predictions_sha256": "6b2e952fe64a63c7cc993e8540f795def092d122a00a61bc82bbfea8450f2edf",
+  "transformations": [
+    "Remove image location/bounding boxes",
+    "Apply user-confirmed label after frozen inference"
+  ],
+  "scores_and_decisions_unchanged": true,
+  "raw_images_included": false
+}

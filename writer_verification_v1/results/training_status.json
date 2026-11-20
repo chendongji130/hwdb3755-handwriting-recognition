@@ -1,0 +1,6 @@
+{
+  "status": "completed",
+  "model": "models/writer_head.joblib",
+  "test_evaluated_once": true,
+  "training_seconds": 3.6589867000002414
+}

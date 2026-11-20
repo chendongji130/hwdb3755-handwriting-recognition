@@ -1,0 +1,22 @@
+# Local-only input images, prepared datasets and features
+data/
+raw_data/
+private_inputs/
+**/crops/
+**/source.jpg
+**/segmentation.jpg
+**/crops_review.png
+**/input_pixels.npy
+*.npy
+*.npz
+*.jpg
+*.jpeg
+*.heic
+*.tif
+*.tiff
+*.png
+!figures/test_metrics.png
+__pycache__/
+*.py[cod]
+*.log
+models/last.pt

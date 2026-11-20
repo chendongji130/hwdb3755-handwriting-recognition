@@ -1,0 +1,243 @@
+{
+  "target_count": 100,
+  "row_bands": [
+    [
+      213,
+      290
+    ],
+    [
+      382,
+      475
+    ],
+    [
+      589,
+      667
+    ],
+    [
+      810,
+      889
+    ],
+    [
+      1006,
+      1087
+    ],
+    [
+      1217,
+      1296
+    ],
+    [
+      1386,
+      1465
+    ],
+    [
+      1591,
+      1669
+    ],
+    [
+      1751,
+      1837
+    ],
+    [
+      1936,
+      2017
+    ]
+  ],
+  "row_split": {
+    "2": "train",
+    "5": "train",
+    "3": "train",
+    "8": "train",
+    "0": "train",
+    "9": "train",
+    "4": "val",
+    "7": "val",
+    "6": "test",
+    "1": "test"
+  },
+  "character_order": [
+    "我",
+    "成",
+    "学",
+    "家",
+    "道"
+  ],
+  "manual_layout_x_boundaries": {
+    "left": [
+      [
+        190,
+        272,
+        355,
+        442,
+        513,
+        650
+      ],
+      [
+        190,
+        272,
+        355,
+        442,
+        515,
+        650
+      ],
+      [
+        190,
+        272,
+        355,
+        442,
+        515,
+        650
+      ],
+      [
+        190,
+        272,
+        355,
+        442,
+        516,
+        650
+      ],
+      [
+        190,
+        272,
+        355,
+        442,
+        519,
+        650
+      ],
+      [
+        190,
+        272,
+        355,
+        442,
+        522,
+        650
+      ],
+      [
+        190,
+        272,
+        355,
+        442,
+        510,
+        650
+      ],
+      [
+        190,
+        272,
+        355,
+        442,
+        520,
+        650
+      ],
+      [
+        190,
+        272,
+        355,
+        442,
+        524,
+        650
+      ],
+      [
+        190,
+        272,
+        355,
+        442,
+        525,
+        650
+      ]
+    ],
+    "right": [
+      [
+        820,
+        897,
+        968,
+        1043,
+        1118,
+        1240
+      ],
+      [
+        800,
+        884,
+        962,
+        1043,
+        1118,
+        1240
+      ],
+      [
+        800,
+        888,
+        965,
+        1046,
+        1117,
+        1240
+      ],
+      [
+        790,
+        875,
+        950,
+        1028,
+        1104,
+        1230
+      ],
+      [
+        780,
+        866,
+        945,
+        1025,
+        1098,
+        1230
+      ],
+      [
+        780,
+        863,
+        935,
+        1025,
+        1102,
+        1230
+      ],
+      [
+        775,
+        864,
+        938,
+        1020,
+        1099,
+        1230
+      ],
+      [
+        760,
+        851,
+        929,
+        1015,
+        1094,
+        1230
+      ],
+      [
+        750,
+        841,
+        920,
+        1005,
+        1085,
+        1230
+      ],
+      [
+        750,
+        836,
+        916,
+        1003,
+        1085,
+        1230
+      ]
+    ]
+  },
+  "wide_components_to_review": [
+    {
+      "row": 7,
+      "column": 2,
+      "component_width": 154,
+      "char": "道",
+      "action": "Visually confirmed touching 家/道; split connected component at annotated x boundary"
+    }
+  ],
+  "review_status": "passed_visual_review",
+  "scope": "Single physical sheet. Row grouping prevents a physical row from crossing splits; it does NOT provide independent acquisition-session testing.",
+  "reviewer": "assistant visual inspection of all 100 labeled crops before fitting",
+  "touching_glyph_resolution": "Row 7 column 2 家 and 道 split at manually inspected boundary; corrected contact sheet reviewed"
+}

@@ -1,0 +1,8 @@
+*.json text eol=lf
+*.jsonl text eol=lf
+*.rst text eol=lf
+*.html text eol=lf
+*.txt text eol=lf
+*.pt binary
+*.joblib binary
+*.png binary

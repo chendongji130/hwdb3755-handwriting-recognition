@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-20",
+  "confirmed_by": "user",
+  "user_statement": "本人写的",
+  "writer": "target_A",
+  "applies_to": "all 20 glyphs in another.jpg",
+  "label_received_after_predictions_frozen": true,
+  "frozen_predictions_sha256": "0f6a3c9594a6f8335416b9ebbae211fc8bd47a97d00e2998ab889f3898b2df7d"
+}

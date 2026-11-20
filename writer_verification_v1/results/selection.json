@@ -1,0 +1,161 @@
+{
+  "candidates": [
+    {
+      "C": 0.01,
+      "validation": {
+        "samples": 140,
+        "target_samples": 20,
+        "other_samples": 120,
+        "accuracy": 0.9785714285714285,
+        "balanced_accuracy": 0.9666666666666666,
+        "target_recall": 0.95,
+        "other_rejection_rate": 0.9833333333333333,
+        "false_accept_rate": 0.016666666666666666,
+        "false_reject_rate": 0.05,
+        "target_precision": 0.9047619047619048,
+        "macro_f1": 0.9571384835187264,
+        "roc_auc": 0.9991666666666666,
+        "log_loss": 0.13008198152901876,
+        "confusion_matrix_true_rows_predicted_columns_other_target": [
+          [
+            118,
+            2
+          ],
+          [
+            1,
+            19
+          ]
+        ]
+      },
+      "iterations": [
+        7
+      ]
+    },
+    {
+      "C": 0.1,
+      "validation": {
+        "samples": 140,
+        "target_samples": 20,
+        "other_samples": 120,
+        "accuracy": 0.9785714285714285,
+        "balanced_accuracy": 0.9666666666666666,
+        "target_recall": 0.95,
+        "other_rejection_rate": 0.9833333333333333,
+        "false_accept_rate": 0.016666666666666666,
+        "false_reject_rate": 0.05,
+        "target_precision": 0.9047619047619048,
+        "macro_f1": 0.9571384835187264,
+        "roc_auc": 0.9983333333333333,
+        "log_loss": 0.05619720110968869,
+        "confusion_matrix_true_rows_predicted_columns_other_target": [
+          [
+            118,
+            2
+          ],
+          [
+            1,
+            19
+          ]
+        ]
+      },
+      "iterations": [
+        8
+      ]
+    },
+    {
+      "C": 1.0,
+      "validation": {
+        "samples": 140,
+        "target_samples": 20,
+        "other_samples": 120,
+        "accuracy": 0.9785714285714285,
+        "balanced_accuracy": 0.9666666666666666,
+        "target_recall": 0.95,
+        "other_rejection_rate": 0.9833333333333333,
+        "false_accept_rate": 0.016666666666666666,
+        "false_reject_rate": 0.05,
+        "target_precision": 0.9047619047619048,
+        "macro_f1": 0.9571384835187264,
+        "roc_auc": 0.9970833333333333,
+        "log_loss": 0.046214552543262004,
+        "confusion_matrix_true_rows_predicted_columns_other_target": [
+          [
+            118,
+            2
+          ],
+          [
+            1,
+            19
+          ]
+        ]
+      },
+      "iterations": [
+        9
+      ]
+    },
+    {
+      "C": 10.0,
+      "validation": {
+        "samples": 140,
+        "target_samples": 20,
+        "other_samples": 120,
+        "accuracy": 0.9785714285714285,
+        "balanced_accuracy": 0.9666666666666666,
+        "target_recall": 0.95,
+        "other_rejection_rate": 0.9833333333333333,
+        "false_accept_rate": 0.016666666666666666,
+        "false_reject_rate": 0.05,
+        "target_precision": 0.9047619047619048,
+        "macro_f1": 0.9571384835187264,
+        "roc_auc": 0.9954166666666666,
+        "log_loss": 0.06015867669389434,
+        "confusion_matrix_true_rows_predicted_columns_other_target": [
+          [
+            118,
+            2
+          ],
+          [
+            1,
+            19
+          ]
+        ]
+      },
+      "iterations": [
+        11
+      ]
+    }
+  ],
+  "selected": {
+    "C": 1.0,
+    "validation": {
+      "samples": 140,
+      "target_samples": 20,
+      "other_samples": 120,
+      "accuracy": 0.9785714285714285,
+      "balanced_accuracy": 0.9666666666666666,
+      "target_recall": 0.95,
+      "other_rejection_rate": 0.9833333333333333,
+      "false_accept_rate": 0.016666666666666666,
+      "false_reject_rate": 0.05,
+      "target_precision": 0.9047619047619048,
+      "macro_f1": 0.9571384835187264,
+      "roc_auc": 0.9970833333333333,
+      "log_loss": 0.046214552543262004,
+      "confusion_matrix_true_rows_predicted_columns_other_target": [
+        [
+          118,
+          2
+        ],
+        [
+          1,
+          19
+        ]
+      ]
+    },
+    "iterations": [
+      9
+    ]
+  },
+  "test_used_for_selection": false,
+  "model_sha256_before_test": "384294e04120e5e0ab95365669ffe2d236a7568dc3e920bdcb7a40029bf81878"
+}

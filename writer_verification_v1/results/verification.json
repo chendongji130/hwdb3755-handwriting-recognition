@@ -1,0 +1,10 @@
+{
+  "raw_image_preprocessing_reproduced": 1599,
+  "group_isolation_passed": true,
+  "all_five_characters_present_in_every_label_split": true,
+  "saved_model_inference_cases": 320,
+  "all_single_image_decisions_match_batch_test": true,
+  "max_score_delta": 0.0006960043036625674,
+  "score_tolerance": 0.001,
+  "encoder_unchanged": true
+}

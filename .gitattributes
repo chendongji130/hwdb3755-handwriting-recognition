@@ -3,3 +3,4 @@
 *.pt binary
 *.png binary
 *.ipynb text eol=lf
+*.joblib binary

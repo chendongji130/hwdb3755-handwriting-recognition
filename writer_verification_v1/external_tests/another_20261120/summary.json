@@ -1,0 +1,159 @@
+{
+  "date": "2026-11-20",
+  "source_file": "another.jpg (private image excluded)",
+  "model_directory": "writer_verification_v1",
+  "source_sha256": "9adeb20a5d806bb0bf951f098d9717ad2cd342a9a1f81268d24c1d4afc5ece84",
+  "model_unchanged": true,
+  "used_for_training": false,
+  "threshold": 0.5,
+  "score_is_calibrated_probability": false,
+  "ground_truth_writer": "target_A",
+  "accuracy": 0.8,
+  "overall": {
+    "count": 20,
+    "target_count": 16,
+    "other_count": 4,
+    "mean_target_score": 0.8019249398521989,
+    "median_target_score": 0.9654547558921158,
+    "min_target_score": 0.0011554169564954536,
+    "max_target_score": 0.9999653173819105
+  },
+  "per_character": {
+    "我": {
+      "count": 4,
+      "target_count": 4,
+      "other_count": 0,
+      "mean_target_score": 0.880710449290997,
+      "median_target_score": 0.9654547558921158,
+      "min_target_score": 0.5942967915833508,
+      "max_target_score": 0.9976354937964053
+    },
+    "成": {
+      "count": 4,
+      "target_count": 3,
+      "other_count": 1,
+      "mean_target_score": 0.8167135790104043,
+      "median_target_score": 0.9817135389516367,
+      "min_target_score": 0.3045183039673568,
+      "max_target_score": 0.9989089341709873
+    },
+    "学": {
+      "count": 4,
+      "target_count": 3,
+      "other_count": 1,
+      "mean_target_score": 0.8281686485417974,
+      "median_target_score": 0.9246938278448154,
+      "min_target_score": 0.4633216210956484,
+      "max_target_score": 0.9999653173819105
+    },
+    "家": {
+      "count": 4,
+      "target_count": 4,
+      "other_count": 0,
+      "mean_target_score": 0.9880862315545971,
+      "median_target_score": 0.9991767259637954,
+      "min_target_score": 0.9541293135109855,
+      "max_target_score": 0.999862160779812
+    },
+    "道": {
+      "count": 4,
+      "target_count": 2,
+      "other_count": 2,
+      "mean_target_score": 0.4959457908631991,
+      "median_target_score": 0.491919684427875,
+      "min_target_score": 0.0011554169564954536,
+      "max_target_score": 0.9987883776405511
+    }
+  },
+  "per_row": {
+    "1": {
+      "count": 5,
+      "target_count": 5,
+      "other_count": 0,
+      "mean_target_score": 0.9839747972038717,
+      "median_target_score": 0.9989089341709873,
+      "min_target_score": 0.9235020798902441,
+      "max_target_score": 0.9999653173819105
+    },
+    "2": {
+      "count": 5,
+      "target_count": 3,
+      "other_count": 2,
+      "mean_target_score": 0.6103060117532242,
+      "median_target_score": 0.5942967915833508,
+      "min_target_score": 0.06033728896550588,
+      "max_target_score": 0.9794450436106302
+    },
+    "3": {
+      "count": 5,
+      "target_count": 3,
+      "other_count": 2,
+      "mean_target_score": 0.6431455103119733,
+      "median_target_score": 0.9448480471844679,
+      "min_target_score": 0.0011554169564954536,
+      "max_target_score": 0.9996019767553861
+    },
+    "4": {
+      "count": 5,
+      "target_count": 5,
+      "other_count": 0,
+      "mean_target_score": 0.9702734401397265,
+      "median_target_score": 0.9839820342926432,
+      "min_target_score": 0.9045396085051628,
+      "max_target_score": 0.9987883776405511
+    }
+  },
+  "page_vote": "target_A",
+  "page_vote_rule": "Descriptive majority of 20 fixed-threshold single-character decisions; not a validated page classifier or calibrated page probability.",
+  "limitations": [
+    "All new samples are confirmed target_A; other-writer false acceptance cannot be evaluated.",
+    "20 characters share one sheet and are correlated, not 20 independent writing sessions.",
+    "Original target training used one sheet; negatives were CASIA. Source and writer were confounded."
+  ],
+  "verification": {
+    "all_crops_match_prepared_pixels": true,
+    "batch_and_single_decisions_match": true,
+    "max_batch_single_score_delta": 0.00036465048379752396,
+    "device": "cuda"
+  },
+  "inference_and_verification_seconds": 0.39100000000325963,
+  "model_fingerprints": {
+    "models/character_encoder.pt": "e399911f35dc9f403f8daac44e9e796ce56bdda54db81e77c555b8eb7929b247",
+    "models/writer_head.joblib": "384294e04120e5e0ab95365669ffe2d236a7568dc3e920bdcb7a40029bf81878",
+    "config.json": "e3dc34593c41645b0da308372fb1444ad2cd6df14fc27c9bccd490944497c1bc",
+    "encoder.py": "787268872a59833391314b88dfc54ada60cbe68e020fda6b9cca225152c5d974",
+    "preprocessing.py": "96cf8a4cf55b6312098952a58249507cfb19f2eb0a9b267cb0eba34a581b5363",
+    "features.py": "487f4b36fefff283eb539917330f2c030068e79f981cb5a6b51df46729ee3df8"
+  },
+  "accuracy_scope": "Target-writer correct acceptance rate on a new page; no negative examples.",
+  "target_false_rejection_rate": 0.2,
+  "other_writer_false_acceptance_rate": null,
+  "ground_truth_confirmation": "ground_truth_confirmation.json",
+  "errors": [
+    {
+      "id": "another_r02_3_5b66",
+      "row": 2,
+      "character": "学",
+      "target_score": 0.4633216210956484
+    },
+    {
+      "id": "another_r02_5_9053",
+      "row": 2,
+      "character": "道",
+      "target_score": 0.06033728896550588
+    },
+    {
+      "id": "another_r03_2_6210",
+      "row": 3,
+      "character": "成",
+      "target_score": 0.3045183039673568
+    },
+    {
+      "id": "another_r03_5_9053",
+      "row": 3,
+      "character": "道",
+      "target_score": 0.0011554169564954536
+    }
+  ],
+  "publication_note": "Image files and machine-specific paths excluded; original frozen predictions and user-confirmed label preserved as numeric records."
+}

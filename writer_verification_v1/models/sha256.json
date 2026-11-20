@@ -1,0 +1,10 @@
+{
+  "character_encoder.pt": {
+    "sha256": "e399911f35dc9f403f8daac44e9e796ce56bdda54db81e77c555b8eb7929b247",
+    "bytes": 17437965
+  },
+  "writer_head.joblib": {
+    "sha256": "384294e04120e5e0ab95365669ffe2d236a7568dc3e920bdcb7a40029bf81878",
+    "bytes": 19171
+  }
+}

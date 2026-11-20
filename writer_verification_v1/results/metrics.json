@@ -1,0 +1,206 @@
+{
+  "train_original": {
+    "samples": 1139,
+    "target_samples": 60,
+    "other_samples": 1079,
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "target_recall": 1.0,
+    "other_rejection_rate": 1.0,
+    "false_accept_rate": 0.0,
+    "false_reject_rate": 0.0,
+    "target_precision": 1.0,
+    "macro_f1": 1.0,
+    "roc_auc": 1.0,
+    "log_loss": 0.003759078494014134,
+    "confusion_matrix_true_rows_predicted_columns_other_target": [
+      [
+        1079,
+        0
+      ],
+      [
+        0,
+        60
+      ]
+    ]
+  },
+  "validation": {
+    "samples": 140,
+    "target_samples": 20,
+    "other_samples": 120,
+    "accuracy": 0.9785714285714285,
+    "balanced_accuracy": 0.9666666666666666,
+    "target_recall": 0.95,
+    "other_rejection_rate": 0.9833333333333333,
+    "false_accept_rate": 0.016666666666666666,
+    "false_reject_rate": 0.05,
+    "target_precision": 0.9047619047619048,
+    "macro_f1": 0.9571384835187264,
+    "roc_auc": 0.9970833333333333,
+    "log_loss": 0.046214552543262004,
+    "confusion_matrix_true_rows_predicted_columns_other_target": [
+      [
+        118,
+        2
+      ],
+      [
+        1,
+        19
+      ]
+    ]
+  },
+  "test": {
+    "samples": 320,
+    "target_samples": 20,
+    "other_samples": 300,
+    "accuracy": 0.9875,
+    "balanced_accuracy": 0.97,
+    "target_recall": 0.95,
+    "other_rejection_rate": 0.99,
+    "false_accept_rate": 0.01,
+    "false_reject_rate": 0.05,
+    "target_precision": 0.8636363636363636,
+    "macro_f1": 0.9490364707756012,
+    "roc_auc": 0.999,
+    "log_loss": 0.03405149209200386,
+    "confusion_matrix_true_rows_predicted_columns_other_target": [
+      [
+        297,
+        3
+      ],
+      [
+        1,
+        19
+      ]
+    ]
+  },
+  "test_by_character": {
+    "我": {
+      "samples": 64,
+      "target_samples": 4,
+      "other_samples": 60,
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "target_recall": 1.0,
+      "other_rejection_rate": 1.0,
+      "false_accept_rate": 0.0,
+      "false_reject_rate": 0.0,
+      "target_precision": 1.0,
+      "macro_f1": 1.0,
+      "roc_auc": 1.0,
+      "log_loss": 0.00975345532340104,
+      "confusion_matrix_true_rows_predicted_columns_other_target": [
+        [
+          60,
+          0
+        ],
+        [
+          0,
+          4
+        ]
+      ]
+    },
+    "成": {
+      "samples": 64,
+      "target_samples": 4,
+      "other_samples": 60,
+      "accuracy": 0.984375,
+      "balanced_accuracy": 0.9916666666666667,
+      "target_recall": 1.0,
+      "other_rejection_rate": 0.9833333333333333,
+      "false_accept_rate": 0.016666666666666666,
+      "false_reject_rate": 0.0,
+      "target_precision": 0.8,
+      "macro_f1": 0.9402427637721755,
+      "roc_auc": 1.0,
+      "log_loss": 0.04601269644244545,
+      "confusion_matrix_true_rows_predicted_columns_other_target": [
+        [
+          59,
+          1
+        ],
+        [
+          0,
+          4
+        ]
+      ]
+    },
+    "学": {
+      "samples": 64,
+      "target_samples": 4,
+      "other_samples": 60,
+      "accuracy": 0.984375,
+      "balanced_accuracy": 0.9916666666666667,
+      "target_recall": 1.0,
+      "other_rejection_rate": 0.9833333333333333,
+      "false_accept_rate": 0.016666666666666666,
+      "false_reject_rate": 0.0,
+      "target_precision": 0.8,
+      "macro_f1": 0.9402427637721755,
+      "roc_auc": 1.0,
+      "log_loss": 0.050207897755212054,
+      "confusion_matrix_true_rows_predicted_columns_other_target": [
+        [
+          59,
+          1
+        ],
+        [
+          0,
+          4
+        ]
+      ]
+    },
+    "家": {
+      "samples": 64,
+      "target_samples": 4,
+      "other_samples": 60,
+      "accuracy": 0.984375,
+      "balanced_accuracy": 0.9916666666666667,
+      "target_recall": 1.0,
+      "other_rejection_rate": 0.9833333333333333,
+      "false_accept_rate": 0.016666666666666666,
+      "false_reject_rate": 0.0,
+      "target_precision": 0.8,
+      "macro_f1": 0.9402427637721755,
+      "roc_auc": 1.0,
+      "log_loss": 0.03611827941889633,
+      "confusion_matrix_true_rows_predicted_columns_other_target": [
+        [
+          59,
+          1
+        ],
+        [
+          0,
+          4
+        ]
+      ]
+    },
+    "道": {
+      "samples": 64,
+      "target_samples": 4,
+      "other_samples": 60,
+      "accuracy": 0.984375,
+      "balanced_accuracy": 0.875,
+      "target_recall": 0.75,
+      "other_rejection_rate": 1.0,
+      "false_accept_rate": 0.0,
+      "false_reject_rate": 0.25,
+      "target_precision": 1.0,
+      "macro_f1": 0.9244391971664698,
+      "roc_auc": 0.9958333333333332,
+      "log_loss": 0.0281651315200644,
+      "confusion_matrix_true_rows_predicted_columns_other_target": [
+        [
+          60,
+          0
+        ],
+        [
+          1,
+          3
+        ]
+      ]
+    }
+  },
+  "elapsed_seconds": 3.6589867000002414,
+  "selection_model_sha256": "384294e04120e5e0ab95365669ffe2d236a7568dc3e920bdcb7a40029bf81878"
+}

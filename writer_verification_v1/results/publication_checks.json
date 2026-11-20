@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-20",
+  "model_files_identical_to_local_training": true,
+  "new_page_glyph_predictions_reproduced": 20,
+  "new_page_target_acceptances": 16,
+  "maximum_score_difference_against_frozen_predictions": 0.0,
+  "cpu_single_image_inference": "passed",
+  "python_syntax": "passed",
+  "raw_datasets_and_personal_images_included": false,
+  "publication_changes": [
+    "Configure original data-preparation paths through command-line arguments/environment variables",
+    "Rebuild reports from numeric records without private image dependencies",
+    "Remove machine-specific source-image paths from numeric records",
+    "Update inference scope description to reflect limited external-page testing"
+  ],
+  "retraining_performed_for_publication": false,
+  "decision_threshold_unchanged": true,
+  "report_desktop_mobile_checks": "passed: 2 reports, 1 statistical image, 10 local links"
+}

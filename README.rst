@@ -1,6 +1,17 @@
 CASIA-HWDB1.1：3755 类手写汉字识别
 ================================
 
+单人字迹验证：V1
+----------------
+
+``writer_verification_v1/`` 新增“本人 / 其他人”五字验证模型，支持我、成、学、家、道。
+代码、训练权重、数值结果和离线报告已包含；原始数据及个人扫描未上传。
+原测试平衡准确率 97%；新增本人纸页正确接受率 80%（16/20）。
+原测试的正样本来自同一张纸，新页尚无其他写者样本，详见
+`字迹验证说明 <writer_verification_v1/README.rst>`_。运行::
+
+    python writer_verification_v1/predict.py path/to/single_character.png --character 我
+
 整页识别最新版本：V5
 -------------------
 
